@@ -4,6 +4,19 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>A 30-Day Plan to Protect What Customers See When They Search Your Name</title>
+<link>https://www.entrepreneur.com/building-a-business/a-30-day-plan-to-protect-what-customers-see-when-they-search-your-name</link>
+<guid isPermaLink="false">997a5f14676b88da89461baa3c45c634d0d12e5a05080f0069f81bdc791e0e11</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Mon, 07 Dec 2026 13:00:00 +0000</pubDate>
+<description>Online reputation safeguarding helps you protect your business through accurate information, regular monitoring and response planning.</description>
+<dc:creator>Scott Keever</dc:creator>
+<content:encoded>Online reputation safeguarding helps you protect your business through accurate information, regular monitoring and response planning.</content:encoded>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/protect-what-customers-see-in-search-1226_g1397208084.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/protect-what-customers-see-in-search-1226_g1397208084.jpg" medium="image"/>
+</item>
+<item>
 <title>Nobody Argued in My Leadership Meeting. That Was the Warning That Something Was Wrong.</title>
 <link>https://www.entrepreneur.com/building-a-business/nobody-argued-in-my-leadership-meeting-that-was-the-warning-that-something-was-wrong</link>
 <guid isPermaLink="false">78a50b94921552c26456802aa0c74739e69557917f89b22c4591c34516f0bfac</guid>
@@ -119,18 +132,5 @@
 <content:encoded>Many fintech ideas begin far from a pitch deck. They begin when an ordinary business keeps losing time to the same operational problem.</content:encoded>
 <enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/fintech-business-1226-g-2267426063.jpg" type="image/jpeg"/>
 <media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/fintech-business-1226-g-2267426063.jpg" medium="image"/>
-</item>
-<item>
-<title>Exhaustion Shouldn’t Define Success for Women Entrepreneurs. Here’s How to Build a Business That Doesn’t Require It.</title>
-<link>https://www.entrepreneur.com/entrepreneurs/exhaustion-shouldnt-define-success-for-women-entrepreneurs-heres-how-to-build-a-business-that-doesnt-require-it</link>
-<guid isPermaLink="false">17f91b31145871f1c25d120ad8137bcb7a2e65e98c720b39d162d6be0299388f</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Fri, 04 Dec 2026 19:00:00 +0000</pubDate>
-<description>We’ve normalized being busy as a sign of success. But if your business requires you to be exhausted all the time, it may be time to redefine what success actually looks like.</description>
-<dc:creator>Deedra Determan</dc:creator>
-<content:encoded>We’ve normalized being busy as a sign of success. But if your business requires you to be exhausted all the time, it may be time to redefine what success actually looks like.</content:encoded>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/exhaustion-and-women-entrepreneurs-1226-g-1908379375.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/exhaustion-and-women-entrepreneurs-1226-g-1908379375.jpg" medium="image"/>
 </item>
 </channel></rss>
