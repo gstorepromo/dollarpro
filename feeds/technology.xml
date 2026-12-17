@@ -4,6 +4,84 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Home Depot Promo Codes: 30% Off in December 2026</title>
+<link>https://www.wired.com/story/home-depot-promo-code</link>
+<guid isPermaLink="false">194487bd0d2583291cef395302bd20699a61ec10fde045728e85ee48c842cdb5</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+<description>Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.</description>
+<dc:creator>Molly Higgins</dc:creator>
+<content:encoded>Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.</content:encoded>
+<enclosure url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" medium="image"/>
+</item>
+<item>
+<title>Redis recovering after attackers creamed creds, boosted backups</title>
+<link>https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186</link>
+<guid isPermaLink="false">ceddae29be074b6675be6dcc6ee0aa0a58884ab3e8d63ea682e9b0bb6fd54240</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 03:56:04 +0000</pubDate>
+<description>Database developer and host Redis has revealed attackers made off with backup data belonging to 26 users, after first stealing credentials and doing nasty things inside some of its GitHub repositories. The company’s incident report , penned by CISO Riaz Lakhani, recounts how on December 13 an attacker “gained access to a service we use to manage software test results.” “Later that day, the attacker used a compromised access key to read stored credentials,” he added. On December 14, the miscreant used GitHub Actions to run unauthorized code on Redis build and test systems and used compromised GitHub tokens to add malicious workflows to public and internal Redis repositories. Nine of those repos were public and Redis says they “include projects that provide Redis Search, RedisJSON, and Redis Time Series features in Redis 8 and Redis Stack.” “The workflows were designed to expose credentials through job logs or files committed to temporary branches.” They also “exposed credentials in job output and, in some repositories, wrote them to files,” Redis revealed. The attacker also “read files in storage we use to distribute Redis Software.” Redis found “no writes or deletions.” Along the way, Redis found the raiders “retrieved 8.4 MB of backup data from a small set of 26 entry-level Redis databases purchased through third-party services in Redis-managed storage.” Security vendor Aikido summarized the attack as follows: “In the public repos, the workflows had access to every CI/CD secret available to them, including AWS and EC2 keys, GitHub App private keys, a crates.io publish token for the jsonpath_rs crate, and AI API keys.” Redis has now replaced the Open Source Redis signing key and created separate signing keys for APT. It’s also revoked the compromised GitHub tokens and has begun rotating the Redis APT repository signing key. “We are improving our security posture further by generating signatures in AWS Key Management Service (AWS KMS), which keeps the private signing keys out of GitHub Actions,” Lakhani wrote. The good-ish news is that Redis hasn’t spotted any tampering with its Redis packages or container images, but it’s still reviewing releases. Aikido advises users to “keep automatic upgrades of Redis software suspended and stay pinned to versions released before 14 December.” The incident has created extra work for users who install or update Redis from packages.redis.io. The company says they’ll need to remove the old key and configure the replacement before future installs or updates. The company hasn’t offered any info about the attackers and whether they are humans or agents, or how they made their initial intrusion. ®</description>
+<dc:creator>Simon Sharwood</dc:creator>
+<content:encoded>Database developer and host Redis has revealed attackers made off with backup data belonging to 26 users, after first stealing credentials and doing nasty things inside some of its GitHub repositories. The company’s incident report , penned by CISO Riaz Lakhani, recounts how on December 13 an attacker “gained access to a service we use to manage software test results.” “Later that day, the attacker used a compromised access key to read stored credentials,” he added. On December 14, the miscreant used GitHub Actions to run unauthorized code on Redis build and test systems and used compromised GitHub tokens to add malicious workflows to public and internal Redis repositories. Nine of those repos were public and Redis says they “include projects that provide Redis Search, RedisJSON, and Redis Time Series features in Redis 8 and Redis Stack.” “The workflows were designed to expose credentials through job logs or files committed to temporary branches.” They also “exposed credentials in job output and, in some repositories, wrote them to files,” Redis revealed. The attacker also “read files in storage we use to distribute Redis Software.” Redis found “no writes or deletions.” Along the way, Redis found the raiders “retrieved 8.4 MB of backup data from a small set of 26 entry-level Redis databases purchased through third-party services in Redis-managed storage.” Security vendor Aikido summarized the attack as follows: “In the public repos, the workflows had access to every CI/CD secret available to them, including AWS and EC2 keys, GitHub App private keys, a crates.io publish token for the jsonpath_rs crate, and AI API keys.” Redis has now replaced the Open Source Redis signing key and created separate signing keys for APT. It’s also revoked the compromised GitHub tokens and has begun rotating the Redis APT repository signing key. “We are improving our security posture further by generating signatures in AWS Key Management Service (AWS KMS), which keeps the private signing keys out of GitHub Actions,” Lakhani wrote. The good-ish news is that Redis hasn’t spotted any tampering with its Redis packages or container images, but it’s still reviewing releases. Aikido advises users to “keep automatic upgrades of Redis software suspended and stay pinned to versions released before 14 December.” The incident has created extra work for users who install or update Redis from packages.redis.io. The company says they’ll need to remove the old key and configure the replacement before future installs or updates. The company hasn’t offered any info about the attackers and whether they are humans or agents, or how they made their initial intrusion. ®</content:encoded>
+<enclosure url="https://image.theregister.com/?imageId=1624827&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=1624827&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>US Senate approves ban on cars made by Chinese automakers</title>
+<link>https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers</link>
+<guid isPermaLink="false">dd134258a9e9f140a6b6dd4cc3d2c348ed9f78542e2d2093dc95ccd61df4723d</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 03:41:54 +0000</pubDate>
+<description>The Senate has approved the Connected Vehicle Security Act of 2026, less than a week after the House had voted to pass its version.</description>
+<dc:creator>staff@engadget.com (Mariella Moon)</dc:creator>
+<content:encoded>The Senate has approved the Connected Vehicle Security Act of 2026, less than a week after the House had voted to pass its version.</content:encoded>
+<enclosure url="https://www.engadget.com/img/gallery/senate-approves-ban-on-cars-made-by-chinese-automakers/l-intro-1797478794.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/senate-approves-ban-on-cars-made-by-chinese-automakers/l-intro-1797478794.jpg" medium="image"/>
+</item>
+<item>
+<title>The Justice Department was targeted in an AI-powered cyberattack</title>
+<link>https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack</link>
+<guid isPermaLink="false">62873862dff143502773c9f50931acea0c4b682faa484921709b70ee742348ff</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 01:39:32 +0000</pubDate>
+<description>The Department of Justice has confirmed that it suffered a breach affecting a 'legacy system that was being decommissioned.'</description>
+<dc:creator>staff@engadget.com (Mariella Moon)</dc:creator>
+<content:encoded>The Department of Justice has confirmed that it suffered a breach affecting a 'legacy system that was being decommissioned.'</content:encoded>
+<enclosure url="https://www.engadget.com/img/gallery/the-justice-department-was-targeted-in-an-ai-powered-cyberattack/l-intro-1797471313.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/the-justice-department-was-targeted-in-an-ai-powered-cyberattack/l-intro-1797471313.jpg" medium="image"/>
+</item>
+<item>
+<title>HPE displaces VMware at Japanese managed cloud provider iNet</title>
+<link>https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171</link>
+<guid isPermaLink="false">3e1ff293785bdddfd8ed07d0246b0542c6caa0777e942f5ea6445507f07c97f4</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 00:29:16 +0000</pubDate>
+<description>Japanese managed cloud provider iNet has replaced its VMware infrastructure with HPE’s Morpheus virtualization platform. iNet runs a service called “Next Generation EASY Cloud” that it launched in 2016 and based on VMware’s software-defined datacenter products. Late last year, the company announced a plan to replace that service with “EASY Cloud 3.0” that it said would run a commercial version of the open source KVM hypervisor. “By installing KVM-based virtualization software on hardware configured by iNet, we provide a stable cloud infrastructure service from both a system and cost perspective,” the company’s announcement stated. In a Japanese-language case study published this week, iNet is quoted as saying it “selected a VMware-independent technology stack to realize a sustainable cloud service infrastructure” and aims to “break away from the VMware technology stack.” In various corporate filings lodged in the last couple of years, iNet has advised that one reason for its margins being lower than usual was the rising cost of virtualization software. The Japanese company is not alone in feeling VMware price pressure. AT&amp;T claimed VMware quoted it a price that represented a 1,050 percent increase. The European Cloud Competition Observatory claims to have seen quotes that represent price hikes of 800 to 1,500 percent. Retail giant Tesco says its bills rose by 175 percent . Broadcom, VMware’s new owner, argues that it cut the list price of its main product, Cloud Foundation (VCF). But Broadcom now seldom sells products other than VCF, and because it is a full suite of products that enables the creation and operation of a private cloud, it is often more expensive than the smaller collection of products many VMware users already operate. Broadcom argues those customers will be better off adopting VCF as the suite quickly pays for itself with more efficient and secure operations. That argument appears not to have worked at iNet, which on Wednesday announced it’s using HPE’s Morpheus virtualization suite to power EASY Cloud 3.0. HPE’s announcement points out that iNet has 4,300 customers and datacenters that house over 2,000 racks full of kit. It is unclear if they’re all going to run Morpheus instead of VMware, but this is still a solid win for HPE. Under Broadcom’s ownership, VMware has focused on its largest clients and parted ways with channel partners and cloud operators who are not prepared to go all-in on VCF. iNet probably fits into the large client category but has clearly decided it’s no longer keen on running a VMware-powered cloud because the cutoff date for operation of its VMware-powered cloud is March 2027. That’s when VMware will end its relationship with most of its current cloud provider partners. HPE didn’t say which version of its Morpheus product iNet has adopted, but did reveal that EASY Cloud 3.0 offers built-in multitenancy, which is only available in Morpheus Enterprise. iNet joins the likes of football club Tottenham Hotspur</description>
+<dc:creator>Simon Sharwood</dc:creator>
+<content:encoded>Japanese managed cloud provider iNet has replaced its VMware infrastructure with HPE’s Morpheus virtualization platform. iNet runs a service called “Next Generation EASY Cloud” that it launched in 2016 and based on VMware’s software-defined datacenter products. Late last year, the company announced a plan to replace that service with “EASY Cloud 3.0” that it said would run a commercial version of the open source KVM hypervisor. “By installing KVM-based virtualization software on hardware configured by iNet, we provide a stable cloud infrastructure service from both a system and cost perspective,” the company’s announcement stated. In a Japanese-language case study published this week, iNet is quoted as saying it “selected a VMware-independent technology stack to realize a sustainable cloud service infrastructure” and aims to “break away from the VMware technology stack.” In various corporate filings lodged in the last couple of years, iNet has advised that one reason for its margins being lower than usual was the rising cost of virtualization software. The Japanese company is not alone in feeling VMware price pressure. AT&amp;T claimed VMware quoted it a price that represented a 1,050 percent increase. The European Cloud Competition Observatory claims to have seen quotes that represent price hikes of 800 to 1,500 percent. Retail giant Tesco says its bills rose by 175 percent . Broadcom, VMware’s new owner, argues that it cut the list price of its main product, Cloud Foundation (VCF). But Broadcom now seldom sells products other than VCF, and because it is a full suite of products that enables the creation and operation of a private cloud, it is often more expensive than the smaller collection of products many VMware users already operate. Broadcom argues those customers will be better off adopting VCF as the suite quickly pays for itself with more efficient and secure operations. That argument appears not to have worked at iNet, which on Wednesday announced it’s using HPE’s Morpheus virtualization suite to power EASY Cloud 3.0. HPE’s announcement points out that iNet has 4,300 customers and datacenters that house over 2,000 racks full of kit. It is unclear if they’re all going to run Morpheus instead of VMware, but this is still a solid win for HPE. Under Broadcom’s ownership, VMware has focused on its largest clients and parted ways with channel partners and cloud operators who are not prepared to go all-in on VCF. iNet probably fits into the large client category but has clearly decided it’s no longer keen on running a VMware-powered cloud because the cutoff date for operation of its VMware-powered cloud is March 2027. That’s when VMware will end its relationship with most of its current cloud provider partners. HPE didn’t say which version of its Morpheus product iNet has adopted, but did reveal that EASY Cloud 3.0 offers built-in multitenancy, which is only available in Morpheus Enterprise. iNet joins the likes of football club Tottenham Hotspur , insurance giant Allstate , T-Mobile , and Western Union in having decided to move from VMware. The virtualization giant points to blue-chip clients like the London Stock Exchange , Toyota, and Standard Chartered to demonstrate that VCF offers plenty of value and that customers are willing to pay for it. ®</content:encoded>
+<enclosure url="https://image.theregister.com/?imageId=261466&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=261466&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>Muse can now create and edit longer videos</title>
+<link>https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos</link>
+<guid isPermaLink="false">5293ec28b050c0db9a86ab0ab5566c15d831dea05e5888c216dc7a957252a1b4</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 00:09:42 +0000</pubDate>
+<description>The AI agent's image generation tools have also gotten an upgrade.</description>
+<dc:creator>staff@engadget.com (Anna Washenko)</dc:creator>
+<content:encoded>The AI agent's image generation tools have also gotten an upgrade.</content:encoded>
+<enclosure url="https://www.engadget.com/img/gallery/muse-can-now-create-and-edit-longer-videos/l-intro-1797464736.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/muse-can-now-create-and-edit-longer-videos/l-intro-1797464736.jpg" medium="image"/>
+</item>
+<item>
 <title>AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit</title>
 <link>https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165</link>
 <guid isPermaLink="false">1fedc2913fa349065287fc027e058badb4116e699e83b557850d4a1f1c4c5262</guid>
@@ -184,6 +262,19 @@
 <content:encoded>That's 30 hours of listening for subscribers, in addition to access to the platform's Unlimited Listening Catalog.</content:encoded>
 <enclosure url="https://www.engadget.com/img/gallery/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/l-intro-1797449520.jpg" type="image/jpeg"/>
 <media:content url="https://www.engadget.com/img/gallery/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/l-intro-1797449520.jpg" medium="image"/>
+</item>
+<item>
+<title>Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal</title>
+<link>https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools</link>
+<guid isPermaLink="false">511237dd3721b97376282b41c203b4cb0b55fc63c8a8c66393371b2c94cf2ffb</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 19:09:31 +0000</pubDate>
+<description>Company to allow schools to use a version of Google Search without Gemini after accusations it forced AI on students Google has agreed to pay $1bn to settle claims brought by the US’s main trade regulator, which accused the company of violating laws protecting children’s privacy with its products meant for schools. As part of the agreement with the US Federal Trade Commission, the tech company agreed to allow US schools to use a version of Google Search that does not include generative artificial intelligence. Continue reading...</description>
+<dc:creator>Johana Bhuiyan</dc:creator>
+<content:encoded>Company to allow schools to use a version of Google Search without Gemini after accusations it forced AI on students Google has agreed to pay $1bn to settle claims brought by the US’s main trade regulator, which accused the company of violating laws protecting children’s privacy with its products meant for schools. As part of the agreement with the US Federal Trade Commission, the tech company agreed to allow US schools to use a version of Google Search that does not include generative artificial intelligence. Continue reading...</content:encoded>
+<enclosure url="https://i.guim.co.uk/img/media/a2822da8cc25563517dfe9429eba3429a8fd42f8/554_0_4990_3993/master/4990.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fcd9ee4dbdd7c0976435d082e4a1b889" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/a2822da8cc25563517dfe9429eba3429a8fd42f8/554_0_4990_3993/master/4990.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fcd9ee4dbdd7c0976435d082e4a1b889" medium="image"/>
 </item>
 <item>
 <title>Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools</title>
@@ -966,56 +1057,17 @@
 <media:content url="https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png" medium="image"/>
 </item>
 <item>
-<title>Ulta Promo Codes: Up to 20% Off in December 2026</title>
-<link>https://www.wired.com/story/ulta-coupon</link>
-<guid isPermaLink="false">3499b2393ffc6e8e65cd2e4147262fc16aea01fccc2c84cb66f0c59c3e282ead</guid>
+<title>Dell Coupon Codes: 20% Off for December 2026</title>
+<link>https://www.wired.com/story/dell-coupon-code</link>
+<guid isPermaLink="false">c5ceb6b2160aebf24ca4d5396573cf0bdb0f091ea6647692b42d49168cbc4886</guid>
 <source>Wired</source>
 <category>technology</category>
 <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-<description>Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more.</description>
-<dc:creator>Boutayna Chokrane</dc:creator>
-<content:encoded>Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more.</content:encoded>
-<enclosure url="https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png" medium="image"/>
-</item>
-<item>
-<title>HBO Max Promo Code: 50% Off | December 2026</title>
-<link>https://www.wired.com/story/max-promo-code</link>
-<guid isPermaLink="false">75822efb8b9e2f54a0a93b237bc4e0448876e74960837921ab3a30a2b6639f36</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-<description>Stream your favorite shows and save up to 50% today with HBO Max discount codes and subscription deals.</description>
-<dc:creator>Molly Higgins</dc:creator>
-<content:encoded>Stream your favorite shows and save up to 50% today with HBO Max discount codes and subscription deals.</content:encoded>
-<enclosure url="https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg" medium="image"/>
-</item>
-<item>
-<title>Total Wireless Promo Codes &amp; Deals: 50% Off Select Plans</title>
-<link>https://www.wired.com/story/total-wireless-promo-code</link>
-<guid isPermaLink="false">b6650a5bc0b1fd7bbfb22c69c30bf17d51a804af993e9ff4fe65df76943a69c3</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-<description>Find great deals for Total Wireless, like 50% off select plans, and enjoy big savings.</description>
-<dc:creator>Molly Higgins</dc:creator>
-<content:encoded>Find great deals for Total Wireless, like 50% off select plans, and enjoy big savings.</content:encoded>
-<enclosure url="https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg" medium="image"/>
-</item>
-<item>
-<title>Home Depot Promo Codes: 30% Off in December 2026</title>
-<link>https://www.wired.com/story/home-depot-promo-code</link>
-<guid isPermaLink="false">194487bd0d2583291cef395302bd20699a61ec10fde045728e85ee48c842cdb5</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-<description>Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.</description>
-<dc:creator>Molly Higgins</dc:creator>
-<content:encoded>Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.</content:encoded>
-<enclosure url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" medium="image"/>
+<description>Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.</description>
+<dc:creator>Luke Larsen</dc:creator>
+<content:encoded>Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.</content:encoded>
+<enclosure url="https://media.wired.com/photos/66ea076e571d60947a48460b/master/pass/WIRED-Coupons-16.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea076e571d60947a48460b/master/pass/WIRED-Coupons-16.jpg" medium="image"/>
 </item>
 <item>
 <title>Therabody Promo Codes: 15% Off December 2026</title>
@@ -1029,6 +1081,32 @@
 <content:encoded>Save on the science-backed devices you’ve been eyeing with 15% off Theragun discount code and 30% off other great deals.</content:encoded>
 <enclosure url="https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/master/pass/WIRED-Coupons-15.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/master/pass/WIRED-Coupons-15.jpg" medium="image"/>
+</item>
+<item>
+<title>LG Promo Code: 20% Off for December 2026</title>
+<link>https://www.wired.com/story/lg-promo-code</link>
+<guid isPermaLink="false">c979b8c67b1b0e03b4d9de2f273d51087a61a12ebcae1dcff25c47b48def773e</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+<description>Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.</description>
+<dc:creator>Harry Rabinowitz</dc:creator>
+<content:encoded>Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.</content:encoded>
+<enclosure url="https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png" medium="image"/>
+</item>
+<item>
+<title>HBO Max Promo Code: 50% Off | December 2026</title>
+<link>https://www.wired.com/story/max-promo-code</link>
+<guid isPermaLink="false">75822efb8b9e2f54a0a93b237bc4e0448876e74960837921ab3a30a2b6639f36</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+<description>Stream your favorite shows and save up to 50% today with HBO Max discount codes and subscription deals.</description>
+<dc:creator>Molly Higgins</dc:creator>
+<content:encoded>Stream your favorite shows and save up to 50% today with HBO Max discount codes and subscription deals.</content:encoded>
+<enclosure url="https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg" medium="image"/>
 </item>
 <item>
 <title>Mountain Hardwear Coupon Code 15% Off December 2026</title>
@@ -1070,30 +1148,30 @@
 <media:content url="https://media.wired.com/photos/66ea076ea6cbbaa16c12af30/master/pass/WIRED-Coupons-12.jpg" medium="image"/>
 </item>
 <item>
-<title>Dell Coupon Codes: 20% Off for December 2026</title>
-<link>https://www.wired.com/story/dell-coupon-code</link>
-<guid isPermaLink="false">c5ceb6b2160aebf24ca4d5396573cf0bdb0f091ea6647692b42d49168cbc4886</guid>
+<title>Ulta Promo Codes: Up to 20% Off in December 2026</title>
+<link>https://www.wired.com/story/ulta-coupon</link>
+<guid isPermaLink="false">3499b2393ffc6e8e65cd2e4147262fc16aea01fccc2c84cb66f0c59c3e282ead</guid>
 <source>Wired</source>
 <category>technology</category>
 <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-<description>Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.</description>
-<dc:creator>Luke Larsen</dc:creator>
-<content:encoded>Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.</content:encoded>
-<enclosure url="https://media.wired.com/photos/66ea076e571d60947a48460b/master/pass/WIRED-Coupons-16.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea076e571d60947a48460b/master/pass/WIRED-Coupons-16.jpg" medium="image"/>
+<description>Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more.</description>
+<dc:creator>Boutayna Chokrane</dc:creator>
+<content:encoded>Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more.</content:encoded>
+<enclosure url="https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png" medium="image"/>
 </item>
 <item>
-<title>LG Promo Code: 20% Off for December 2026</title>
-<link>https://www.wired.com/story/lg-promo-code</link>
-<guid isPermaLink="false">c979b8c67b1b0e03b4d9de2f273d51087a61a12ebcae1dcff25c47b48def773e</guid>
+<title>Total Wireless Promo Codes &amp; Deals: 50% Off Select Plans</title>
+<link>https://www.wired.com/story/total-wireless-promo-code</link>
+<guid isPermaLink="false">b6650a5bc0b1fd7bbfb22c69c30bf17d51a804af993e9ff4fe65df76943a69c3</guid>
 <source>Wired</source>
 <category>technology</category>
 <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-<description>Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.</description>
-<dc:creator>Harry Rabinowitz</dc:creator>
-<content:encoded>Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.</content:encoded>
-<enclosure url="https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png" medium="image"/>
+<description>Find great deals for Total Wireless, like 50% off select plans, and enjoy big savings.</description>
+<dc:creator>Molly Higgins</dc:creator>
+<content:encoded>Find great deals for Total Wireless, like 50% off select plans, and enjoy big savings.</content:encoded>
+<enclosure url="https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg" medium="image"/>
 </item>
 <item>
 <title>Alo Discount Code: 20% Off December 2026</title>
@@ -1278,32 +1356,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg" medium="image"/>
 </item>
 <item>
-<title>Why your TV's motion smoothing is causing the 'soap opera effect' (and how to fix it)</title>
-<link>https://www.engadget.com/2340467/why-motion-smoothing-causes-soap-opera-effect-how-to-turn-off</link>
-<guid isPermaLink="false">7ff37b6dc89b78bc43f113f0927a5b69f7a0005e2a3f0dbd09d1035dcc3fe9b4</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 23:00:00 +0000</pubDate>
-<description>Movies look the way they do for a reason, with a lot of it boiling down to the fact that they run at 24 fps. Motion smoothing ruins that; here's why.</description>
-<dc:creator>staff@engadget.com (Adnan Ahmed)</dc:creator>
-<content:encoded>Movies look the way they do for a reason, with a lot of it boiling down to the fact that they run at 24 fps. Motion smoothing ruins that; here's why.</content:encoded>
-<enclosure url="https://www.engadget.com/img/gallery/why-your-tvs-motion-smoothing-is-causing-the-soap-opera-effect-and-how-to-fix-it/l-intro-1796795855.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/why-your-tvs-motion-smoothing-is-causing-the-soap-opera-effect-and-how-to-fix-it/l-intro-1796795855.jpg" medium="image"/>
-</item>
-<item>
-<title>Motorola plans foldable phone launch on January 6 at CES 2027</title>
-<link>https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027</link>
-<guid isPermaLink="false">140d38f14839353d2cf7ee7ccb662b669848b0ac3e9bef7de29cacc3e6126b4c</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 22:36:34 +0000</pubDate>
-<description>It's clearly aiming to rival the iPhone Duo and Galaxy Fold 8.</description>
-<dc:creator>staff@engadget.com (Anna Washenko)</dc:creator>
-<content:encoded>It's clearly aiming to rival the iPhone Duo and Galaxy Fold 8.</content:encoded>
-<enclosure url="https://www.engadget.com/img/gallery/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/l-intro-1797374002.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/l-intro-1797374002.jpg" medium="image"/>
-</item>
-<item>
 <title>Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets</title>
 <link>https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858</link>
 <guid isPermaLink="false">af3bb6386f653afe606a1f0d67ffdc9f784bf6d68676a92add31fd315b929d83</guid>
@@ -1341,19 +1393,6 @@
 <content:encoded>Andy Burnham has promised agreement will be voluntary as the US expresses misgivings over regulations Andy Burnham has promised the UK is seeking only voluntary agreement on AI safety standards after the US expressed deep misgivings about the international pact the prime minister hopes to broker at the UK’s G20 summit. Donald Trump formally handed over the presidency of the G20 to the UK on Tuesday, giving Burnham a ceremonial gavel. Continue reading...</content:encoded>
 <enclosure url="https://i.guim.co.uk/img/media/e634a4fde122b588ce8220293eb972d695d89663/556_0_6337_5071/master/6337.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=81b8f9af17d11457a5f191b71d37b993" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/e634a4fde122b588ce8220293eb972d695d89663/556_0_6337_5071/master/6337.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=81b8f9af17d11457a5f191b71d37b993" medium="image"/>
-</item>
-<item>
-<title>You can now edit your Bluesky posts</title>
-<link>https://www.engadget.com/2347301/you-can-now-edit-your-bluesky-posts</link>
-<guid isPermaLink="false">d798b43a45e6c1bbea691bc19e0faa34af5978dae01f44ec380712c97ebdc8d6</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 21:26:22 +0000</pubDate>
-<description>Images and videos can't be added to or removed from posts, but alt text can be edited.</description>
-<dc:creator>staff@engadget.com (Ian Carlos Campbell)</dc:creator>
-<content:encoded>Images and videos can't be added to or removed from posts, but alt text can be edited.</content:encoded>
-<enclosure url="https://www.engadget.com/img/gallery/you-can-now-edit-your-bluesky-posts/l-intro-1797369822.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/you-can-now-edit-your-bluesky-posts/l-intro-1797369822.jpg" medium="image"/>
 </item>
 <item>
 <title>Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free</title>
@@ -1681,19 +1720,6 @@
 <media:content url="https://image.theregister.com/?imageId=225298&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics</title>
-<link>https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic</link>
-<guid isPermaLink="false">a5e2a2ff23ca9d2392014a9edc705548d062c52d1d9e7454fbcb746a5ea5d236</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 14:00:03 +0000</pubDate>
-<description>Record number believe country headed in wrong direction – but there is one silver lining for Labor Get our breaking news email , free app or daily news podcast Australians have ended 2026 feeling gloomy, angry and pessimistic about next year, with the Guardian Essential poll finding a record number of voters believe the country is heading in the wrong direction and 60% worried about affording basic groceries. Anthony Albanese’s personal approval rating remains at historic rock-bottom, while nearly half of voters said this year was worse than they anticipated and that they expected 2027 would be worse again. But in a rare silver lining for Labor, the vast majority of Australians want house prices to keep falling or level out, with only a slim minority wanting property to increase again. Continue reading...</description>
-<dc:creator>Josh Butler</dc:creator>
-<content:encoded>Record number believe country headed in wrong direction – but there is one silver lining for Labor Get our breaking news email , free app or daily news podcast Australians have ended 2026 feeling gloomy, angry and pessimistic about next year, with the Guardian Essential poll finding a record number of voters believe the country is heading in the wrong direction and 60% worried about affording basic groceries. Anthony Albanese’s personal approval rating remains at historic rock-bottom, while nearly half of voters said this year was worse than they anticipated and that they expected 2027 would be worse again. But in a rare silver lining for Labor, the vast majority of Australians want house prices to keep falling or level out, with only a slim minority wanting property to increase again. Continue reading...</content:encoded>
-<enclosure url="https://i.guim.co.uk/img/media/2e594595c5e55f32f2e557a763b2e6d55c225aaf/540_0_3946_3159/master/3946.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c852a1a9dff8f4feec49f740a6029294" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/2e594595c5e55f32f2e557a763b2e6d55c225aaf/540_0_3946_3159/master/3946.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c852a1a9dff8f4feec49f740a6029294" medium="image"/>
-</item>
-<item>
 <title>Ars is looking to hire a senior AI reporter—apply if that's you!</title>
 <link>https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you</link>
 <guid isPermaLink="false">f993dc8b974dd62e1410f54918fbbc959c3e000398755f63876101ca9cd2348b</guid>
@@ -1902,6 +1928,32 @@
 <media:content url="https://image.theregister.com/?imageId=5316439&amp;width=800" medium="image"/>
 </item>
 <item>
+<title>B&amp;H Photo Promo Codes and Deals This December 2026</title>
+<link>https://www.wired.com/story/bh-photo-coupon</link>
+<guid isPermaLink="false">a02076e4395bd96a220efa2041951b6091218c280a60fee66d925d63748a3607</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
+<description>Enjoy top deals on cameras, computers, and tech essentials at B&amp;H Photo.</description>
+<dc:creator>Gear Team</dc:creator>
+<content:encoded>Enjoy top deals on cameras, computers, and tech essentials at B&amp;H Photo.</content:encoded>
+<enclosure url="https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg" medium="image"/>
+</item>
+<item>
+<title>TurboTax Full Service Coupons This December 2026</title>
+<link>https://www.wired.com/story/turbotax-coupon</link>
+<guid isPermaLink="false">80d04aa731f128bbf642a31f154ec69591d7abc25cd478a59b0982e21d21eb43</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
+<description>Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.</description>
+<dc:creator>Molly Higgins</dc:creator>
+<content:encoded>Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.</content:encoded>
+<enclosure url="https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg" medium="image"/>
+</item>
+<item>
 <title>20% Off Sephora Promo Code | December 2026</title>
 <link>https://www.wired.com/story/sephora-promo-code</link>
 <guid isPermaLink="false">a364c4719b4409025d3e8b36b00b3972264d8737b48e6dc43433c02318a621c8</guid>
@@ -1913,19 +1965,6 @@
 <content:encoded>Earn more points on skincare purchases when you use our Sephora coupon.</content:encoded>
 <enclosure url="https://media.wired.com/photos/66ea07715f7a3326e9fe7ca3/master/pass/WIRED-Coupons-5.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/66ea07715f7a3326e9fe7ca3/master/pass/WIRED-Coupons-5.jpg" medium="image"/>
-</item>
-<item>
-<title>Disney Plus Discount Codes: 52% Off December 2026</title>
-<link>https://www.wired.com/story/disney-plus-discounts</link>
-<guid isPermaLink="false">67fb0b1c6bb330f792063948f727d159439722426ed98d8513dbdb11e57b97c4</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-<description>Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.</description>
-<dc:creator>Molly Higgins</dc:creator>
-<content:encoded>Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.</content:encoded>
-<enclosure url="https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg" medium="image"/>
 </item>
 <item>
 <title>Google Workspace Promo Codes: 14% Off for December 2026</title>
@@ -1941,30 +1980,17 @@
 <media:content url="https://media.wired.com/photos/67b63b967f8fc45af4896200/master/pass/WIRED-Coupons-R2_7.png" medium="image"/>
 </item>
 <item>
-<title>B&amp;H Photo Promo Codes and Deals This December 2026</title>
-<link>https://www.wired.com/story/bh-photo-coupon</link>
-<guid isPermaLink="false">a02076e4395bd96a220efa2041951b6091218c280a60fee66d925d63748a3607</guid>
+<title>Disney Plus Discount Codes: 52% Off December 2026</title>
+<link>https://www.wired.com/story/disney-plus-discounts</link>
+<guid isPermaLink="false">67fb0b1c6bb330f792063948f727d159439722426ed98d8513dbdb11e57b97c4</guid>
 <source>Wired</source>
 <category>technology</category>
 <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-<description>Enjoy top deals on cameras, computers, and tech essentials at B&amp;H Photo.</description>
-<dc:creator>Gear Team</dc:creator>
-<content:encoded>Enjoy top deals on cameras, computers, and tech essentials at B&amp;H Photo.</content:encoded>
-<enclosure url="https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg" medium="image"/>
-</item>
-<item>
-<title>Valvoline Coupons and Promo Codes for December 2026</title>
-<link>https://www.wired.com/story/valvoline-coupons</link>
-<guid isPermaLink="false">81a691ff48a8e9c7069be7f347870d7970581bdfc7da8f16506c57feeae00da8</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-<description>We've gathered all the top Valvoline coupons and promo codes for December 2026, including deals on full synthetic oil changes and other essential maintenance.</description>
-<dc:creator>Kat Merck</dc:creator>
-<content:encoded>We've gathered all the top Valvoline coupons and promo codes for December 2026, including deals on full synthetic oil changes and other essential maintenance.</content:encoded>
-<enclosure url="https://media.wired.com/photos/67b63b93a01a8e23b64ce24a/master/pass/WIRED-Coupons-R2_4.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b93a01a8e23b64ce24a/master/pass/WIRED-Coupons-R2_4.png" medium="image"/>
+<description>Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.</description>
+<dc:creator>Molly Higgins</dc:creator>
+<content:encoded>Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.</content:encoded>
+<enclosure url="https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg" medium="image"/>
 </item>
 <item>
 <title>30% Off Canon Promo Codes | December 2026</title>
@@ -1993,17 +2019,17 @@
 <media:content url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" medium="image"/>
 </item>
 <item>
-<title>TurboTax Full Service Coupons This December 2026</title>
-<link>https://www.wired.com/story/turbotax-coupon</link>
-<guid isPermaLink="false">80d04aa731f128bbf642a31f154ec69591d7abc25cd478a59b0982e21d21eb43</guid>
+<title>Valvoline Coupons and Promo Codes for December 2026</title>
+<link>https://www.wired.com/story/valvoline-coupons</link>
+<guid isPermaLink="false">81a691ff48a8e9c7069be7f347870d7970581bdfc7da8f16506c57feeae00da8</guid>
 <source>Wired</source>
 <category>technology</category>
 <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-<description>Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.</description>
-<dc:creator>Molly Higgins</dc:creator>
-<content:encoded>Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.</content:encoded>
-<enclosure url="https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg" medium="image"/>
+<description>We've gathered all the top Valvoline coupons and promo codes for December 2026, including deals on full synthetic oil changes and other essential maintenance.</description>
+<dc:creator>Kat Merck</dc:creator>
+<content:encoded>We've gathered all the top Valvoline coupons and promo codes for December 2026, including deals on full synthetic oil changes and other essential maintenance.</content:encoded>
+<enclosure url="https://media.wired.com/photos/67b63b93a01a8e23b64ce24a/master/pass/WIRED-Coupons-R2_4.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b93a01a8e23b64ce24a/master/pass/WIRED-Coupons-R2_4.png" medium="image"/>
 </item>
 <item>
 <title>H&amp;R Block Coupon: 25% Off DIY + Tax Pro Assist</title>
@@ -2290,32 +2316,6 @@
 <content:encoded>Commodity memory prices could start falling in early 2027 as weak PC and smartphone demand leaves distribution channels piled with unsold devices, according to Kiwoom Securities . In a December 14 research note seen by The Register , the South Korean financial services firm forecasts NAND flash price declines in the first quarter, followed by DRAM in the second. "Due to a sharp surge in inventory within PC and smartphone distribution channels, the downgrading of specifications for new products, and sluggish demand from Chinese cloud service providers (CSPs), the transition toward price declines for commodity memory is expected to occur sooner than previously anticipated," the note by analyst and senior research fellow Park Yu-ak says, according to a Google Translate rendering. Taiwanese market intelligence firm TrendForce had already predicted that NAND flash prices might fall in early 2027, due to large cutbacks in enterprise SSD orders from those China-based CSPs, but hadn't forecast the same for DRAM. Kiwoom's outlook contrasts with IDC's forecast of constrained supplies and further price rises through 2027, albeit at a slower pace. But Kiwoom says that demand for PCs and smartphones has proven weaker than its already conservative estimates, leading the firm to conclude that contract prices for commodity memory are set to fall below earlier projections. IDC forecasts that PC shipments will fall 13.9 percent to 255 million units in 2026, while smartphone shipments will decline 14 percent to 1.09 billion. Both markets are expected to shrink further in 2027. Cheaper chips would not necessarily mean cheaper devices straight away. Kiwoom says inventories in many PC distribution channels exceed six months' worth, while smartphone inventories have reached about two months. Existing stock could delay any benefit reaching buyers. As a result of the prediction, Kiwoom has cut its share-price target for Samsung Electronics from ₩290,000 ($219) to ₩270,000 ($204). forecasting fourth-quarter earnings below market expectations as contract prices for some memory products weaken. High-bandwidth memory (HBM) used in AI systems is forecast to account for 63 percent of the company's total operating profit by 2028, up from 7 percent this year, according to Kiwoom. ®</content:encoded>
 <enclosure url="https://image.theregister.com/?imageId=5316503&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5316503&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>NASA explains how to stop Mars Odyssey coming back from the dead</title>
-<link>https://www.theregister.com/science/2026/12/14/nasa-explains-how-to-stop-mars-odyssey-coming-back-from-the-dead/5316342</link>
-<guid isPermaLink="false">9722ba33e1aca0e7993bdeaffbe70e49f494427a0db64f8341052c4e71295746</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 17:29:00 +0000</pubDate>
-<description>NASA ended Mars Odyssey's mission last week after more than 25 years orbiting the Red Planet. A reaction wheel failure had forced engineers to rely on fuel-hungry thrusters, leaving the spacecraft with only days of propellant. But retiring an orbiter isn't simply a matter of switching it off. Odyssey program scientist Dr David Smith told The Register how the team made sure the spacecraft would stay off. The shutdown begins by disabling the spacecraft's automatic safeguards. "The first step in the sequence is disabling all fault protection mechanisms, which normally prevent critical systems, like the radio, from being switched off," Smith explained. "Once fault protection and the radio are off, we next open the propellant tank valves to vent all remaining pressure and fuel. Finally, we turn on some heaters to drain the batteries." It seems extreme, but there are good reasons to send the spacecraft past the point of no return. "The purpose of an end-of-mission command sequence is to 'passivate' a spacecraft," Smith explained. "That is, ensure all energy sources are dissipated so that, if the spacecraft is tumbling, it can't inadvertently recharge in sunlight, turn back on and try to phone home." "Future spacecraft may want to use the specific radio frequency Odyssey was using. For the safety of spacecraft currently at Mars as well as future ones, it's best to make sure Odyssey will be quiet." The team had long since developed the end-of-mission sequence and tweaked it in November after the reaction wheel malfunctioned. Odyssey's orbit was not raised before shutdown. Smith told us: "It has low drag, so Odyssey will stay in its current orbit for many decades. The engineering requirement was at least 50 years from launch. We will meet that and then some. The spacecraft's orbit will likely outlive its team and is well beyond the 50-year orbital stability requirement for planetary protection." The remaining NASA and ESA orbiters will handle Mars Relay Network duties in Odyssey's absence. Asked about longer-term plans, a NASA spokesperson pointed to Blue Origin's selection as Mars Telecommunications Network provider . The contract calls for delivery of a new telecommunications orbiter by December 31, 2028, with operations at Mars expected by 2030. "However, please note there is pending litigation," the spokesperson added. "As required by law, NASA has currently suspended performance of the Mars Telecommunications Network contract until the protest is resolved. NASA will comply with all legal requirements regarding suspension of performance." A source close to the matter told The Register that a similar fate awaited ESA's veteran orbiter. As with Odyssey, the spacecraft will likely be left in orbit (there isn’t enough propellant to do much else) and will require a software update to stop it turning itself back on in safe mode after the mission finally ends. Our source told us that the software was written and (as far as they were aware) needed to be uploa</description>
-<dc:creator>Richard Speed</dc:creator>
-<content:encoded>NASA ended Mars Odyssey's mission last week after more than 25 years orbiting the Red Planet. A reaction wheel failure had forced engineers to rely on fuel-hungry thrusters, leaving the spacecraft with only days of propellant. But retiring an orbiter isn't simply a matter of switching it off. Odyssey program scientist Dr David Smith told The Register how the team made sure the spacecraft would stay off. The shutdown begins by disabling the spacecraft's automatic safeguards. "The first step in the sequence is disabling all fault protection mechanisms, which normally prevent critical systems, like the radio, from being switched off," Smith explained. "Once fault protection and the radio are off, we next open the propellant tank valves to vent all remaining pressure and fuel. Finally, we turn on some heaters to drain the batteries." It seems extreme, but there are good reasons to send the spacecraft past the point of no return. "The purpose of an end-of-mission command sequence is to 'passivate' a spacecraft," Smith explained. "That is, ensure all energy sources are dissipated so that, if the spacecraft is tumbling, it can't inadvertently recharge in sunlight, turn back on and try to phone home." "Future spacecraft may want to use the specific radio frequency Odyssey was using. For the safety of spacecraft currently at Mars as well as future ones, it's best to make sure Odyssey will be quiet." The team had long since developed the end-of-mission sequence and tweaked it in November after the reaction wheel malfunctioned. Odyssey's orbit was not raised before shutdown. Smith told us: "It has low drag, so Odyssey will stay in its current orbit for many decades. The engineering requirement was at least 50 years from launch. We will meet that and then some. The spacecraft's orbit will likely outlive its team and is well beyond the 50-year orbital stability requirement for planetary protection." The remaining NASA and ESA orbiters will handle Mars Relay Network duties in Odyssey's absence. Asked about longer-term plans, a NASA spokesperson pointed to Blue Origin's selection as Mars Telecommunications Network provider . The contract calls for delivery of a new telecommunications orbiter by December 31, 2028, with operations at Mars expected by 2030. "However, please note there is pending litigation," the spokesperson added. "As required by law, NASA has currently suspended performance of the Mars Telecommunications Network contract until the protest is resolved. NASA will comply with all legal requirements regarding suspension of performance." A source close to the matter told The Register that a similar fate awaited ESA's veteran orbiter. As with Odyssey, the spacecraft will likely be left in orbit (there isn’t enough propellant to do much else) and will require a software update to stop it turning itself back on in safe mode after the mission finally ends. Our source told us that the software was written and (as far as they were aware) needed to be uploaded to the spacecraft. Then once the time comes, the active software version can be switched to the passivation version and, when a safe mode is triggered (either automatically or manually) that will be that. Mars Express now holds the title of longest operating spacecraft around Mars. If it can be kept going for just over two more years, it will have passed Odyssey's record. ®</content:encoded>
-<enclosure url="https://image.theregister.com/?imageId=5315882&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5315882&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia'</title>
-<link>https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494</link>
-<guid isPermaLink="false">16b68001fc2b7bbcc74d04febb4581693d5084868109335e697108d1a7c1af22</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 17:10:38 +0000</pubDate>
-<description>International police seized millions of dollars in cryptocurrency and disrupted more than 300 servers and domains used by notorious ransomware gang Akira. The Russia-linked crew has targeted tens of thousands of businesses and critical infrastructure providers across Europe, North America, and Asia. The years-long effort, dubbed Operation Dystopia, culminated in a series of actions on December 9, including the arrest of one suspect in Romania who is believed to be a bulletproof hosting provider for Akira and other cybercrime groups. Law enforcement and judicial authorities also imaged more than 750 servers and sent more than 600 notifications to internet service providers about additional servers suspected of being used by Akira in violation of the providers’ terms of service. US authorities seized about $3 million in ransom payments, and beginning in November 2025, started to notify more than 1,650 victims worldwide, including more than 1,000 in America, that they were being targeted by Akira, allowing dozens of US victims to avoid the costs of encryption. The ransomware group, believed to be based in Russia, has carried out at least 1,830 confirmed attacks in the US , targeting school districts, hospitals, financial institutions, and critical infrastructure. As of December, the FBI estimates that American victims had paid roughly $400 million in ransom demands. “The Akira ransomware group profited from a widespread cyber extortion campaign that impacted victims around the world,” FBI Cyber Branch chief Brett Leatherman said in a statement on Monday. “Alongside our partners, the FBI disrupted key infrastructure used by Akira, seized over $3 million in cryptocurrency, and warned more than 1,000 potential victims, allowing dozens to avoid encryption.” Law enforcement and judicial authorities from Finland, France, Germany, Italy, Japan, the Netherlands, Poland, Romania, Sweden, Switzerland, the UK, and the US participated in Operation Dystopia, along with support from private-sector security shops Bitdefender, Intel 471, Group-IB, and Qintel. Akira has been active since March 2023. It’s one of the many splinter groups that emerged after Conti disbanded in 2022, and has remained one of the most prolific ransomware gangs ever since. The group has amassed nearly $241 million in ransomware proceeds since September 2025 and has targeted more than 12,000 victim organizations worldwide since its inception, according to Europol. ®</description>
-<dc:creator>Jessica Lyons</dc:creator>
-<content:encoded>International police seized millions of dollars in cryptocurrency and disrupted more than 300 servers and domains used by notorious ransomware gang Akira. The Russia-linked crew has targeted tens of thousands of businesses and critical infrastructure providers across Europe, North America, and Asia. The years-long effort, dubbed Operation Dystopia, culminated in a series of actions on December 9, including the arrest of one suspect in Romania who is believed to be a bulletproof hosting provider for Akira and other cybercrime groups. Law enforcement and judicial authorities also imaged more than 750 servers and sent more than 600 notifications to internet service providers about additional servers suspected of being used by Akira in violation of the providers’ terms of service. US authorities seized about $3 million in ransom payments, and beginning in November 2025, started to notify more than 1,650 victims worldwide, including more than 1,000 in America, that they were being targeted by Akira, allowing dozens of US victims to avoid the costs of encryption. The ransomware group, believed to be based in Russia, has carried out at least 1,830 confirmed attacks in the US , targeting school districts, hospitals, financial institutions, and critical infrastructure. As of December, the FBI estimates that American victims had paid roughly $400 million in ransom demands. “The Akira ransomware group profited from a widespread cyber extortion campaign that impacted victims around the world,” FBI Cyber Branch chief Brett Leatherman said in a statement on Monday. “Alongside our partners, the FBI disrupted key infrastructure used by Akira, seized over $3 million in cryptocurrency, and warned more than 1,000 potential victims, allowing dozens to avoid encryption.” Law enforcement and judicial authorities from Finland, France, Germany, Italy, Japan, the Netherlands, Poland, Romania, Sweden, Switzerland, the UK, and the US participated in Operation Dystopia, along with support from private-sector security shops Bitdefender, Intel 471, Group-IB, and Qintel. Akira has been active since March 2023. It’s one of the many splinter groups that emerged after Conti disbanded in 2022, and has remained one of the most prolific ransomware gangs ever since. The group has amassed nearly $241 million in ransomware proceeds since September 2025 and has targeted more than 12,000 victim organizations worldwide since its inception, according to Europol. ®</content:encoded>
-<enclosure url="https://image.theregister.com/?imageId=5316500&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5316500&amp;width=800" medium="image"/>
 </item>
 <item>
 <title>81 US agencies hit by AI hack exploiting Microsoft vulnerability – what we know</title>
