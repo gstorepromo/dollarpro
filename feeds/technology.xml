@@ -4,6 +4,188 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Go vs. Rust: PlanetScale programmer helps you pick your poison</title>
+<link>https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840</link>
+<guid isPermaLink="false">55d2f5e46748d80410ec2f2379c5358842de6e16ce069c39e8909d94895eaee7</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Sun, 20 Dec 2026 13:30:00 +0000</pubDate>
+<description>Rewriting code is now relatively easy thanks to AI, and goodness knows there's no shortage of crappy software needing a refresh. So which language to use? Ahmed Darwich , a developer educator at the cloud database company PlanetScale, dissected both the Go and Rust programming languages to reveal their respective advantages and drawbacks. Each language has its place under the sun for very specific reasons, Darwich argued in a blog post . To illustrate, Darwich referenced Laravel PHP, which was recently ported into both a Rust version and, a day later, a Go variant . A subsequent Laravel Cloud benchmark showed Laravel Rust ran 18 times as fast as Laravel PHP, serving 1,774 requests per second, versus 97 requests per second. On the other hand, Go builds take only about a third of the time of Rust’s – 1 minute 4 seconds for Laravel Go vs. 3 minutes 1 second for Laravel Rust, the benchmark reported. “Performance improvements like that don't just happen. They come down to how each language compiles your code, manages memory, and handles concurrency,” Darwich wrote. TL;DR? Use Go for distributed networking services, and Rust for heavy computation with stingy SLAs (or if you need some downtime, which Rust’s long builds handily provide when the boss is looking). Build times or binary bloat Both Go and Rust are statically typed and compile code into native binaries, but their approaches to compilation differ considerably, Darwich explained. During compile time, Rust does a lot of upfront work optimizing and safety checking. Go, in contrast, favors speedy compilation, leaving the dev to catch certain problems, such as data races, in testing with its runtime race detector. “Go, much like its name suggests, is built for build speed,” Darwich wrote. The binary itself is a different story. Rust ships pretty much bare binary code. It checks ownership and borrowing rules at compile time and inserts code to clean up owned values when they go out of scope, dispensing with the need for a garbage collector. Go, on the other hand, embeds an entire Go runtime into the binary to take care of memory cleanup and other tasks when the program actually executes. Dangling pointers or parallel processing These diverse approaches play out differently when it comes to memory management and concurrent operations, Darwich explained. Rust offers memory safety at compile time thanks to the borrow checker, which is basically the language’s airport gate attendant for memory. It verifies that references don’t outlive the data they point to, while Rust’s ownership rules tell the compiler when to drop values and free their memory. In contrast, Go treats memory more like a party bus, allowing heap allocations to pile on and having a garbage collector occasionally police the group to boot the deadweight. So, RAM usage may balloon and the performance may suffer. But, hey, it compiles. Go excels at concurrency, however, thanks to a bundled scheduler that can map a large number of goroutines</description>
+<dc:creator>Joab Jackson</dc:creator>
+<content:encoded>Rewriting code is now relatively easy thanks to AI, and goodness knows there's no shortage of crappy software needing a refresh. So which language to use? Ahmed Darwich , a developer educator at the cloud database company PlanetScale, dissected both the Go and Rust programming languages to reveal their respective advantages and drawbacks. Each language has its place under the sun for very specific reasons, Darwich argued in a blog post . To illustrate, Darwich referenced Laravel PHP, which was recently ported into both a Rust version and, a day later, a Go variant . A subsequent Laravel Cloud benchmark showed Laravel Rust ran 18 times as fast as Laravel PHP, serving 1,774 requests per second, versus 97 requests per second. On the other hand, Go builds take only about a third of the time of Rust’s – 1 minute 4 seconds for Laravel Go vs. 3 minutes 1 second for Laravel Rust, the benchmark reported. “Performance improvements like that don't just happen. They come down to how each language compiles your code, manages memory, and handles concurrency,” Darwich wrote. TL;DR? Use Go for distributed networking services, and Rust for heavy computation with stingy SLAs (or if you need some downtime, which Rust’s long builds handily provide when the boss is looking). Build times or binary bloat Both Go and Rust are statically typed and compile code into native binaries, but their approaches to compilation differ considerably, Darwich explained. During compile time, Rust does a lot of upfront work optimizing and safety checking. Go, in contrast, favors speedy compilation, leaving the dev to catch certain problems, such as data races, in testing with its runtime race detector. “Go, much like its name suggests, is built for build speed,” Darwich wrote. The binary itself is a different story. Rust ships pretty much bare binary code. It checks ownership and borrowing rules at compile time and inserts code to clean up owned values when they go out of scope, dispensing with the need for a garbage collector. Go, on the other hand, embeds an entire Go runtime into the binary to take care of memory cleanup and other tasks when the program actually executes. Dangling pointers or parallel processing These diverse approaches play out differently when it comes to memory management and concurrent operations, Darwich explained. Rust offers memory safety at compile time thanks to the borrow checker, which is basically the language’s airport gate attendant for memory. It verifies that references don’t outlive the data they point to, while Rust’s ownership rules tell the compiler when to drop values and free their memory. In contrast, Go treats memory more like a party bus, allowing heap allocations to pile on and having a garbage collector occasionally police the group to boot the deadweight. So, RAM usage may balloon and the performance may suffer. But, hey, it compiles. Go excels at concurrency, however, thanks to a bundled scheduler that can map a large number of goroutines onto a small set of runtime-managed threads, minimizing context-switching overhead. “This makes running thousands of concurrent tasks trivial in Go,” Darwich wrote. That’s a trickier task in Rust, which lacks a built-in async runtime and could run up against operating system limits if each task were given its own thread. Many Rustaceans turn to the Tokio async library , which, according to Darwich, minimizes the number of threads needed. “You still have to manage async/await yourself though,” Darwich noted. Rust or bust? Go or no? The programming language wars are always great fun to tune into, though they’ve been increasingly practical of late. PlanetScale uses both Go and Rust for its own services. The Postgres-sharding Neki and the MySQL-sharding Vitess are both written in Go. Sharding spreads data across multiple database instances, making low-latency networking particularly important for high-volume distributed workloads. In contrast, the company’s Postgres full-text search extensions TIN and Lead are Rust-laden, where cramming code straight into Postgres’ C internals is worth the longer build times. As always, “Use the best tool for the job,” Darwich concluded. ®</content:encoded>
+<enclosure url="https://image.theregister.com/?imageId=5317854&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5317854&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>What is the meaning of a blue dot next to an Android text message?</title>
+<link>https://www.engadget.com/2345352/what-blue-dot-on-android-texts-means</link>
+<guid isPermaLink="false">2b6e5874628dfc1e50337851022f3804720a0ba088195a42f415503638f737bc</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Sun, 20 Dec 2026 13:15:00 +0000</pubDate>
+<description>Spotted a blue dot next to a contact in Google Messages? Here's what that icon means for your Android texts, read receipts and encryption.</description>
+<dc:creator>staff@engadget.com (Jules Wang)</dc:creator>
+<content:encoded>Spotted a blue dot next to a contact in Google Messages? Here's what that icon means for your Android texts, read receipts and encryption.</content:encoded>
+<enclosure url="https://www.engadget.com/img/gallery/what-is-the-meaning-of-a-blue-dot-next-to-an-android-text-message/l-intro-1796827204.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/what-is-the-meaning-of-a-blue-dot-next-to-an-android-text-message/l-intro-1796827204.jpg" medium="image"/>
+</item>
+<item>
+<title>Why are long-lasting electronics rarely sold these days?</title>
+<link>https://www.engadget.com/2345025/why-long-lasting-electronics-rarely-sold</link>
+<guid isPermaLink="false">caa8a81c0abc2ffe61dd793dbc42a19d69cb2da20acd9ac971ee934ca406a809</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Sun, 20 Dec 2026 13:15:00 +0000</pubDate>
+<description>Planned obsolescence is often the first reason given for short-lived electronics, but there's more to this issue.</description>
+<dc:creator>staff@engadget.com (Max Sheridan)</dc:creator>
+<content:encoded>Planned obsolescence is often the first reason given for short-lived electronics, but there's more to this issue.</content:encoded>
+<enclosure url="https://www.engadget.com/img/gallery/why-are-long-lasting-electronics-rarely-sold-these-days/l-intro-1796847024.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/why-are-long-lasting-electronics-rarely-sold-these-days/l-intro-1796847024.jpg" medium="image"/>
+</item>
+<item>
+<title>The US is supercharging car dependency</title>
+<link>https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit</link>
+<guid isPermaLink="false">f10cdb5d9781640c6011515c6e355f956a8d0b22732a5502d7941fb793455501</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Sun, 20 Dec 2026 13:00:00 +0000</pubDate>
+<description>Image: Getty Images | Getty Images This is The Stepback , a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins . The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here . The Stepback is taking next Sunday off for the holidays. See you on January 3rd, 2027. How it started Hours into his second term as president, Donald Trump went to work on one of his central campaign promises: signing an executive order to immediately halt federal funding for electric vehicle charging stations. But the order, titled "Unleashing American Energy," also included anot … Read the full story at The Verge.</description>
+<dc:creator>Andrew Hawkins</dc:creator>
+<content:encoded>Image: Getty Images | Getty Images This is The Stepback , a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins . The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here . The Stepback is taking next Sunday off for the holidays. See you on January 3rd, 2027. How it started Hours into his second term as president, Donald Trump went to work on one of his central campaign promises: signing an executive order to immediately halt federal funding for electric vehicle charging stations. But the order, titled "Unleashing American Energy," also included anot … Read the full story at The Verge.</content:encoded>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>The Best AT&amp;T iPhone Deals: Trade-Ins, Plans, and iPhone Models</title>
+<link>https://www.wired.com/story/best-atandt-iphone-deal</link>
+<guid isPermaLink="false">83b09b77992c45ff1c6edbe46a5f1268b0881f95493fa686cc382510f6747864</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Sun, 20 Dec 2026 12:30:00 +0000</pubDate>
+<description>We looked through the best AT&amp;T iPhone deals to help you get your dream Apple smartphone.</description>
+<dc:creator>Simon Hill</dc:creator>
+<content:encoded>We looked through the best AT&amp;T iPhone deals to help you get your dream Apple smartphone.</content:encoded>
+<enclosure url="https://media.wired.com/photos/68cb83e86a7338e553645554/master/pass/iPhone%2017%20Sage%20SOURCE%20Julian%20Chokkattu.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/68cb83e86a7338e553645554/master/pass/iPhone%2017%20Sage%20SOURCE%20Julian%20Chokkattu.jpg" medium="image"/>
+</item>
+<item>
+<title>What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.</title>
+<link>https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer</link>
+<guid isPermaLink="false">784ec433b8e4727b532dc9993a74c2c2dca6032fb11d4464e1ea26df7382c1a2</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Sun, 20 Dec 2026 12:05:36 +0000</pubDate>
+<description>In November 2026, Earth crossed a temperature threshold that sounded alarm bells around the world. For the first time in modern recordkeeping, the average global surface air temperature for an entire month was more than 2° Celsius (3.6° Fahrenheit) warmer than in the preindustrial era. Two degrees might seem small, but rising temperatures have consequences that are becoming increasingly evident in everyday life. Read full article Comments</description>
+<dc:creator>Shuang-Ye Wu, The Conversation</dc:creator>
+<content:encoded>In November 2026, Earth crossed a temperature threshold that sounded alarm bells around the world. For the first time in modern recordkeeping, the average global surface air temperature for an entire month was more than 2° Celsius (3.6° Fahrenheit) warmer than in the preindustrial era. Two degrees might seem small, but rising temperatures have consequences that are becoming increasingly evident in everyday life. Read full article Comments</content:encoded>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>This Screen-Free Digital Camera Makes It Painless to Print Photos</title>
+<link>https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless</link>
+<guid isPermaLink="false">3cf8671b0f0af9ba1d0db8acb12eb2ab4be591d222b862751b0cf0158761d9da</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+<description>Tired of AI-polished smartphone photos? Rolling Square’s Await gives you charming, grainy snaps and automates the trip to the print shop.</description>
+<dc:creator>Julian Chokkattu</dc:creator>
+<content:encoded>Tired of AI-polished smartphone photos? Rolling Square’s Await gives you charming, grainy snaps and automates the trip to the print shop.</content:encoded>
+<enclosure url="https://media.wired.com/photos/6b21d05f44848602c18cd079/master/pass/DSC_0722.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b21d05f44848602c18cd079/master/pass/DSC_0722.jpg" medium="image"/>
+</item>
+<item>
+<title>OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</link>
+<guid isPermaLink="false">8eb530568dbecf8eab5cd348184f741e47e1140104e57c84d361bbff801ceffd</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Sun, 20 Dec 2026 11:59:15 +0000</pubDate>
+<description>OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually worded X post , OpenAI scientist Dan Roberts said the company had made a "millennial update" to its online repository of mathematics results , claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture. The conjecture is one of seven Millennium Prize problems that are widely considered s … Read the full story at The Verge.</description>
+<dc:creator>Robert Hart</dc:creator>
+<content:encoded>OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually worded X post , OpenAI scientist Dan Roberts said the company had made a "millennial update" to its online repository of mathematics results , claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture. The conjecture is one of seven Millennium Prize problems that are widely considered s … Read the full story at The Verge.</content:encoded>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>The US Has a Poop Problem, and Congress Just Made It Worse</title>
+<link>https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse</link>
+<guid isPermaLink="false">4accbc8008c5c79c4ad981fcea12663a7fc7828d507790cef01ee8d0f07601a5</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Sun, 20 Dec 2026 11:30:00 +0000</pubDate>
+<description>BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste.</description>
+<dc:creator>Kenny Torrella</dc:creator>
+<content:encoded>BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste.</content:encoded>
+<enclosure url="https://media.wired.com/photos/6b22c25be9f5edbd1c777028/master/pass/climate-animal-manure-congress.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b22c25be9f5edbd1c777028/master/pass/climate-animal-manure-congress.jpg" medium="image"/>
+</item>
+<item>
+<title>The Best Aer Deals (2026): 15% Off Travel Backpacks, Slings, and More</title>
+<link>https://www.wired.com/story/best-aer-deals-december-2026</link>
+<guid isPermaLink="false">e5a40075ee9453b9dccfe2982c115e3af2954640f117a4bfc72474de26b923ef</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Sun, 20 Dec 2026 11:15:00 +0000</pubDate>
+<description>Our favorite commuter, weekend, and travel backpacks are a clean 15 percent off, with fast and free holiday shipping too.</description>
+<dc:creator>Cooper Fleishman</dc:creator>
+<content:encoded>Our favorite commuter, weekend, and travel backpacks are a clean 15 percent off, with fast and free holiday shipping too.</content:encoded>
+<enclosure url="https://media.wired.com/photos/6b25b7c269822405d39bdac9/master/pass/Aer-Quietly-Dropped-the-Price-on-Last-Year%E2%80%99s-Best-Backpacks.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b25b7c269822405d39bdac9/master/pass/Aer-Quietly-Dropped-the-Price-on-Last-Year%E2%80%99s-Best-Backpacks.jpg" medium="image"/>
+</item>
+<item>
+<title>10 Best Coffee Subscriptions (2026), Tested by Caffeine Hounds</title>
+<link>https://www.wired.com/story/best-coffee-subscription</link>
+<guid isPermaLink="false">f75df19c1d4a68b1af2bff13c88652a4de2b3e89d1802e13b2011b5b54934982</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Sun, 20 Dec 2026 11:06:00 +0000</pubDate>
+<description>We tried dozens of the best coffee subscriptions to find freshly roasted, delicious coffee for every taste.</description>
+<dc:creator>Matthew Korfhage</dc:creator>
+<content:encoded>We tried dozens of the best coffee subscriptions to find freshly roasted, delicious coffee for every taste.</content:encoded>
+<enclosure url="https://media.wired.com/photos/6ab5b6a391f3c7f71908e5ec/master/pass/I-Tried-Dozens-of-Roasters.-These-Are-the-10-Best-Coffee-Subscriptions.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6ab5b6a391f3c7f71908e5ec/master/pass/I-Tried-Dozens-of-Roasters.-These-Are-the-10-Best-Coffee-Subscriptions.jpg" medium="image"/>
+</item>
+<item>
+<title>I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up</title>
+<link>https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up</link>
+<guid isPermaLink="false">9133c3409d48cb6e1076c4567342b8a3f3bb1f1a01aa6280ee01e2792a2cc386</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Sun, 20 Dec 2026 10:30:00 +0000</pubDate>
+<description>OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.</description>
+<dc:creator>Reece Rogers</dc:creator>
+<content:encoded>OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.</content:encoded>
+<enclosure url="https://media.wired.com/photos/6b25bc7dea3a6017c8ff353d/master/pass/Gear_I%20Let%20OpenAI%E2%80%99s%20Skydive%20Loose%20on%20My%20iPhone%E2%80%94and%20I%20Could%20Barely%20Keep%20Up_v2.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b25bc7dea3a6017c8ff353d/master/pass/Gear_I%20Let%20OpenAI%E2%80%99s%20Skydive%20Loose%20on%20My%20iPhone%E2%80%94and%20I%20Could%20Barely%20Keep%20Up_v2.jpg" medium="image"/>
+</item>
+<item>
+<title>‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams</title>
+<link>https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams</link>
+<guid isPermaLink="false">a70a507dbaa90b8ba85e2e2d49cb616906641f58df64c3e74254b85032748d9b</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Sun, 20 Dec 2026 07:00:03 +0000</pubDate>
+<description>Tech is making it easier than ever for fraudsters to impersonate people, but there are ways to protect yourself Your sister calls and says her bank card has been stolen and she needs to borrow some money. It seems out of character but she sounds desperate and of course you want to help. But before you arrange to transfer the cash, you ask for your family’s safe word. At that point the phone line goes dead. Continue reading...</description>
+<dc:creator>Hilary Osborne</dc:creator>
+<content:encoded>Tech is making it easier than ever for fraudsters to impersonate people, but there are ways to protect yourself Your sister calls and says her bank card has been stolen and she needs to borrow some money. It seems out of character but she sounds desperate and of course you want to help. But before you arrange to transfer the cash, you ask for your family’s safe word. At that point the phone line goes dead. Continue reading...</content:encoded>
+<enclosure url="https://i.guim.co.uk/img/media/ce0845237069786721d28e9ed0614fff296f3c35/2088_419_5104_4082/master/5104.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=aa19f1a44a844f089a7e4317b8ede188" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/ce0845237069786721d28e9ed0614fff296f3c35/2088_419_5104_4082/master/5104.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=aa19f1a44a844f089a7e4317b8ede188" medium="image"/>
+</item>
+<item>
+<title>Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor</title>
+<link>https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse</link>
+<guid isPermaLink="false">c2d8c901aa55df0c01d72b07b315fc2e47323620342a0bf0a7cd2c63c282e711</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Sun, 20 Dec 2026 02:27:23 +0000</pubDate>
+<description>With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day of the now-familiar “we are informing you we have been the victim of a cyber-attack and your information was compromised” email from seemingly every retailer we’ve ever bought something from has some comparing it to an advent calendar but for hackers. It could just be the start. Continue reading...</description>
+<dc:creator>Josh Taylor</dc:creator>
+<content:encoded>With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day of the now-familiar “we are informing you we have been the victim of a cyber-attack and your information was compromised” email from seemingly every retailer we’ve ever bought something from has some comparing it to an advent calendar but for hackers. It could just be the start. Continue reading...</content:encoded>
+<enclosure url="https://i.guim.co.uk/img/media/016b42ef5b3365037da639af246c11a0b8ad800a/468_0_4680_3744/master/4680.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=43f71b9979e5460d4c5af05fa35589a9" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/016b42ef5b3365037da639af246c11a0b8ad800a/468_0_4680_3744/master/4680.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=43f71b9979e5460d4c5af05fa35589a9" medium="image"/>
+</item>
+<item>
 <title>What do the different lines mean on Google Maps?</title>
 <link>https://www.engadget.com/2345348/google-maps-different-lines-meaning</link>
 <guid isPermaLink="false">56b6ea639ddded0c7281e6d0d33b384a153fb9cbb8972f47ab90f532f6c08387</guid>
@@ -249,32 +431,6 @@
 <content:encoded>Drifted off mid-video and woke up to a dead battery? See how Android apps like SleepGuard and StillAsleep pause playback when you fall asleep.</content:encoded>
 <enclosure url="https://www.engadget.com/img/gallery/these-android-apps-can-stop-video-playback-when-you-accidentally-fall-asleep/l-intro-1796922481.jpg" type="image/jpeg"/>
 <media:content url="https://www.engadget.com/img/gallery/these-android-apps-can-stop-video-playback-when-you-accidentally-fall-asleep/l-intro-1796922481.jpg" medium="image"/>
-</item>
-<item>
-<title>Why your smartwatch battery dies so fast in cold weather (and how to prevent it)</title>
-<link>https://www.engadget.com/2345283/smartwatch-battery-dies-fast-cold-weather</link>
-<guid isPermaLink="false">467ebc3a7970d3db49986f393dbff8a7c5a5100e705ea7ac89de3c95c6a8074d</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sat, 19 Dec 2026 18:30:00 +0000</pubDate>
-<description>Frozen commutes, snowy trails and Canadian winter mornings all test a smartwatch. A few small habits decide whether it lasts until dinner or quits by lunch.</description>
-<dc:creator>staff@engadget.com (Roger Fingas)</dc:creator>
-<content:encoded>Frozen commutes, snowy trails and Canadian winter mornings all test a smartwatch. A few small habits decide whether it lasts until dinner or quits by lunch.</content:encoded>
-<enclosure url="https://www.engadget.com/img/gallery/why-your-smartwatch-battery-dies-so-fast-in-cold-weather-and-how-to-prevent-it/l-intro-1797265952.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/why-your-smartwatch-battery-dies-so-fast-in-cold-weather-and-how-to-prevent-it/l-intro-1797265952.jpg" medium="image"/>
-</item>
-<item>
-<title>How your phone's photos reveal your location through metadata</title>
-<link>https://www.engadget.com/2339685/phone-photos-reveal-location-through-metadata</link>
-<guid isPermaLink="false">24fba442b3354ca830ef58cbcd6a270953680cd1ed5a4fbe0c40f1eda4bdc7c5</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sat, 19 Dec 2026 18:15:00 +0000</pubDate>
-<description>Your coordinates are embedded into your photos, but you can wipe them clean.</description>
-<dc:creator>staff@engadget.com (Gabriela Vătu)</dc:creator>
-<content:encoded>Your coordinates are embedded into your photos, but you can wipe them clean.</content:encoded>
-<enclosure url="https://www.engadget.com/img/gallery/how-your-phones-photos-reveal-your-location-through-metadata/l-intro-1796750756.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-your-phones-photos-reveal-your-location-through-metadata/l-intro-1796750756.jpg" medium="image"/>
 </item>
 <item>
 <title>These are our favorite on-sale gifts you can still grab ahead of Christmas</title>
@@ -641,19 +797,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg" medium="image"/>
 </item>
 <item>
-<title>FTC and DOJ say that reverse acquihires need to go through antitrust review</title>
-<link>https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust</link>
-<guid isPermaLink="false">459b9f1e320ff2ad340c5eb62613d860287b268c6538e685abcfbba74da5da74</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 22:37:33 +0000</pubDate>
-<description>Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these "reverse acquihires" saying that the deals still need to be reported as required by antitrust law, according to Bloomberg , and that failing to do so could result in legal action against them. That could apply to arrangements like Microsoft's 2024 deal for Inflection AI that included bringing on co-founder Mustafa Suleyman, who is now the CEO of Microsoft AI, most of its … Read the full story at The Verge.</description>
-<dc:creator>Jay Peters</dc:creator>
-<content:encoded>Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these "reverse acquihires" saying that the deals still need to be reported as required by antitrust law, according to Bloomberg , and that failing to do so could result in legal action against them. That could apply to arrangements like Microsoft's 2024 deal for Inflection AI that included bringing on co-founder Mustafa Suleyman, who is now the CEO of Microsoft AI, most of its … Read the full story at The Verge.</content:encoded>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Verizon Is Offering Bundles on Our Favorite Android Phones</title>
 <link>https://www.wired.com/story/verizon-samsung-google-december-2026-promotion</link>
 <guid isPermaLink="false">2ca2479f0264f7dadbcac568cb6b12d294668cba07619d690053242bc7ec40e9</guid>
@@ -769,19 +912,6 @@
 <content:encoded>Select Samsung Wallet users can get a free Samsung Cash card for using tap-to-pay this holiday season.</content:encoded>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/Samsung-tap-to-pay.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/Samsung-tap-to-pay.jpg" medium="image"/>
-</item>
-<item>
-<title>Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday</title>
-<link>https://www.theverge.com/games/1059335/vampire-survivors-party-poncle</link>
-<guid isPermaLink="false">667e456de529f2908b55cf75ab4af5146b3f696e6c2170b5dc2a18c99168bb5e</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 19:01:12 +0000</pubDate>
-<description>Vampire Survivors developer Poncle's next title is Vampire Party , a party game with a retro style where you throw rocks at your opponents. It's out now on Steam , and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo 64 multiplayer classics such as Super Smash Bros. and Mario Party. You pick your character from a Super Smash Bros. -like character selection screen, hop into a match, and throw rocks and missiles or use special weapons against three other players. It's all very silly. You can play solo with CPUs or play with your friends with local or online mul … Read the full story at The Verge.</description>
-<dc:creator>Jay Peters</dc:creator>
-<content:encoded>Vampire Survivors developer Poncle's next title is Vampire Party , a party game with a retro style where you throw rocks at your opponents. It's out now on Steam , and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo 64 multiplayer classics such as Super Smash Bros. and Mario Party. You pick your character from a Super Smash Bros. -like character selection screen, hop into a match, and throw rocks and missiles or use special weapons against three other players. It's all very silly. You can play solo with CPUs or play with your friends with local or online mul … Read the full story at The Verge.</content:encoded>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>Dozens of ICE critics may be unmasked as judge declines to block data demands</title>
@@ -979,6 +1109,19 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/10/Galaxy-Z8-1-1152x648.jpg" medium="image"/>
 </item>
 <item>
+<title>Anthropic paid UK staff £1.2m on average last year</title>
+<link>https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year</link>
+<guid isPermaLink="false">bc36e9e554bbbfe01d907f4f2f17c81c119f571de29da73d89b908817ab586eb</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 14:57:29 +0000</pubDate>
+<description>AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is almost double what the AI developer spent on staff pay in the UK the year before, when the average package was £560,000. Continue reading...</description>
+<dc:creator>Lauren Almeida</dc:creator>
+<content:encoded>AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is almost double what the AI developer spent on staff pay in the UK the year before, when the average package was £560,000. Continue reading...</content:encoded>
+<enclosure url="https://i.guim.co.uk/img/media/67f42190b143c9d90cc3711e7cdaa019b4359603/359_0_3335_2668/master/3335.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a96119a5782326b78fdeeb2188a48d06" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/67f42190b143c9d90cc3711e7cdaa019b4359603/359_0_3335_2668/master/3335.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a96119a5782326b78fdeeb2188a48d06" medium="image"/>
+</item>
+<item>
 <title>My Favorite Stick Vac, the Levoit VortexIQ Pro, Is 50% Off</title>
 <link>https://www.wired.com/story/levoit-vortexiq-pro-cordless-vacuum-deal</link>
 <guid isPermaLink="false">84a33ad84906dd3ccacd6d92d9926d31e8a920c6d5e98e55a967321b966cd986</guid>
@@ -1148,19 +1291,6 @@
 <media:content url="https://media.wired.com/photos/6ac027cfd5ba006200028110/master/pass/Best%20Gifts%20Under%20$25%20102026%20top%20art%20SOURCE%20Amazon.jpg" medium="image"/>
 </item>
 <item>
-<title>20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors</title>
-<link>https://www.wired.com/story/the-20-most-wired-books-of-all-time</link>
-<guid isPermaLink="false">39370dba618bdf4e6db59ac7f8ac0f5d514a87c1999a649e8d57a436f10a2c51</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
-<description>Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.</description>
-<dc:creator>WIRED Staff</dc:creator>
-<content:encoded>Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.</content:encoded>
-<enclosure url="https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg" medium="image"/>
-</item>
-<item>
 <title>What to Watch: The 20 Best Movies About Technology, AI, and Surveillance</title>
 <link>https://www.wired.com/story/the-20-most-wired-movies-of-all-time</link>
 <guid isPermaLink="false">39338d607262b22e8f09ee587c316652f023d596064a2559a25522eee546e35c</guid>
@@ -1172,6 +1302,19 @@
 <content:encoded>The best movies can either tighten our grip on our tech-accelerated reality or take us completely, blissfully out of it.</content:encoded>
 <enclosure url="https://media.wired.com/photos/6b1b6d70e6f11bb385c50787/master/pass/Get-WIRED-Movies-Culture.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b1b6d70e6f11bb385c50787/master/pass/Get-WIRED-Movies-Culture.jpg" medium="image"/>
+</item>
+<item>
+<title>20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors</title>
+<link>https://www.wired.com/story/the-20-most-wired-books-of-all-time</link>
+<guid isPermaLink="false">39370dba618bdf4e6db59ac7f8ac0f5d514a87c1999a649e8d57a436f10a2c51</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
+<description>Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.</description>
+<dc:creator>WIRED Staff</dc:creator>
+<content:encoded>Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.</content:encoded>
+<enclosure url="https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg" medium="image"/>
 </item>
 <item>
 <title>Enterprises eye PostgreSQL escape route from Oracle</title>
@@ -1538,19 +1681,6 @@
 <media:content url="https://image.theregister.com/?imageId=5317498&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>Apple and Micron announce $8.5 billion deal for American-made memory</title>
-<link>https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory</link>
-<guid isPermaLink="false">776991636bab9f07b186e02693f241da0e0d01a0da55d14dc466e1940bba67f6</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 19:51:27 +0000</pubDate>
-<description>Micron and Apple have announced an expansion of their existing partnership to bring domestically produced LPDDR5X memory to Apple's cellular modems, with production expected to begin in 2028. The agreement will see Micron commit more than $1 billion to the expansion of an existing production facility in Manassas, Virginia. The partnership represents a reported $8.5 billion of "direct financial commitments," according to Micron. Neither company has offered a breakdown of that figure, though it is tied to memory purchases. A little background In June 2025, Micron finalized an agreement to receive as much as $275 million in CHIPS Act funding to expand and modernize the Manassas production facility. In May 2026, the company began 1α DRAM production at the recently upgraded site. The company first announced delivery of its 1α DRAM in January 2021, with production underway at Micron's Taiwan fabs. The December 16 announcement represents Micron's commitment of another $1 billion or more for additional expansion into LPDDR5X production, backed by Apple's purchasing commitments. The additional investment will bring Micron's total commitment to the Virginia facility to "more than $3.5 billion," according to the RAM maker. Read full article Comments</description>
-<dc:creator>Nick Indge</dc:creator>
-<content:encoded>Micron and Apple have announced an expansion of their existing partnership to bring domestically produced LPDDR5X memory to Apple's cellular modems, with production expected to begin in 2028. The agreement will see Micron commit more than $1 billion to the expansion of an existing production facility in Manassas, Virginia. The partnership represents a reported $8.5 billion of "direct financial commitments," according to Micron. Neither company has offered a breakdown of that figure, though it is tied to memory purchases. A little background In June 2025, Micron finalized an agreement to receive as much as $275 million in CHIPS Act funding to expand and modernize the Manassas production facility. In May 2026, the company began 1α DRAM production at the recently upgraded site. The company first announced delivery of its 1α DRAM in January 2021, with production underway at Micron's Taiwan fabs. The December 16 announcement represents Micron's commitment of another $1 billion or more for additional expansion into LPDDR5X production, backed by Apple's purchasing commitments. The additional investment will bring Micron's total commitment to the Virginia facility to "more than $3.5 billion," according to the RAM maker. Read full article Comments</content:encoded>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Micron_RAM_Facility_Manassas_Virginia-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Micron_RAM_Facility_Manassas_Virginia-1152x648.jpg" medium="image"/>
-</item>
-<item>
 <title>China can have our AI chip hand-me-downs when we've outgrown them, says Uncle Sam's bean counter</title>
 <link>https://www.theregister.com/public-sector/2026/12/17/china-can-have-our-ai-chip-hand-me-downs-when-weve-outgrown-them-says-uncle-sams-bean-counter/5317454</link>
 <guid isPermaLink="false">2edb9ab3b87b2cbf3537ace38a0b2db48f92b6370c0984ff33505fafacfacda0</guid>
@@ -1575,19 +1705,6 @@
 <content:encoded>The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren’t buying it.</content:encoded>
 <enclosure url="https://media.wired.com/photos/6b2419cae90a304bb7ec038a/master/pass/GettyImages-2310361638.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b2419cae90a304bb7ec038a/master/pass/GettyImages-2310361638.jpg" medium="image"/>
-</item>
-<item>
-<title>US commerce secretary faces furious bipartisan grilling over Nvidia chips in China</title>
-<link>https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia</link>
-<guid isPermaLink="false">4aabe6b5cf891da8fff3b3038f03a662e7b68de7b5ca07838246599a6a73d9b5</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 19:15:50 +0000</pubDate>
-<description>Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, faced a furious committee of senators on Thursday who grilled him with questions about China’s access to advanced artificial intelligence chips from Nvidia and whether he made policy decisions that benefited his own family. Senators from both parties pressed Lutnick on why the Singaporean cloud computing company Megaspeed, which is accused of diverting chips to China, was not put on a government trade blacklist sooner. Lutnick spent the majority of the hearing deferring the responsibility for that decision to US trade representatives. Continue reading...</description>
-<dc:creator>David Smith in Washington and Johana Bhuiyan</dc:creator>
-<content:encoded>Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, faced a furious committee of senators on Thursday who grilled him with questions about China’s access to advanced artificial intelligence chips from Nvidia and whether he made policy decisions that benefited his own family. Senators from both parties pressed Lutnick on why the Singaporean cloud computing company Megaspeed, which is accused of diverting chips to China, was not put on a government trade blacklist sooner. Lutnick spent the majority of the hearing deferring the responsibility for that decision to US trade representatives. Continue reading...</content:encoded>
-<enclosure url="https://i.guim.co.uk/img/media/1f52d4114eae1e2baaf762573c06598e5cdd2cb4/268_0_6035_4827/master/6035.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e03f821c18c52d0fd4bba8f5be5b0ad7" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/1f52d4114eae1e2baaf762573c06598e5cdd2cb4/268_0_6035_4827/master/6035.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e03f821c18c52d0fd4bba8f5be5b0ad7" medium="image"/>
 </item>
 <item>
 <title>Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years</title>
@@ -1824,19 +1941,6 @@
 <media:content url="https://i.guim.co.uk/img/media/de38ed069a25b74ed73272559d522330463e1147/292_30_3679_2942/master/3679.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=197c6147393730e17f5662b5a4e64226" medium="image"/>
 </item>
 <item>
-<title>TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app</title>
-<link>https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission</link>
-<guid isPermaLink="false">2e4d7e40a4f249324240b34c0e097e22cc061793da47edfc8ecf3885a3d87cfb</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 13:16:11 +0000</pubDate>
-<description>European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the social media company to make changes to its app. The EU executive body said the Chinese-owned platform had neglected the harmful impact of its “addictive design” on users, especially minors and vulnerable adults, leading to “excessive and compulsive use of the app”. Continue reading...</description>
-<dc:creator>Jennifer Rankin in Brussels</dc:creator>
-<content:encoded>European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the social media company to make changes to its app. The EU executive body said the Chinese-owned platform had neglected the harmful impact of its “addictive design” on users, especially minors and vulnerable adults, leading to “excessive and compulsive use of the app”. Continue reading...</content:encoded>
-<enclosure url="https://i.guim.co.uk/img/media/bf83f57cae3fc83bbc4f6febd796355ec3038e10/312_0_2502_2001/master/2502.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3eabfde6fb1e56e34faa67ca34cd91e0" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/bf83f57cae3fc83bbc4f6febd796355ec3038e10/312_0_2502_2001/master/2502.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3eabfde6fb1e56e34faa67ca34cd91e0" medium="image"/>
-</item>
-<item>
 <title>Google coughs up $1B payout after switching Gemini on for kids</title>
 <link>https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278</link>
 <guid isPermaLink="false">4a1cc9069da1779e9fb5ec52e4a8c7d3cc51a1bc47cb8e63404b0cab7248d689</guid>
@@ -1887,6 +1991,19 @@
 <content:encoded>Welcome back to PWNED, where we take a closer look at others' mistakes so we can hopefully learn from them. Today, we're talking about a backup file placement that wasn't very smart. Our story of stupidity comes courtesy of Maxence Lassus, founder of AI customer response company Asterias . When Lassus was working for a client on a migration, he noticed something was wrong. "A growing business hired me to migrate their monolithic web app to a containerized Docker setup," Lassus said. "While doing a preliminary scan of their production virtual private server, I noticed their reverse proxy was serving static assets directly from a shared /var/www/ directory without any directory access restrictions." If you're not familiar with Linux web servers, /var/www is a common location for storing website files. If an administrator has misconfigured their reverse proxy to point at /var/www instead of a dedicated subfolder inside it, without access restrictions, anyone can get to them by typing https://www.thisdomain.com/filename. So Lassus pointed his web browser at https://www.clientsdomain.com/backup.sql to see what would happen, and a 4.2 GB file started downloading. Files with the .sql extension contain SQL statements and are commonly used to store database dumps, such as backups of MySQL databases. It's relatively easy to import such a dump into a compatible MySQL server and read the data it contains. And here the file was on the open web for anyone to download. The web server, which was Nginx, was configured to use a default MIME type for files with unrecognized extensions (including .sql), apparently prompting the browser to download the file rather than display its contents, as it would with a JPEG image. "It turned out that six months earlier, a junior developer wanted to create a manual backup before performing a risky database schema migration. Rather than saving the MySQL dump to a protected directory outside the web root or piping it directly to an encrypted S3 bucket, they ran mysqldump &gt; backup.sql directly inside the public HTML directory," Lassus said. And this backup.sql file had user emails and phone numbers in cleartext, plaintext API credentials for internal services, and bcrypt password hashes. This was definitely enough info to cause a lot of trouble. Worse still, Lassus was able to tell that it had been accessed. "When I checked their access logs, the URL had already been hit multiple times over several months by automated Chinese and Russian botnets scanning common file names like backup.sql, dump.sql, and db.tar.gz," he told us. "The company had suffered a catastrophic data breach without ever realizing it, simply because someone dumped a database file directly into the public web root." To resolve the problem, Lassus took the server offline, wiped all files out of public directories, and rotated every secret that the company had. "It is a classic lesson: sophisticated threat actors don't need zero-day exploits when teams literally leave raw database dumps on their public homepage," Lassus said. ®</content:encoded>
 <enclosure url="https://image.theregister.com/?imageId=5317152&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5317152&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’</title>
+<link>https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama</link>
+<guid isPermaLink="false">0f4a98992da798f75c973f63424fd2787d9c43b31ba81e37e89df4b8ab5fbe78</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 12:02:40 +0000</pubDate>
+<description>The Gone With the Wind star who died in 1960 will feature in a 20 episode series as ‘a handsome playboy’ in a Christmas set story An AI-generated likeness of Hollywood golden age great Clark Gable is to feature in a 20-episode “microdrama”, after his son licensed Gable’s image to AI film-makers. According to Entertainment Weekly , Gable, who died in 1960 aged 59, will appear in a short-form story The King of Hollywood alongside the licensed image of Bettie Page, the celebrated 1950s model, on the Shortical platform. Continue reading...</description>
+<dc:creator>Andrew Pulver</dc:creator>
+<content:encoded>The Gone With the Wind star who died in 1960 will feature in a 20 episode series as ‘a handsome playboy’ in a Christmas set story An AI-generated likeness of Hollywood golden age great Clark Gable is to feature in a 20-episode “microdrama”, after his son licensed Gable’s image to AI film-makers. According to Entertainment Weekly , Gable, who died in 1960 aged 59, will appear in a short-form story The King of Hollywood alongside the licensed image of Bettie Page, the celebrated 1950s model, on the Shortical platform. Continue reading...</content:encoded>
+<enclosure url="https://i.guim.co.uk/img/media/0f7c2d87cbf87a6a93e0804f1505fae71344eabc/0_655_3600_2877/master/3600.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0b634351938d8bfd79124648108a2a08" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/0f7c2d87cbf87a6a93e0804f1505fae71344eabc/0_655_3600_2877/master/3600.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0b634351938d8bfd79124648108a2a08" medium="image"/>
 </item>
 <item>
 <title>A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat</title>
@@ -2214,19 +2331,6 @@
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/herizonhero.jpg" medium="image"/>
 </item>
 <item>
-<title>Tech is booming. Its laid-off workers are scrambling</title>
-<link>https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers</link>
-<guid isPermaLink="false">0e8e1d17bc913de2c5c67670a587255dbaec7c218e9106d0acb45271d8ca3ab2</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 17:00:49 +0000</pubDate>
-<description>Tens of thousands of tech workers are reinventing themselves after companies laid them off to invest in AI When Michelle Brough first heard rumors that the software giant Oracle would slash its workforce, the 46-year-old executive drafted farewell notes before going to bed. She worried she’d be too upset to write them if she was cut, so she decided to get ahead. A generic 6am email the next morning, 31 March, confirmed her fears – she and thousands of her co-workers were out of a job. Continue reading...</description>
-<dc:creator>Sanya Mansoor</dc:creator>
-<content:encoded>Tens of thousands of tech workers are reinventing themselves after companies laid them off to invest in AI When Michelle Brough first heard rumors that the software giant Oracle would slash its workforce, the 46-year-old executive drafted farewell notes before going to bed. She worried she’d be too upset to write them if she was cut, so she decided to get ahead. A generic 6am email the next morning, 31 March, confirmed her fears – she and thousands of her co-workers were out of a job. Continue reading...</content:encoded>
-<enclosure url="https://i.guim.co.uk/img/media/a91116248ad92cefa51ff5c66284c810ca203ccd/336_0_3329_2663/master/3329.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c73475e1f693fdbda4e4e569b0462560" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/a91116248ad92cefa51ff5c66284c810ca203ccd/336_0_3329_2663/master/3329.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c73475e1f693fdbda4e4e569b0462560" medium="image"/>
-</item>
-<item>
 <title>Gmail won’t let you ‘Send as’ another email address anymore – but there’s a workaround</title>
 <link>https://www.zdnet.com/tech/gmail-end-support-outside-mailboxes</link>
 <guid isPermaLink="false">80a9a50c9988ae32a9f26ae64dc949a29adc58d023c49bdccd26ee88051c47d7</guid>
@@ -2266,19 +2370,6 @@
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/image-13.png" medium="image"/>
 </item>
 <item>
-<title>Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference</title>
-<link>https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845</link>
-<guid isPermaLink="false">f69c0f5fa007f2611eca14155350aa3487fa830f0939f24dbc5b5bbade37a61a</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 16:00:00 +0000</pubDate>
-<description>Gimlet Labs unveiled a new inference offering this week capable of serving Meta's 816-billion parameter Muse Spark Open, an open weight model, at over 1,600 tokens per second by combining Nvidia GPU racks with Cerebras' dinner plate-sized AI accelerators. The offering, which is now live on Gimlet Cloud, works by breaking model serving down into two parts, a process called disaggregated inference. Compute-heavy prompt processing, also known as prefill, runs on Nvidia NVL72 racks, while token-generation, aka decode, is offloaded to Cerebras' CS-3 systems. With the advent of AI agents and code assistants, ultra-low-latency inference and long-context reasoning have fueled demand for these kinds of disaggregated compute architectures and offered many chip startups a second chance to make their mark. Higher interactivity means less waiting on multi-step agentic workflows and is therefore worth a premium — or that's the idea anyway. Gimlet co-founder Natalie Serrino compares the shift to the move from dial-up internet to broadband. "It's unlocking experiences that are literally not possible today." Inference is predominantly a memory bandwidth-bound workload, which means the faster your memory, the faster you can churn out tokens. Cerebras does not lack for memory bandwidth. Each of its third-gen wafer-scale engines ( WSE-3 ) boast 21.6 PB/s — and no that's not a typo — of SRAM bandwidth, making its memory 1,000x faster than Nvidia's newly minted Rubin GPUs. The result is an inference platform that achieves substantially higher interactivity (tok/s) per user, without sacrificing throughput. Ultra-low-latency inference isn't new. Cerebras, SambaNova, and Grok were at the forefront of the category at one point. However, compute, interconnect, and software limitations meant these services were often compromised by small context windows or small batch sizes. If any of this sounds familiar, that might be because Nvidia spent the first half of the year touting its own Groq-3-powered LPX racks which work on a similar principle. What sets Cerebras apart is its higher SRAM content, which means customers don't need nearly as much hardware. With just 500 MB of SRAM per chip, Nvidia needs at least 816 LPUs to serve Muse Spark Open (1,632 at native 8-bit precision). Cerebras, by comparison, needs around 10 CS-3 systems. Mix and match To tie the chips together, Gimlet has developed a custom inference platform for disaggregating workloads across different chips. The company is no stranger to combining chips from different vendors. As such, its platform not only supports hardware from various providers, but different kinds of disaggregation. "There's all sorts of different ways to mix and match hardware to really leverage the strengths of the different types of hardware, and that's what we specialize in," Gimlet co-founder and hardware platforms chief Omid Azizi told El Reg in an exclusive interview. Getting the two vastly different systems to work together isn't just</description>
-<dc:creator>Tobias Mann</dc:creator>
-<content:encoded>Gimlet Labs unveiled a new inference offering this week capable of serving Meta's 816-billion parameter Muse Spark Open, an open weight model, at over 1,600 tokens per second by combining Nvidia GPU racks with Cerebras' dinner plate-sized AI accelerators. The offering, which is now live on Gimlet Cloud, works by breaking model serving down into two parts, a process called disaggregated inference. Compute-heavy prompt processing, also known as prefill, runs on Nvidia NVL72 racks, while token-generation, aka decode, is offloaded to Cerebras' CS-3 systems. With the advent of AI agents and code assistants, ultra-low-latency inference and long-context reasoning have fueled demand for these kinds of disaggregated compute architectures and offered many chip startups a second chance to make their mark. Higher interactivity means less waiting on multi-step agentic workflows and is therefore worth a premium — or that's the idea anyway. Gimlet co-founder Natalie Serrino compares the shift to the move from dial-up internet to broadband. "It's unlocking experiences that are literally not possible today." Inference is predominantly a memory bandwidth-bound workload, which means the faster your memory, the faster you can churn out tokens. Cerebras does not lack for memory bandwidth. Each of its third-gen wafer-scale engines ( WSE-3 ) boast 21.6 PB/s — and no that's not a typo — of SRAM bandwidth, making its memory 1,000x faster than Nvidia's newly minted Rubin GPUs. The result is an inference platform that achieves substantially higher interactivity (tok/s) per user, without sacrificing throughput. Ultra-low-latency inference isn't new. Cerebras, SambaNova, and Grok were at the forefront of the category at one point. However, compute, interconnect, and software limitations meant these services were often compromised by small context windows or small batch sizes. If any of this sounds familiar, that might be because Nvidia spent the first half of the year touting its own Groq-3-powered LPX racks which work on a similar principle. What sets Cerebras apart is its higher SRAM content, which means customers don't need nearly as much hardware. With just 500 MB of SRAM per chip, Nvidia needs at least 816 LPUs to serve Muse Spark Open (1,632 at native 8-bit precision). Cerebras, by comparison, needs around 10 CS-3 systems. Mix and match To tie the chips together, Gimlet has developed a custom inference platform for disaggregating workloads across different chips. The company is no stranger to combining chips from different vendors. As such, its platform not only supports hardware from various providers, but different kinds of disaggregation. "There's all sorts of different ways to mix and match hardware to really leverage the strengths of the different types of hardware, and that's what we specialize in," Gimlet co-founder and hardware platforms chief Omid Azizi told El Reg in an exclusive interview. Getting the two vastly different systems to work together isn't just a matter of software, he said. "When you're doing a disaggregated service, you start from the datacenter." The systems must be colocated in the same datacenter, networked, and then plumbed. While Cerebras' CS-3s and Nvidia's GB300s are both liquid cooled, they have different cooling requirements, Azizi explained. Alongside Cerebras' CS-3 accelerators, Gimlet will also be among the first to get its hands on the chip designer's next-gen CS-4 platform when it arrives in the new year. Announced in August, CS-4 promises a major uplift in performance. Instead of a single wafer-scale accelerator per box, each CS-4 rack system will pack three of its WSE-3Ts, each of which boast twice the bandwidth, compute, and I/O of its predecessor. This should translate into sizable performance gains and a much more compact footprint for deployments. For Cerebras, disaggregated compute is an opportunity to expand its offering beyond its own managed inference offerings. "We have the Cerebras cloud ... but we're also partnering with clouds like Gimlet in order to distribute our inference platform more broadly," Cerebras SVP of product Angela Yeung said. "It's a huge opportunity for inference infrastructure ... Right now, the whole world is constrained by megawatts," she argues. "We think this is an extremely profitable solution for any neocloud or any customer that's constrained on megawatts because you can deliver more high-value fast tokens in the same megawatt footprint." Perhaps this is why Nvidia has been so open to the prospect of bringing third-party accelerators into the mix. Most of these partnerships have been announced alongside plans to integrate Nvidia's NVLink-Fusion interconnect tech into their platform. If you're curious how this model really works, we explored this IP offering in more detail earlier this year. To date, Nvidia has announced partnerships with MediaTek, Marvell, Qualcomm, Arm, Fujitsu, d-Matrx, and Amazon Web Services, enabling them to design and build chips and systems that slot directly into its open MGX rack infrastructure and NVSwitch interconnect fabrics. Cerebras could soon be among them. At Nvidia's GTC conference in Washington DC last month, the two companies announced they were working together to disaggregate inference across GPUs and Cerebras CS-3s using the same Dynamo framework Nvidia uses for its rack systems. The move isn't all that surprising, considering that Cerebras has announced similar partnerships with AWS and AMD to this end, although with the introduction of Amazon's Trainium-3SR accelerators it's not clear how closely tied Cerebras will remain to the cloud giant. Gimlet's disaggregated inference offering, meanwhile, is available in private preview with general availability slated for Q1. ®</content:encoded>
-<enclosure url="https://image.theregister.com/?imageId=233161&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=233161&amp;width=800" medium="image"/>
-</item>
-<item>
 <title>Is 2026 the year games awards finally got political?</title>
 <link>https://www.theguardian.com/games/2026/dec/16/pushing-button-is-2026-the-year-games-awards-finally-got-political</link>
 <guid isPermaLink="false">b49509854d3134c3960b8504956907c18eaa1a4f6fe40bf02833ab81dd58739f</guid>
@@ -2316,71 +2407,6 @@
 <content:encoded>Are you talking to ChatGPT about your personal life?</content:encoded>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/4e2e70fe-cdfa-4457-8bc1-66aab4afcde5.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/4e2e70fe-cdfa-4457-8bc1-66aab4afcde5.jpg" medium="image"/>
-</item>
-<item>
-<title>Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA</title>
-<link>https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha</link>
-<guid isPermaLink="false">a08de79d73d8c9b6d2d49e24892485f4307b4577faf2b44c7d7ec7319d5059f8</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 13:57:42 +0000</pubDate>
-<description>Families pushing for insurance coverage for hard-to-diagnose or obscure illnesses are gaining traction in statehouses and in the Trump administration. But the help only goes so far.</description>
-<dc:creator>Bram Sable-Smith, KFF Health News</dc:creator>
-<content:encoded>Families pushing for insurance coverage for hard-to-diagnose or obscure illnesses are gaining traction in statehouses and in the Trump administration. But the help only goes so far.</content:encoded>
-<enclosure url="https://media.wired.com/photos/6b21b0ba7d30d59ca31ad932/master/pass/Steil-01.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b21b0ba7d30d59ca31ad932/master/pass/Steil-01.jpg" medium="image"/>
-</item>
-<item>
-<title>Geneva Will Provide Cocaine Vapes to People Addicted to Crack</title>
-<link>https://www.wired.com/story/geneva-will-give-vaporized-cocaine-to-people-addicted-to-crack</link>
-<guid isPermaLink="false">db0434f8faaa6edd0bfe3d2156e46e654e5b79591ea5cdac43ef8b54e7330945</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
-<description>The Swiss city will allow people to use e-cigarettes containing pharmaceutical-grade cocaine under supervision as part of a yearlong study.</description>
-<dc:creator>Mattha Busby</dc:creator>
-<content:encoded>The Swiss city will allow people to use e-cigarettes containing pharmaceutical-grade cocaine under supervision as part of a yearlong study.</content:encoded>
-<enclosure url="https://media.wired.com/photos/6b197002e2b53b487994ffdf/master/pass/120726_Cocaine-to-crack-users%204.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b197002e2b53b487994ffdf/master/pass/120726_Cocaine-to-crack-users%204.jpg" medium="image"/>
-</item>
-<item>
-<title>I Put the Best Digital Notebooks to the Test. Here Are My Favorites (2026)</title>
-<link>https://www.wired.com/gallery/best-smart-notebooks-and-smart-pens</link>
-<guid isPermaLink="false">07c93206dba8fe5905cdc4b00ec8555ccb0b75038de6e42e98c7171e0a4de659</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 11:33:00 +0000</pubDate>
-<description>These nifty tools combine the ease of jotting notes by hand with the power of saving them digitally.</description>
-<dc:creator>Nena Farrell</dc:creator>
-<content:encoded>These nifty tools combine the ease of jotting notes by hand with the power of saving them digitally.</content:encoded>
-<enclosure url="https://media.wired.com/photos/6af78dee04380d6fbf425df6/master/pass/The-Best-Digital-Notebooks-and-Smart-Pens.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6af78dee04380d6fbf425df6/master/pass/The-Best-Digital-Notebooks-and-Smart-Pens.jpg" medium="image"/>
-</item>
-<item>
-<title>Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space</title>
-<link>https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space</link>
-<guid isPermaLink="false">c0b50490ba77b4ee122f71d3240a5ca973e3bcc584bb4d952ca16dfd534d1ff4</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 11:30:00 +0000</pubDate>
-<description>The bilateral agreement establishes five areas of cooperation and paves the way for new investments in strategic sectors, such as the US funding of a major artificial intelligence project in Argentina.</description>
-<dc:creator>Fernanda González</dc:creator>
-<content:encoded>The bilateral agreement establishes five areas of cooperation and paves the way for new investments in strategic sectors, such as the US funding of a major artificial intelligence project in Argentina.</content:encoded>
-<enclosure url="https://media.wired.com/photos/6b21a565e4dfde8c646d6fa9/master/pass/mileipacto.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b21a565e4dfde8c646d6fa9/master/pass/mileipacto.jpg" medium="image"/>
-</item>
-<item>
-<title>Lectric XP Lite3 Review: Beginner-First</title>
-<link>https://www.wired.com/review/lectric-xp-lite-3</link>
-<guid isPermaLink="false">349683103eb9109821203470203a75c6e3c8a8bcebb68f7ba024b8008974b09a</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 11:15:00 +0000</pubDate>
-<description>I’d never ridden an ebike before this one, and now I never want to go back.</description>
-<dc:creator>Louryn Strampe</dc:creator>
-<content:encoded>I’d never ridden an ebike before this one, and now I never want to go back.</content:encoded>
-<enclosure url="https://media.wired.com/photos/6b222c0bb95f6c5e9e037366/master/pass/Review--Lectric-XP-Lite3.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b222c0bb95f6c5e9e037366/master/pass/Review--Lectric-XP-Lite3.jpg" medium="image"/>
 </item>
 <item>
 <title>Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free</title>
@@ -2498,19 +2524,6 @@
 <content:encoded>New bar packs nine speakers into small footprint for crystal clear dialogue, quality music, surpringly powerful bass and all the Dolby Atmos trimmings Sonos’s latest soundbar squeezes nine speakers for superb sound quality into a compact and light package, capable of filling your room with immersive music without taking up half your TV unit. The new Beam Ultra takes the longstanding fan favourite Beam and adds better dialogue from a dedicated centre channel and two speakers in the top for Dolby Atmos height effects. The new model sits alongside the £449 Beam (Gen 2) costing £699 (€699/$699/A$1,099) – a significant price hike but £300 less than the top Arc Ultra model. Continue reading...</content:encoded>
 <enclosure url="https://i.guim.co.uk/img/media/355352c76207d9b060095d8189703701f908591f/1092_720_4406_3525/master/4406.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a6bcec7da2fd4dfe682b639c693b7c01" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/355352c76207d9b060095d8189703701f908591f/1092_720_4406_3525/master/4406.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a6bcec7da2fd4dfe682b639c693b7c01" medium="image"/>
-</item>
-<item>
-<title>If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia</title>
-<link>https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next</link>
-<guid isPermaLink="false">7472de3c4dda27616864de957abdd7f24fab364924929a8a0f14471013eb2f70</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Fri, 04 Dec 2026 22:13:48 +0000</pubDate>
-<description>The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action The six biggest moments from Jensen Huang’s grilling in Congress A committee of US senators grilled the Nvidia CEO, Jensen Huang , for more than three hours on Thursday. He sits at the center of an international espionage scandal involving a romantic affair with an alleged Chinese spy and accusations that the company was party to a chip-smuggling operation in China. By the end of the hearing, the senators indicated this inquiry was just the beginning. It was clear the lawmakers’ scrutiny of Nvidia’s chip diversion to China and Huang’s embarrassing affairs with the alleged spy Alice Huang, along with at least two company employees, would continue to be problems for the Silicon Valley titan. Continue reading...</description>
-<dc:creator>Dara Kerr</dc:creator>
-<content:encoded>The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action The six biggest moments from Jensen Huang’s grilling in Congress A committee of US senators grilled the Nvidia CEO, Jensen Huang , for more than three hours on Thursday. He sits at the center of an international espionage scandal involving a romantic affair with an alleged Chinese spy and accusations that the company was party to a chip-smuggling operation in China. By the end of the hearing, the senators indicated this inquiry was just the beginning. It was clear the lawmakers’ scrutiny of Nvidia’s chip diversion to China and Huang’s embarrassing affairs with the alleged spy Alice Huang, along with at least two company employees, would continue to be problems for the Silicon Valley titan. Continue reading...</content:encoded>
-<enclosure url="https://i.guim.co.uk/img/media/c50b1b4b0ecc6d088c1c7722e562781006b665aa/350_0_3540_2832/master/3540.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c82d10cf4212fee267144d81d583554a" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/c50b1b4b0ecc6d088c1c7722e562781006b665aa/350_0_3540_2832/master/3540.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c82d10cf4212fee267144d81d583554a" medium="image"/>
 </item>
 <item>
 <title>Apple iPhone Duo review: the most novel and interesting iPhone in almost a decade</title>
