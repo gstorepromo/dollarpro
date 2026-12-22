@@ -4,6 +4,84 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>The missing middle of AI infrastructure</title>
+<link>https://www.theregister.com/ai-and-ml/2026/12/22/partner-content-the-missing-middle-of-ai-infrastructure/5317749</link>
+<guid isPermaLink="false">a2757ec5e39eed78c05678e64fec2933bd0db703c9064db4e9ce46a90199f2c4</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+<description>The AI pilot worked. Now the business wants it available to everyone, connected to internal systems and running throughout the working day. Somewhere in IT, somebody has inherited a production service. That is where the infrastructure questions become harder to defer. How much will usage cost? Which data can leave the organization? What happens when several departments need capacity at once? Cloud APIs are often the quickest route into production, and for many workloads they will remain a sensible choice. But sustained demand, data-handling requirements and the need for greater control can make local inference worth considering. The obstacle is not always the price of the compute. A business may be willing to buy hardware without being willing - or able -to build a suitable facility around it. This is the missing middle xFusion addressed at GITEX Global 2026 with its Token Factory architecture and TokenBox™ inference appliance. Local AI systems already exist. The opportunity is to make them practical for organizations whose premises and IT teams were not built around running AI infrastructure. Owning the capacity means owning the job Cloud inference turns consumption into a bill. Local infrastructure turns it into a capacity-planning exercise, with maintenance attached. Neither arrangement is inherently cheaper. An enterprise with steady, predictable demand may find a good use for dedicated hardware. One with occasional bursts of activity could spend much of its time powering an underused asset. Model requirements also change, sometimes faster than hardware procurement cycles. Keeping inference on-site can give an organization more direct control over where processing happens. It does not remove the need for access controls, software updates or oversight of what an agent is permitted to do. These trade-offs are easily lost in a comparison between API prices and a server’s purchase cost. The useful unit of comparison is the service the business needs: its availability, response times, data requirements and operating cost. xFusion’s Token Factory architecture approaches that through four layers covering infrastructure, models and computing services, measurement and operations, and workload matching. The last two are particularly relevant once a deployment moves beyond a demonstration. An overnight document queue and a coding assistant used by an entire development team do not need the same service characteristics. One can wait; the other has people waiting on it. Understanding that difference helps determine what to run locally, how much capacity to buy and where shared resources are likely to become congested. The office is part of the specification TokenBox is xFusion’s attempt to reduce the facilities burden of that decision. The company says the appliance supports models of up to 1.6 trillion parameters on a single node, uses datacenter-grade liquid cooling and operates below 35 dBA. It is designed for deployment without a dedicated machine roo</description>
+<dc:creator>xFusion</dc:creator>
+<content:encoded>The AI pilot worked. Now the business wants it available to everyone, connected to internal systems and running throughout the working day. Somewhere in IT, somebody has inherited a production service. That is where the infrastructure questions become harder to defer. How much will usage cost? Which data can leave the organization? What happens when several departments need capacity at once? Cloud APIs are often the quickest route into production, and for many workloads they will remain a sensible choice. But sustained demand, data-handling requirements and the need for greater control can make local inference worth considering. The obstacle is not always the price of the compute. A business may be willing to buy hardware without being willing - or able -to build a suitable facility around it. This is the missing middle xFusion addressed at GITEX Global 2026 with its Token Factory architecture and TokenBox™ inference appliance. Local AI systems already exist. The opportunity is to make them practical for organizations whose premises and IT teams were not built around running AI infrastructure. Owning the capacity means owning the job Cloud inference turns consumption into a bill. Local infrastructure turns it into a capacity-planning exercise, with maintenance attached. Neither arrangement is inherently cheaper. An enterprise with steady, predictable demand may find a good use for dedicated hardware. One with occasional bursts of activity could spend much of its time powering an underused asset. Model requirements also change, sometimes faster than hardware procurement cycles. Keeping inference on-site can give an organization more direct control over where processing happens. It does not remove the need for access controls, software updates or oversight of what an agent is permitted to do. These trade-offs are easily lost in a comparison between API prices and a server’s purchase cost. The useful unit of comparison is the service the business needs: its availability, response times, data requirements and operating cost. xFusion’s Token Factory architecture approaches that through four layers covering infrastructure, models and computing services, measurement and operations, and workload matching. The last two are particularly relevant once a deployment moves beyond a demonstration. An overnight document queue and a coding assistant used by an entire development team do not need the same service characteristics. One can wait; the other has people waiting on it. Understanding that difference helps determine what to run locally, how much capacity to buy and where shared resources are likely to become congested. The office is part of the specification TokenBox is xFusion’s attempt to reduce the facilities burden of that decision. The company says the appliance supports models of up to 1.6 trillion parameters on a single node, uses datacenter-grade liquid cooling and operates below 35 dBA. It is designed for deployment without a dedicated machine room. The acoustic claim is not a minor detail. Equipment intended to share space with people faces constraints that a datacenter rack does not. A system can fit comfortably into a room and still make that room unpleasant to work in. Cooling presents a similar problem. Liquid cooling carries heat away from components, but the heat still has to go somewhere. The building’s electrical supply and room cooling remain part of the installation, whether or not the equipment is sold as an appliance. For an enterprise considering TokenBox, those requirements belong in the initial discussion, alongside performance. Model capacity is useful information, but it does not tell a buyer how many simultaneous users the system can serve at an acceptable response time. That requires testing with the intended model, context lengths and workload, together with confirmation of the conditions behind the noise figure. There is a worthwhile proposition here if the appliance reduces the work needed to establish local inference. A regional office or development department may have a sound reason to keep processing nearby without having enough demand to justify a dedicated facility. The value would come from making that deployment manageable - not merely making the hardware compact. The work around the model Even a self-contained inference appliance does not make the rest of an enterprise application disappear. A customer-service agent may need to retrieve account records, check permissions and update a business system. A coding assistant depends on repositories and development tools. Those services need capacity and maintenance of their own. This is the role xFusion assigns to CPU infrastructure such as the FusionServer 2158H V9 alongside TokenBox. The architectural point matters more here than a benchmark score: faster inference cannot compensate for an overloaded backend or a slow data pipeline. It also brings xFusion’s “From Watt to Value” proposition down to a practical level. Compute, power, cooling and software have to work within the same deployment constraints. Improving one component is useful only if the rest of the service can take advantage of it. For buyers, the next step should be a representative workload in the proposed environment, with the people who will actually operate it involved in the evaluation. That is where the costs and complications left out of a model demonstration become visible. The missing middle will not be filled by model capacity alone. It needs systems that an enterprise IT team can install, support and keep useful. TokenBox is xFusion’s bid for that job. But simplifying the installation is only part of the work. Someone still has to investigate why responses have changed, manage updates and spot when capacity is running short. An appliance designed to run without a dedicated machine room can make local inference a more practical option. Its lasting value will depend on whether the team already running the business’s IT can take it on without inheriting a second full-time job. Supplied by xFusion</content:encoded>
+<enclosure url="https://image.theregister.com/?imageId=5317765&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5317765&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>House votes in favor of bill banning prediction market bets on deaths and wars</title>
+<link>https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act</link>
+<guid isPermaLink="false">72bf1faff1e2a6b23fd0f0b2fac50b7089ec0cab2bf54e645699ee363ea206cc</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 05:00:39 +0000</pubDate>
+<description>The US Congress has approved the Death Bets Act, which prohibits prediction market wagers on wars, terrorism and deaths.</description>
+<dc:creator>staff@engadget.com (Mariella Moon)</dc:creator>
+<content:encoded>The US Congress has approved the Death Bets Act, which prohibits prediction market wagers on wars, terrorism and deaths.</content:encoded>
+<enclosure url="https://www.engadget.com/img/gallery/house-votes-in-favor-of-bill-banning-prediction-market-bets-on-deaths-and-wars/l-intro-1797915198.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/house-votes-in-favor-of-bill-banning-prediction-market-bets-on-deaths-and-wars/l-intro-1797915198.jpg" medium="image"/>
+</item>
+<item>
+<title>Is SpaceX's Starship finally "operational"? Yes, with a few caveats.</title>
+<link>https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats</link>
+<guid isPermaLink="false">4192d5df7a24c816a9302a329a68b840bb4362e9c42eedfdb41dac520e4ce6a0</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 03:49:39 +0000</pubDate>
+<description>The engineer in charge of SpaceX's launch operations said something interesting during the company's live broadcast of the latest flight of the Starship mega-rocket Monday. Kiko Dontchev, SpaceX's vice president of launch, participated in a prerecorded interview at Launch Complex 39A, the seaside facility SpaceX leases from NASA at Kennedy Space Center, Florida. Behind him, a stainless steel Super Heavy booster stood in the starting blocks undergoing tests ahead of the Starship program's first flight from Florida's Space Coast early next year. The rocket's Starship upper stage will arrive in Florida from its Texas factory in the coming weeks. A thousand miles to the west, SpaceX counted down to launch of Starship's last flight of 2026 from Starbase, Texas, the company's privately-owned spaceport just north of the US-Mexico border. All 16 Starship flights to date have departed from Starbase. SpaceX's Starship launch campaign in 2027 will begin in Florida. Read full article Comments</description>
+<dc:creator>Stephen Clark</dc:creator>
+<content:encoded>The engineer in charge of SpaceX's launch operations said something interesting during the company's live broadcast of the latest flight of the Starship mega-rocket Monday. Kiko Dontchev, SpaceX's vice president of launch, participated in a prerecorded interview at Launch Complex 39A, the seaside facility SpaceX leases from NASA at Kennedy Space Center, Florida. Behind him, a stainless steel Super Heavy booster stood in the starting blocks undergoing tests ahead of the Starship program's first flight from Florida's Space Coast early next year. The rocket's Starship upper stage will arrive in Florida from its Texas factory in the coming weeks. A thousand miles to the west, SpaceX counted down to launch of Starship's last flight of 2026 from Starbase, Texas, the company's privately-owned spaceport just north of the US-Mexico border. All 16 Starship flights to date have departed from Starbase. SpaceX's Starship launch campaign in 2027 will begin in Florida. Read full article Comments</content:encoded>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents</title>
+<link>https://www.engadget.com/2353611/ftc-roblox-lawsuit</link>
+<guid isPermaLink="false">e1a38d8a39de3bebd2c25787e806aa91617a6f66d2d7e0abcab14cbc77241af9</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 03:11:41 +0000</pubDate>
+<description>The FTC has filed a lawsuit against Roblox, calling its safety measures 'empty promises.'</description>
+<dc:creator>staff@engadget.com (Mariella Moon)</dc:creator>
+<content:encoded>The FTC has filed a lawsuit against Roblox, calling its safety measures 'empty promises.'</content:encoded>
+<enclosure url="https://www.engadget.com/img/gallery/ftc-accuses-roblox-of-making-misleading-safety-claims-to-appeal-to-kids-and-their-parents/l-intro-1797908955.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/ftc-accuses-roblox-of-making-misleading-safety-claims-to-appeal-to-kids-and-their-parents/l-intro-1797908955.jpg" medium="image"/>
+</item>
+<item>
+<title>SpaceX recovers Super Heavy booster in its second Starship double catch attempt</title>
+<link>https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16</link>
+<guid isPermaLink="false">7f03c439580bff583d32aab6d2cf19782beec8b0bddeceb688835eca13a2dadd</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 02:11:05 +0000</pubDate>
+<description>SpaceX has successfully captured Flight 16's Super Heavy booster. It will try to catch Starship next.</description>
+<dc:creator>staff@engadget.com (Mariella Moon)</dc:creator>
+<content:encoded>SpaceX has successfully captured Flight 16's Super Heavy booster. It will try to catch Starship next.</content:encoded>
+<enclosure url="https://www.engadget.com/img/gallery/spacex-recovers-super-heavy-booster-in-its-second-starship-double-catch-attempt/l-intro-1797905212.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/spacex-recovers-super-heavy-booster-in-its-second-starship-double-catch-attempt/l-intro-1797905212.jpg" medium="image"/>
+</item>
+<item>
+<title>5 reasons you should start using a VPN</title>
+<link>https://www.engadget.com/2347320/reasons-start-using-vpn</link>
+<guid isPermaLink="false">93c678c7a2dfdd820e853596cb3b7cf84e7fec039e94c26fc7297317798dd629</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 01:30:00 +0000</pubDate>
+<description>Easily keep your data secure and view region-locked content with a VPN.</description>
+<dc:creator>staff@engadget.com (Isaac Egbon)</dc:creator>
+<content:encoded>Easily keep your data secure and view region-locked content with a VPN.</content:encoded>
+<enclosure url="https://www.engadget.com/img/gallery/5-reasons-you-should-start-using-a-vpn/l-intro-1797271542.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/5-reasons-you-should-start-using-a-vpn/l-intro-1797271542.jpg" medium="image"/>
+</item>
+<item>
 <title>Improve your Apple TV 4K experience by doing these simple things</title>
 <link>https://www.engadget.com/2347326/improve-apple-tv-4k-experience-doing-simple-things</link>
 <guid isPermaLink="false">801ab6d44189746924a1371350cdf443898ffe87817145d50b674691ae5bb64e</guid>
@@ -693,19 +771,6 @@
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
-<title>The cost of flat-screen TVs in 1998 vs. 2026</title>
-<link>https://www.engadget.com/2345596/flat-screen-tv-1998-vs-2026-how-much-cost</link>
-<guid isPermaLink="false">db56ff79b2d233c1119f627c263354e08521afa5475fac5fb4ee3803c2130b40</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 14:45:00 +0000</pubDate>
-<description>Television technology has come a long way since the '90s, even as prices have plummeted. Here's how much a flat-screen would cost you in 1998.</description>
-<dc:creator>staff@engadget.com (Roger Fingas)</dc:creator>
-<content:encoded>Television technology has come a long way since the '90s, even as prices have plummeted. Here's how much a flat-screen would cost you in 1998.</content:encoded>
-<enclosure url="https://www.engadget.com/img/gallery/the-cost-of-flat-screen-tvs-in-1998-vs-2026/l-intro-1797019338.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-cost-of-flat-screen-tvs-in-1998-vs-2026/l-intro-1797019338.jpg" medium="image"/>
-</item>
-<item>
 <title>New heart disease guidelines change how doctors calculate risk—and how you can lower it</title>
 <link>https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it</link>
 <guid isPermaLink="false">78a974cced42b9826df05617617232fc1b71d16456ed2537fdb2f7aafc3945f5</guid>
@@ -732,32 +797,6 @@
 <media:content url="https://image.theregister.com/?imageId=5317936&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>Can 'always-on' USB ports drain your laptop's battery?</title>
-<link>https://www.engadget.com/2345590/can-always-on-usb-ports-drain-laptop-battery</link>
-<guid isPermaLink="false">f56fc2ac6258509636401f278f677be40526e02f1a97f94b9d8d78febcb4474c</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 14:15:00 +0000</pubDate>
-<description>Many laptops have USB ports that are always delivering power, even when your machine is asleep. Here's how to stop them from draining your PC's battery.</description>
-<dc:creator>staff@engadget.com (Robin Bea)</dc:creator>
-<content:encoded>Many laptops have USB ports that are always delivering power, even when your machine is asleep. Here's how to stop them from draining your PC's battery.</content:encoded>
-<enclosure url="https://www.engadget.com/img/gallery/can-always-on-usb-ports-drain-your-laptops-battery/l-intro-1797020738.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/can-always-on-usb-ports-drain-your-laptops-battery/l-intro-1797020738.jpg" medium="image"/>
-</item>
-<item>
-<title>Here's how much an iPod cost in 2001 vs 2026</title>
-<link>https://www.engadget.com/2345551/how-much-apple-ipod-cost-2001-vs-2026</link>
-<guid isPermaLink="false">7c4aa4e3cf63672e914d066cc581b11955818875ad2ffd78b1e231e486132a9c</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 13:45:00 +0000</pubDate>
-<description>The iPod started as a pricey 5GB music player and ended as a cheaper touch. See how Apple's lineup changed, and whether an old one is worth buying today.</description>
-<dc:creator>staff@engadget.com (Roger Fingas)</dc:creator>
-<content:encoded>The iPod started as a pricey 5GB music player and ended as a cheaper touch. See how Apple's lineup changed, and whether an old one is worth buying today.</content:encoded>
-<enclosure url="https://www.engadget.com/img/gallery/heres-how-much-an-ipod-cost-in-2001-vs-2026/l-intro-1797271102.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/heres-how-much-an-ipod-cost-in-2001-vs-2026/l-intro-1797271102.jpg" medium="image"/>
-</item>
-<item>
 <title>Happy Linux 7.4 release to all who celebrate: What’s inside</title>
 <link>https://www.zdnet.com/tech/linux-7-4-release-torvalds</link>
 <guid isPermaLink="false">55b925005d55b1985282cb0b2b5a22e72702b0d64ad0e045859e3c12f0d22690</guid>
@@ -782,19 +821,6 @@
 <content:encoded>The European Space Agency's (ESA) BepiColombo Mercury orbiter has suffered another glitch after ESA confirmed that the spacecraft's sunshield remains attached after a planned ejection. The sunshield, the Magnetospheric Orbiter Sunshield and Interface (MOSIF), was designed to protect the JAXA probe, Mio, during the spacecraft's lengthy cruise. Mio successfully separated as planned on December 9, and MOSIF was to be ejected last week, leaving ESA's Mercury Planetary Orbiter (MPO) to continue its science mission. On December 16, ESA announced that the separation was successful but, by December 18, it wasn't so sure . Telemetry initially indicated that all was well but, according to ESA, "in the following hours, the processing of additional indirect observables led the team to conclude that the sunshield is still attached." The agency had planned for springs to gently push the redundancy shield away from the spacecraft, but it has remained connected, and ESA has yet to confirm how firm the attachment is. The agency said it would share an update on next steps and the course of action by mid-January at the latest. In the meantime, the spacecraft remains healthy and, according to ESA, is "ready to proceed with the next planned steps of the Mercury arrival sequence." This includes a lengthy eclipse season and a solar conjunction, which will prevent communication with Earth. The glitch is the latest headache for mission controllers. The separation of Mio and MPO went off without a hitch, but the mission has suffered problems elsewhere. In November, a software fault cut short the spacecraft's Mercury orbit insertion burn, achieving 77 percent of the planned velocity change. Because of this, the orbit took 75 hours instead of the planned 58. Subsequent thruster firings were adjusted as planned to reflect the change. Thruster problems also resulted in an arrival delay of almost a year, from December 2025 to November 2026, after engineers tweaked the trajectory of the spacecraft following power problems . If the shield remains attached, its extra mass could affect the propellant needed to change MPO's orbit. It could also affect the vehicle's instrument payload. The mission's science phase is expected to begin in April 2027. While engineers study data from MPO and consider the impact of the shield separation glitch, JAXA's Mio has continued commissioning. On November 21, the spacecraft's team reported that the Swedish-developed Mercury Electric Field In-Situ Tool (MEFISTO) wire antenna for the Plasma Wave Investigation (PWI) instrument was confirmed as deployed. ®</content:encoded>
 <enclosure url="https://image.theregister.com/?imageId=1681073&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=1681073&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>5 common problems with the Xbox Series X and how to fix them</title>
-<link>https://www.engadget.com/2345548/common-problems-xbox-series-x-how-to-fix</link>
-<guid isPermaLink="false">7db063f6921a2d26e600fc38669c60776ef933a9f3664ec063608f29da139d68</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 13:15:00 +0000</pubDate>
-<description>Is your Xbox Series X overheating or refusing to power on? Learn how to troubleshoot common hardware failures and avoid expensive repair fees.</description>
-<dc:creator>staff@engadget.com (John Loeffler)</dc:creator>
-<content:encoded>Is your Xbox Series X overheating or refusing to power on? Learn how to troubleshoot common hardware failures and avoid expensive repair fees.</content:encoded>
-<enclosure url="https://www.engadget.com/img/gallery/5-common-problems-with-the-xbox-series-x-and-how-to-fix-them/l-intro-1797270847.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/5-common-problems-with-the-xbox-series-x-and-how-to-fix-them/l-intro-1797270847.jpg" medium="image"/>
 </item>
 <item>
 <title>Why would I deceive you? How the techlash took over screens in 2026</title>
@@ -901,32 +927,6 @@
 <media:content url="https://media.wired.com/photos/63a0c31c0a562a39f7bea578/master/pass/Winter-Solstice-Explainer-2022-Gear-GettyImages-1298273261.jpg" medium="image"/>
 </item>
 <item>
-<title>Why People Hate Data Centers This Time Around</title>
-<link>https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers</link>
-<guid isPermaLink="false">9a5e1e9d1003ad6e19fb8113241339893203221486cda32be513891479585d2e</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
-<description>For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.</description>
-<dc:creator>Molly Taft</dc:creator>
-<content:encoded>For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.</content:encoded>
-<enclosure url="https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg" medium="image"/>
-</item>
-<item>
-<title>2026 Was the Year of ‘Too Big to Fire’</title>
-<link>https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo</link>
-<guid isPermaLink="false">a86cb94e559f09e04362095a1da48c03c2dffdd3293c2fb715df851acf341877</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
-<description>It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.</description>
-<dc:creator>Caroline Haskins</dc:creator>
-<content:encoded>It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.</content:encoded>
-<enclosure url="https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg" medium="image"/>
-</item>
-<item>
 <title>Rich People Can’t Buy Elections Like They Used To</title>
 <link>https://www.wired.com/story/expired-tired-wired-elon-musk-political-donations</link>
 <guid isPermaLink="false">63986b3442c364cae026faef07d399fa505c2f6b0a2f2a2a01450a548e5c7f28</guid>
@@ -953,17 +953,30 @@
 <media:content url="https://media.wired.com/photos/6b230a3cb9f4495865797a88/master/pass/Camera%20glasses%20final.jpg" medium="image"/>
 </item>
 <item>
-<title>Klipsch Flexus Core 300 Soundbar Review: Great Bass, Clear Dialog</title>
-<link>https://www.wired.com/review/klipsch-flexus-core-300</link>
-<guid isPermaLink="false">a3778e8910788c2b1393fecb1d3184b56e0263a6f9a8c7dffed3ad46a8c6478d</guid>
+<title>Why People Hate Data Centers This Time Around</title>
+<link>https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers</link>
+<guid isPermaLink="false">9a5e1e9d1003ad6e19fb8113241339893203221486cda32be513891479585d2e</guid>
 <source>Wired</source>
 <category>technology</category>
 <pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
-<description>It produces excellent bass and clear dialog, but you'll make big compromises on realistic surround sound.</description>
-<dc:creator>John Brandon</dc:creator>
-<content:encoded>It produces excellent bass and clear dialog, but you'll make big compromises on realistic surround sound.</content:encoded>
-<enclosure url="https://media.wired.com/photos/6b25be73f7141c5aa4eb5ffe/master/pass/Review--Klipsch-Flexus-Core-300-Soundbar.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b25be73f7141c5aa4eb5ffe/master/pass/Review--Klipsch-Flexus-Core-300-Soundbar.jpg" medium="image"/>
+<description>For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.</description>
+<dc:creator>Molly Taft</dc:creator>
+<content:encoded>For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.</content:encoded>
+<enclosure url="https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg" medium="image"/>
+</item>
+<item>
+<title>2026 Was the Year of ‘Too Big to Fire’</title>
+<link>https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo</link>
+<guid isPermaLink="false">a86cb94e559f09e04362095a1da48c03c2dffdd3293c2fb715df851acf341877</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
+<description>It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.</description>
+<dc:creator>Caroline Haskins</dc:creator>
+<content:encoded>It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.</content:encoded>
+<enclosure url="https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg" medium="image"/>
 </item>
 <item>
 <title>Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way</title>
@@ -977,6 +990,19 @@
 <content:encoded>A raft of reports document that more than 100 sites have been infected in recent weeks.</content:encoded>
 <enclosure url="https://media.wired.com/photos/6b25c5a1d777e785cf40cc3e/master/pass/Security_Credit%20Card%20Skimmer%20Attacks%20on%20E-Commerce%20Are%20Back%20in%20a%20Big%20Way_v1.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b25c5a1d777e785cf40cc3e/master/pass/Security_Credit%20Card%20Skimmer%20Attacks%20on%20E-Commerce%20Are%20Back%20in%20a%20Big%20Way_v1.jpg" medium="image"/>
+</item>
+<item>
+<title>Klipsch Flexus Core 300 Soundbar Review: Great Bass, Clear Dialog</title>
+<link>https://www.wired.com/review/klipsch-flexus-core-300</link>
+<guid isPermaLink="false">a3778e8910788c2b1393fecb1d3184b56e0263a6f9a8c7dffed3ad46a8c6478d</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
+<description>It produces excellent bass and clear dialog, but you'll make big compromises on realistic surround sound.</description>
+<dc:creator>John Brandon</dc:creator>
+<content:encoded>It produces excellent bass and clear dialog, but you'll make big compromises on realistic surround sound.</content:encoded>
+<enclosure url="https://media.wired.com/photos/6b25be73f7141c5aa4eb5ffe/master/pass/Review--Klipsch-Flexus-Core-300-Soundbar.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b25be73f7141c5aa4eb5ffe/master/pass/Review--Klipsch-Flexus-Core-300-Soundbar.jpg" medium="image"/>
 </item>
 <item>
 <title>I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work</title>
@@ -1603,19 +1629,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-1152x648.jpg" medium="image"/>
 </item>
 <item>
-<title>State Department takes systems offline amid cybersecurity investigation</title>
-<link>https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation</link>
-<guid isPermaLink="false">f6cc1c1dc7b3ac2804c5be08d1fc4529018f51feb39445299b8a8ae3bd2f4773</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 20:48:59 +0000</pubDate>
-<description>According to an internal memo obtained by Reuters on Thursday , the US State Department has taken some of its systems offline after an undisclosed "potential security incident." The memo confirms that an investigation by the department's Cyber Incident Response Team is ongoing. An updated Reuters report says affected systems are expected to stay offline during the investigation and remediation process. In response to the Reuters report, a State Department spokesperson told ABC News that the department was "extremely aggressive in patching and implementing additional security measures which protected Department information," following the NemesIIS disclosure. According to an official familiar with the matter, there have been no major operational impacts as a result of the shutdown, and it does not appear that any data was improperly accessed. The State Department has not confirmed whether the incident is related to the NemesIIS finding or whether any intrusion occurred. The agency has not commented on which systems were taken down or when they might be back online. Read full article Comments</description>
-<dc:creator>Nick Indge</dc:creator>
-<content:encoded>According to an internal memo obtained by Reuters on Thursday , the US State Department has taken some of its systems offline after an undisclosed "potential security incident." The memo confirms that an investigation by the department's Cyber Incident Response Team is ongoing. An updated Reuters report says affected systems are expected to stay offline during the investigation and remediation process. In response to the Reuters report, a State Department spokesperson told ABC News that the department was "extremely aggressive in patching and implementing additional security measures which protected Department information," following the NemesIIS disclosure. According to an official familiar with the matter, there have been no major operational impacts as a result of the shutdown, and it does not appear that any data was improperly accessed. The State Department has not confirmed whether the incident is related to the NemesIIS finding or whether any intrusion occurred. The agency has not commented on which systems were taken down or when they might be back online. Read full article Comments</content:encoded>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg" medium="image"/>
-</item>
-<item>
 <title>Open-weight models as good as frontier LLMs for diagnosing outages</title>
 <link>https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820</link>
 <guid isPermaLink="false">da54c68ceb5755ff45eb298f2ce2d14a339da6d1d9a167657654828142755072</guid>
@@ -1837,19 +1850,6 @@
 <media:content url="https://image.theregister.com/?imageId=246570&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>The Best Internet and Cell Phone Bundles (2026)</title>
-<link>https://www.wired.com/story/best-internet-and-cell-phone-bundles</link>
-<guid isPermaLink="false">60dca86e159d0dda9c68394e0927f37a8f17fd6450f15563c6f0d73c79218e57</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
-<description>I dug through the fine print to find out what major carriers’ bundles actually cost, who qualifies, and what happens when the discounts end.</description>
-<dc:creator>Kat Merck</dc:creator>
-<content:encoded>I dug through the fine print to find out what major carriers’ bundles actually cost, who qualifies, and what happens when the discounts end.</content:encoded>
-<enclosure url="https://media.wired.com/photos/6b2497adcaf557090d35fd36/master/pass/The-Best-Internet-and-Cell-Phone-Bundles.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b2497adcaf557090d35fd36/master/pass/The-Best-Internet-and-Cell-Phone-Bundles.jpg" medium="image"/>
-</item>
-<item>
 <title>The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert</title>
 <link>https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis</link>
 <guid isPermaLink="false">3b922ac7f56ea98e76f2b6ac763c498fc2a4364b374944ef805fbe71412276c3</guid>
@@ -1861,6 +1861,19 @@
 <content:encoded>Sand and water have more in common than you may think.</content:encoded>
 <enclosure url="https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/master/pass/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/master/pass/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg" medium="image"/>
+</item>
+<item>
+<title>The Best Internet and Cell Phone Bundles (2026)</title>
+<link>https://www.wired.com/story/best-internet-and-cell-phone-bundles</link>
+<guid isPermaLink="false">60dca86e159d0dda9c68394e0927f37a8f17fd6450f15563c6f0d73c79218e57</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
+<description>I dug through the fine print to find out what major carriers’ bundles actually cost, who qualifies, and what happens when the discounts end.</description>
+<dc:creator>Kat Merck</dc:creator>
+<content:encoded>I dug through the fine print to find out what major carriers’ bundles actually cost, who qualifies, and what happens when the discounts end.</content:encoded>
+<enclosure url="https://media.wired.com/photos/6b2497adcaf557090d35fd36/master/pass/The-Best-Internet-and-Cell-Phone-Bundles.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b2497adcaf557090d35fd36/master/pass/The-Best-Internet-and-Cell-Phone-Bundles.jpg" medium="image"/>
 </item>
 <item>
 <title>20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors</title>
@@ -2381,19 +2394,6 @@
 <content:encoded>For every 33 AI proofs of concept launched, only four reach widescale deployment, and 88 percent do not . Every executive team hopes AI will shape its competitive advantage, yet they worry about meeting governance, security and ROI expectations. Investment is multiplying, but value stays trapped in isolated projects. The obstacle is rarely the model but the environment around it: fragmented data, infrastructure that cannot scale, slow governance, restrictive security requirements and scarce talent. As HPE's Head of Product, AI Factory Solutions, Bharath Ramesh, says, “deploying large-scale AI is a different beast from deploying large-scale traditional IT.” The answer is the HPE AI factory with NVIDIA portfolio that brings together infrastructure, accelerated computing, networking, storage, software and services together in one validated platform to build, deploy and manage AI securely and at scale. Agentic AI changes the economics Agents make token consumption, not compute alone, the main cost driver. NVIDIA’s Steve Stein, Senior Product Manager, recently shared that a chatbot exchange consumes roughly 500 tokens, while an agent can consume 43,000 to 47,000 tokens per task. One agent running 1,000 tasks a day could cost more than $1 million a year at common frontier-model API pricing, and some organizations have exhausted annual token budgets within weeks. Open models on owned infrastructure bring the variable cost of each additional token close to zero. Five pain points that stall AI, and how an AI factory helps resolve them Complexity and fragmentation. Disconnected tools and siloed data confine AI to departments. One operating model from data to inference reduces sprawl and speeds production. Scarce expertise. AI demands skills in infrastructure, data engineering, MLOps, cybersecurity and model governance. Validated architectures, an intelligent control plane and HPE Services free IT talent to innovate rather than integrate. Cost and utilization. Secure multi-tenancy, GPU partitioning and optimized workload placement let teams share one GPU estate, raising utilization. Security and IP protection. Proprietary models and data are among an organization’s most valuable assets. Built-in security, zero-trust access and optional air-gapped deployments keep them under its control. Governance, compliance and sovereignty. Regulated industries need flexible configurations that help them stay within the rules, from HIPAA and GDPR to DORA and the EU AI Act. Healthcare providers, financial institutions and public agencies must show where their data lives, who controls their models and how every output can be traced and audited, with governance, security and compliance built in from day one. “Customers need an AI environment intentionally matched to their workloads, data, operating requirements and goals,” says Thierry Pienaar, HPE Fellow, Vice President &amp; CTO for HPC and AI Sales. Manufacturing, healthcare and life sciences, financial services and the public sector are all being transformed, each deriving value from its own workflows and business context. Manufacturing : turning plant-floor data into uptime and quality More than 77 percent of manufacturers have implemented some form of AI, yet 44 percent cite difficulty integrating it with existing systems as a barrier. Those that operationalize AI at scale will be best placed to improve productivity and resilience, but integrating IT and OT (operational technology) remains a daunting challenge. The use cases are practical: predictive maintenance, computer-vision quality inspection, production and supply chain planning, and digital twins of plants and processes. What holds them back is rarely the algorithm. Plant-floor data lives in operational systems never designed to talk to IT, workloads must perform reliably across many sites, and pilots built on fragmented tooling stall at a single line. The lesson is to treat AI as a shared, governed platform rather than a series of local experiments. An AI factory gives IT and OT a common foundation instead of another silo, scaling from a handful of GPUs to tens of thousands as successes spread, with secure multi-tenancy so that sites can share infrastructure without losing control. The payoff is what the plant floor cares about: fewer unplanned stoppages, more consistent quality and a repeatable way to move from one successful pilot to the next. H ealthcare and life sciences : trusted insight without compromising trust Only 22 percent of healthcare organizations have deployed domain-specific AI tools, a sevenfold increase on 2024 that still leaves most short of production. Solutions must integrate with clinical and research workflows to deliver real-time, interpretable, trusted insights. Clinical and research teams are applying AI to medical imaging, ambient documentation that returns time to clinicians, faster radiology throughput, genomics and drug discovery. The barriers are as structural as they are technical: healthcare is a prime target for ransomware, legacy data centers cannot support GPU-intensive workloads, and data is siloed across EHR, PACS, LIS and claims systems, all while thin margins demand clear financial and clinical ROI. The organizations making progress keep sensitive data under their own control while still enabling collaboration, whether by sharing infrastructure securely across hospitals and research groups or by using federated learning so institutions can learn together without moving raw patient data. Trust, traceability and privacy have to be designed in, not bolted on. Financial service s : AI on your terms According to a 2025 survey, 77 percent of banks have launched or soft-launched generative AI applications, up from 61 percent in 2023. Firms need infrastructure that delivers real-time results with impeccable security, control, compliance and resilience. Banks and insurers are using AI for credit analysis, risk assessment, claims processing and straight-through processing, as well as faster decisions and better customer experiences. The sticking point is where the work happens. Confidential data largely stays on-premise for reasons of control, jurisdiction and residency, and agentic AI is pushing compute, power and cooling beyond what traditional data centers were built for. Ramesh advises keeping regulated data “within your network under tight control”, a stance that satisfies regulators and auditors and removes the risk of data leakage or a third-party model being deprecated underneath you. With DORA, Dodd-Frank and the EU AI Act in play, the leaders will be institutions that own their models and pipelines as they would any other critical system. Public sector : sovereignty as a strategic advantage Only 26 percent of government organizations have integrated AI across their organization, even though 64 percent recognize it could deliver significant cost savings. Sovereignty, Ramesh stresses, is “way more than just putting everything on-premise and making it air-gapped”; it means control across facilities, infrastructure, platform and data. Agencies are applying AI to real-time cyber threat detection, flood and wildfire prediction, faster permitting, research, emergency response and citizen services. The constraint is rarely ambition. Data and models must stay within jurisdictional boundaries, compliance spans standards such as GDPR, HIPAA, FIPS, NIST and PCI, and authority-to-operate processes can take years. Sovereign AI is therefore less a technical choice than an operating principle: governance across the whole AI lifecycle, compliance built in, and secure environments that can serve a single agency or an entire nation. Done well, it can shorten the path to authority to operate from years toward months. Why HPE AI Factory with NVIDIA The HPE AI Factory with NVIDIA Portfolio is helping several customers successfully scale AI: HPE Private Cloud AI (turnkey AI factory) has been implemented with many customers in</content:encoded>
 <enclosure url="https://image.theregister.com/?imageId=5316788&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5316788&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>US Justice Department caught up in AI-powered NemesIIS hacking spree</title>
-<link>https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290</link>
-<guid isPermaLink="false">7409d955fe8799e9b706d17a073aee383776138ff7a885f33cb6fad6b2f0262f</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 15:34:00 +0000</pubDate>
-<description>The US Department of Justice is investigating a cyberattack on an emergency notification system after researchers reported that hackers using AI tools had breached it. The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP.NET applications running on Microsoft's Internet Information Services (IIS) web server that has been giving sysadmins headaches since its disclosure last week. Researchers at Israeli cybersecurity outfit Gambit Security, whose findings Forbes first reported, discovered the intrusion after the hackers inadvertently left their own attack logs exposed online. The logs were found on a server running Artex, an offensive security framework that harnesses multiple AI models. According to Gambit, the attackers used AI to analyze weaknesses in the DOJ's systems and scout for other potential targets. According to the researchers, the attackers' logs showed files being copied from the emergency communications system on December 10, including from databases believed to contain government employees' phone numbers and text communications. A source familiar with the incident told Forbes there was evidence that data belonging to federal law enforcement personnel had been stolen. The DOJ subsequently confirmed the incident in a statement to Politico on Wednesday. "The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time," the department said. The DOJ has yet to confirm what, if any, data was stolen or whether it has found evidence that the attackers used AI, but a department spokesperson told The Register : "The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time." Microsoft told Forbes it had seen attackers using publicly available agentic AI tools such as Artex to hunt for unpatched systems en masse. "The techniques are not new, but agentic offensive tools accelerate discovery, exploitation and post-compromise activity," a Microsoft spokesperson said. NemesIIS has made for a particularly miserable December for Uncle Sam. British cyber intelligence firm Infrawatch said last week that Chinese-speaking hackers had exploited the bug to compromise websites belonging to at least seven federal agencies, while dozens of state and municipal government organizations and several federal courts were also targeted. Whether the crooks behind the DoJ intrusion are actually the same bunch remains unclear. Microsoft issued a fix for NemesIIS last week, but attackers were already exploiting the flaw on a large scale within hours of its public disclosure. Ransomware operators have also joined in . Researchers at Palo Alto Networks' Un</description>
-<dc:creator>Carly Page</dc:creator>
-<content:encoded>The US Department of Justice is investigating a cyberattack on an emergency notification system after researchers reported that hackers using AI tools had breached it. The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP.NET applications running on Microsoft's Internet Information Services (IIS) web server that has been giving sysadmins headaches since its disclosure last week. Researchers at Israeli cybersecurity outfit Gambit Security, whose findings Forbes first reported, discovered the intrusion after the hackers inadvertently left their own attack logs exposed online. The logs were found on a server running Artex, an offensive security framework that harnesses multiple AI models. According to Gambit, the attackers used AI to analyze weaknesses in the DOJ's systems and scout for other potential targets. According to the researchers, the attackers' logs showed files being copied from the emergency communications system on December 10, including from databases believed to contain government employees' phone numbers and text communications. A source familiar with the incident told Forbes there was evidence that data belonging to federal law enforcement personnel had been stolen. The DOJ subsequently confirmed the incident in a statement to Politico on Wednesday. "The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time," the department said. The DOJ has yet to confirm what, if any, data was stolen or whether it has found evidence that the attackers used AI, but a department spokesperson told The Register : "The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time." Microsoft told Forbes it had seen attackers using publicly available agentic AI tools such as Artex to hunt for unpatched systems en masse. "The techniques are not new, but agentic offensive tools accelerate discovery, exploitation and post-compromise activity," a Microsoft spokesperson said. NemesIIS has made for a particularly miserable December for Uncle Sam. British cyber intelligence firm Infrawatch said last week that Chinese-speaking hackers had exploited the bug to compromise websites belonging to at least seven federal agencies, while dozens of state and municipal government organizations and several federal courts were also targeted. Whether the crooks behind the DoJ intrusion are actually the same bunch remains unclear. Microsoft issued a fix for NemesIIS last week, but attackers were already exploiting the flaw on a large scale within hours of its public disclosure. Ransomware operators have also joined in . Researchers at Palo Alto Networks' Unit 42 observed attackers exploiting the vulnerability to deploy Sorry ransomware, with file encryption beginning within seconds. The US Cybersecurity and Infrastructure Security Agency (CISA) gave federal civilian executive branch agencies until last Saturday to patch the bug. As the DOJ incident illustrates, however, getting the patch installed is only part of the cleanup for organizations that have already been compromised. ®</content:encoded>
-<enclosure url="https://image.theregister.com/?imageId=5317293&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5317293&amp;width=800" medium="image"/>
 </item>
 <item>
 <title>The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?</title>
