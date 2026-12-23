@@ -4,6 +4,32 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>At San Onofre Surf Beach, El Niño Is a Glimpse of a Gnarlier Future</title>
+<link>https://www.nytimes.com/2026/12/23/climate/california-surfing-san-onofre-el-nino.html</link>
+<guid isPermaLink="false">dce4a76eac79d850aa67bd506bffcf2614feec67182c37f4be63ca23635fd8ba</guid>
+<source>New York Times Science</source>
+<category>science</category>
+<pubDate>Wed, 23 Dec 2026 10:02:34 +0000</pubDate>
+<description>Juiced-up tides swept away the beach at San Onofre faster than anyone can remember. As the seas rise, the question is how, and whether, to rebuild.</description>
+<dc:creator>Raymond Zhong and Gabriella Angotti-Jones</dc:creator>
+<content:encoded>Juiced-up tides swept away the beach at San Onofre faster than anyone can remember. As the seas rise, the question is how, and whether, to rebuild.</content:encoded>
+<enclosure url="https://static01.nyt.com/images/2026/12/23/multimedia/23cli-surfing-stillpromo-mvgz/23cli-surfing-stillpromo-mvgz-mediumSquareAt3X.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/images/2026/12/23/multimedia/23cli-surfing-stillpromo-mvgz/23cli-surfing-stillpromo-mvgz-mediumSquareAt3X.jpg" medium="image"/>
+</item>
+<item>
+<title>Batteries will soon be providing much of the power you use at home</title>
+<link>https://www.newscientist.com/article/2601148-2027-will-be-the-year-batteries-start-providing-much-of-your-power</link>
+<guid isPermaLink="false">3e94c58374f14997a6451138d682e45d08ffddda9ac33c34532be30a08864670</guid>
+<source>New Scientist</source>
+<category>science</category>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>Vast amounts of battery storage are helping to balance power grids and store surplus renewable energy for use later, and global capacity is set to grow 10-fold in the next decade</description>
+<dc:creator>Alec Luhn</dc:creator>
+<content:encoded>Vast amounts of battery storage are helping to balance power grids and store surplus renewable energy for use later, and global capacity is set to grow 10-fold in the next decade</content:encoded>
+<enclosure url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322656838.jpg" type="image/jpeg"/>
+<media:content url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322656838.jpg" medium="image"/>
+</item>
+<item>
 <title>How koalas are forcing us to rethink why some animals have cat-like pupils</title>
 <link>https://www.newscientist.com/article/2605923-vertical-pupils-arent-a-special-adaptation-for-predators-after-all</link>
 <guid isPermaLink="false">1ad59ad71dc2578762f05d4cd628367bd0f1785c6fce1f077b848b57d8ce04e3</guid>
@@ -303,19 +329,6 @@
 <media:content url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324523084.jpg" medium="image"/>
 </item>
 <item>
-<title>Data centre regulations fail to capture the most annoying hum</title>
-<link>https://www.newscientist.com/article/2603726-regulations-around-data-centre-noise-may-be-failing-to-capture-the-wider-impact</link>
-<guid isPermaLink="false">9d051607fa6f3a996b3f1a37c5f67a7a3f14e186035ab1bbf7e1dff8fc638bab</guid>
-<source>New Scientist</source>
-<category>science</category>
-<pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
-<description>Data centres are regulated by noise limits measured in a certain frequency band, but many sites are far louder in frequencies not captured by rules</description>
-<dc:creator>Matthew Sparkes</dc:creator>
-<content:encoded>Data centres are regulated by noise limits measured in a certain frequency band, but many sites are far louder in frequencies not captured by rules</content:encoded>
-<enclosure url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324416751.jpg" type="image/jpeg"/>
-<media:content url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324416751.jpg" medium="image"/>
-</item>
-<item>
 <title>NASA working to fix faulty cooling unit on the International Space Station</title>
 <link>https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station</link>
 <guid isPermaLink="false">08a0bebd6deaad9b00f221b4210683d8f0f2e6dd0ee103c979e38a995040524d</guid>
@@ -431,19 +444,6 @@
 <content:encoded>Apollo flight director Gene Kranz joins NASA leaders for a Moon Base update at NASA’s Johnson Space Center on Dec. 21, 2026, during which agency leaders shared their vision for Moon Base Mission Control. NASA/David DeHoyos NASA Administrator Jared Isaacman, Moon Base Program Manager Carlos García-Galán, Chief Flight Director Emily Nelson (not pictured), and Apollo Flight Director Gene Kranz participate in a fireside chat during a Moon Base update on Dec. 21 at NASA’s Johnson Space Center in Houston. For more than six decades, NASA’s mission control has been at the heart of some of humanity’s greatest achievements in spaceflight. The discussion highlighted how that extraordinary legacy is informing the development of the Mission Control of the future, a key element of NASA’s vision for its Golden Age of mission operations that will support lunar exploration on an unprecedented scale. Establishing an enduring human presence on the Moon will require new levels of coordination and integration across crewed and robotic missions, scientific investigations, and hundreds of lunar assets. Building on the ingenuity, expertise, and teamwork that made the once impossible possible, NASA is advancing its mission control capabilities to coordinate increasingly complex lunar operations for the benefit of all. For more information about NASA’s Moon Base, visit: https://www.nasa.gov/moonbase</content:encoded>
 <enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg?w=2048" type="image/jpeg"/>
 <media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg?w=2048" medium="image"/>
-</item>
-<item>
-<title>NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel</title>
-<link>https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel</link>
-<guid isPermaLink="false">54aa76891c5b1b10b4332fd8be0b367f98d4347035c7a42bf5ee0449cb850301</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Mon, 21 Dec 2026 20:28:21 +0000</pubDate>
-<description>Nearly two decades into a mission planned to last only three years, NASA’s LRO (Lunar Reconnaissance Orbiter) has enough fuel left in the tank to continue exploring the Moon until about 2040. Thanks to innovative engineering that turned a challenge into an opportunity, LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver known as a “momentum unload.” The maneuver previously accounted for most of the spacecraft’s fuel use. Dec. 17 marked one year since LRO last used fuel for this task. The orbiter still used fuel twice in the last year — a mere tablespoon’s worth each time — to move the spacecraft to a less shaded part of its orbit to preserve power during lunar eclipses. “The team has fundamentally changed the way we fly the spacecraft over the last few years, using LRO in innovative ways to keep this long-running mission making discoveries and doing important reconnaissance work for NASA and its partners as they prepare to return astronauts to the Moon,” said Brent Garry , LRO project scientist at NASA’s Goddard Space Flight Center in Greenbelt, Maryland. This graph shows LRO’s remaining fuel since 2012 and two projections for the future. The solid blue line shows the spacecraft’s fuel supply declining over time, much of it historically consumed by thruster-fired “momentum unloads” performed about every 18 days to manage LRO’s reaction wheels. In the past year, LRO has used zero fuel to manage reaction wheel momentum, as engineers instead regularly reoriented LRO so that forces from sunlight and the Moon’s gravity helped manage the wheels instead of thruster burns. The dotted green line projects the fuel supply lasting to about 2040 if LRO continues without propulsive momentum unloads; the red line shows a projection that assumes the original momentum-unload strategy that required thruster burns. The orbiter still fires thrusters occasionally to move the spacecraft to a less-shaded part of its orbit to preserve power during lunar eclipses, though that maneuver uses a mere tablespoon’s worth of fuel. NASA/Michael Mesarch To understand how the team accomplished this, it helps to understand LRO’s four reaction wheels, which help control the spacecraft’s pointing. A momentum unload helps manage the spin speed of those wheels. Each weighing 30 pounds and measuring 18 inches across, the wheels are tucked inside the spacecraft, where electric motors powered by LRO’s solar panels keep them spinning. As uneven gravity and the pressure from sunlight constantly try to twist the spacecraft away from its desired pointing direction, the wheels spin in the opposite direction to counteract these forces. Imagine trying to unscrew a jar lid with one hand while your other hand pushes the jar the opposite way. In the past, as the wheels spun faster and faster in a constant tug-of-war with nature, engineers had to fire LRO’s thrusters to give the spacecraft a little push before the wheels got too close to their top speed. This h</description>
-<dc:creator></dc:creator>
-<content:encoded>Nearly two decades into a mission planned to last only three years, NASA’s LRO (Lunar Reconnaissance Orbiter) has enough fuel left in the tank to continue exploring the Moon until about 2040. Thanks to innovative engineering that turned a challenge into an opportunity, LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver known as a “momentum unload.” The maneuver previously accounted for most of the spacecraft’s fuel use. Dec. 17 marked one year since LRO last used fuel for this task. The orbiter still used fuel twice in the last year — a mere tablespoon’s worth each time — to move the spacecraft to a less shaded part of its orbit to preserve power during lunar eclipses. “The team has fundamentally changed the way we fly the spacecraft over the last few years, using LRO in innovative ways to keep this long-running mission making discoveries and doing important reconnaissance work for NASA and its partners as they prepare to return astronauts to the Moon,” said Brent Garry , LRO project scientist at NASA’s Goddard Space Flight Center in Greenbelt, Maryland. This graph shows LRO’s remaining fuel since 2012 and two projections for the future. The solid blue line shows the spacecraft’s fuel supply declining over time, much of it historically consumed by thruster-fired “momentum unloads” performed about every 18 days to manage LRO’s reaction wheels. In the past year, LRO has used zero fuel to manage reaction wheel momentum, as engineers instead regularly reoriented LRO so that forces from sunlight and the Moon’s gravity helped manage the wheels instead of thruster burns. The dotted green line projects the fuel supply lasting to about 2040 if LRO continues without propulsive momentum unloads; the red line shows a projection that assumes the original momentum-unload strategy that required thruster burns. The orbiter still fires thrusters occasionally to move the spacecraft to a less-shaded part of its orbit to preserve power during lunar eclipses, though that maneuver uses a mere tablespoon’s worth of fuel. NASA/Michael Mesarch To understand how the team accomplished this, it helps to understand LRO’s four reaction wheels, which help control the spacecraft’s pointing. A momentum unload helps manage the spin speed of those wheels. Each weighing 30 pounds and measuring 18 inches across, the wheels are tucked inside the spacecraft, where electric motors powered by LRO’s solar panels keep them spinning. As uneven gravity and the pressure from sunlight constantly try to twist the spacecraft away from its desired pointing direction, the wheels spin in the opposite direction to counteract these forces. Imagine trying to unscrew a jar lid with one hand while your other hand pushes the jar the opposite way. In the past, as the wheels spun faster and faster in a constant tug-of-war with nature, engineers had to fire LRO’s thrusters to give the spacecraft a little push before the wheels got too close to their top speed. This happened about every 18 days and consumed about 4 pounds of fuel per year, but it allowed the wheels to safely slow down. At their upper limit, the wheels can’t speed up any more to counter additional torque, putting the spacecraft at risk of drifting out of alignment. But starting in May 2023, LRO engineers implemented a new strategy that accomplishes the same task without burning fuel. They stopped fighting nature and started “making it work for us instead of against us,” said Toni F. Deboeck, a senior systems engineer at NASA Goddard. Now, instead of using thrusters occasionally, the spacecraft regularly uses its reaction wheels to slightly reorient itself. The new orientation employs the same forces that nudge LRO out of alignment — gravity and sunlight — to turn the spacecraft away from the task at hand and into a useful direction for unwinding the wheels. After 10 to 40 minutes, the wheels turn the spacecraft back toward its scheduled orientation for science observations, communications, or power generation. The secret is doing this often, so the wheels never spin too fast in the first place, said Deboeck, who helped the team put this new technique into practice. The spacecraft now makes hundreds of tiny adjustments per year — about two times per day on average — to keep the reaction wheels spinning at safe speeds without using a drop of fuel. “One of the innovations of this is that we’re being much more proactive in managing the reaction wheels,” Deboeck said. The idea behind this new approach has been around for years. But it wasn’t until 2018 that engineers developed a simulation accurate enough to predict how reorienting the spacecraft would affect reaction wheel momentum. It took another five years for engineers to turn the improved simulation (which was originally developed to predict LRO’s orientation after its gyroscope stopped working in 2018) into a practical way to manage LRO’s momentum during day-to-day operations. Today, the LRO operations team runs simulations nightly to explore thousands of ways LRO could be pointed, helping engineers find maneuvers that manage the reaction wheels while fitting into the spacecraft’s busy schedule of science- and exploration-related observations, communications with Earth, and other operations. By sharply reducing the need for fuel-consuming momentum unloads, the team has removed one of the biggest limits on how long LRO can operate. Fuel alone, of which there is 20 pounds left, is now projected to last until about 2040, though there may be other factors, such as aging hardware, that could reduce the spacecraft’s lifetime. For now, careful planning is helping NASA’s longest-lived lunar orbiter continue mapping the Moon and supporting future exploration. NASA’s Moon Orbiter Spots New, ‘Once-in-Century’ Moon Crater Explore hands-on activities, interactive, lesson plans, educator guides, and other downloadable content about this topic. Human-Related Microbes May Survive Moon’s South Pole, NASA Finds Explore hands-on activities, interactive, lesson plans, educator guides, and other downloadable content about this topic.</content:encoded>
-<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&amp;h=861&amp;fit=clip" type="image/jpeg"/>
-<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&amp;h=861&amp;fit=clip" medium="image"/>
 </item>
 <item>
 <title>On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight</title>
@@ -1198,19 +1198,6 @@
 <content:encoded>Imagine spinning pizza dough around with your hands: Whirl too fast, and dough will splatter across the walls. The same is thought to be true of most asteroids. “If you spin them fast, they just disappear,” said Dmitrii Vavilov, an astronomer at the University of Washington. But new discoveries are upending this assumption in a big way. Astronomers recently spotted dozens of asteroids spinning… Source</content:encoded>
 <enclosure url="https://www.quantamagazine.org/wp-content/uploads/2026/12/Spinning-Asteroids-cr.Raven-Jiang-Default.webp" type="image/jpeg"/>
 <media:content url="https://www.quantamagazine.org/wp-content/uploads/2026/12/Spinning-Asteroids-cr.Raven-Jiang-Default.webp" medium="image"/>
-</item>
-<item>
-<title>Why Are Nvidia’s Chips So Important to the A.I. Race?</title>
-<link>https://www.nytimes.com/2026/12/16/science/nvidia-chips-ai-race.html</link>
-<guid isPermaLink="false">c62fbe9caafdd6769aa7c0c546fc3395fb898872428279510a5e12a3cb59652f</guid>
-<source>New York Times Science</source>
-<category>science</category>
-<pubDate>Wed, 16 Dec 2026 10:06:55 +0000</pubDate>
-<description>In a sense, the turmoil around the company all stems from one curious fact: Its chips, designed for gaming, turned out to be crucial for training artificial intelligence.</description>
-<dc:creator>Cade Metz</dc:creator>
-<content:encoded>In a sense, the turmoil around the company all stems from one curious fact: Its chips, designed for gaming, turned out to be crucial for training artificial intelligence.</content:encoded>
-<enclosure url="https://static01.nyt.com/images/2026/12/10/science/10SCI-AI-CHIPS/10SCI-AI-CHIPS-mediumSquareAt3X-v2.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/images/2026/12/10/science/10SCI-AI-CHIPS/10SCI-AI-CHIPS-mediumSquareAt3X-v2.jpg" medium="image"/>
 </item>
 <item>
 <title>Cyclones Spinning in Opposite Directions</title>
