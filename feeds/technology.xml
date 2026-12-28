@@ -4,6 +4,136 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud</title>
+<link>https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361</link>
+<guid isPermaLink="false">4ed1dfbf386c4b3035089e3df8d7fd1daee44dacf07a7a1db0286350848aba86</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 11:42:00 +0000</pubDate>
+<description>Airbus has started a decade-long "journey" to consolidate its patchwork of SAP installations by moving to S/4HANA and the ERP vendor’s sovereign public cloud. “Today we are running more than 100 [SAP] environments in production,” said Catherin Jestin, Airbus executive vice president of digital. She said that along with SAP “we have built together a convergence plan that is bringing us back to around 30 applications.” The program has two components: the switch to S/4HANA, and a migration to a sovereign cloud that SAP is currently building in Waldorf, Germany. “ So we will move our environment there to have an integrated service from the software to the infrastructure, including cybersecurity, including upgrade. We have started that journey, but again, it will be a 10 year journey… we started in July." HR is the first department within Airbus scheduled to move to SAP’s sovereign cloud, Jestin confirmed. Airbus currently uses multiple versions of SAP, customized to suit its business processes. Last year, Jestin told us she doubted many CIOs would have completed their S/4HANA migrations by 2030 , and said Airbus intended to stop tailoring the software because doing so makes upgrades more complex. Running software in the public cloud removes technical complexity, but customers cannot carry their customizations across. Many SAP customers still run ECC 6, for which mainstream support ends at the close of next year. After that, they must pay a premium for extended support, which runs until 2030. SAP is prepared to extend support further for enterprises with a roadmap to S/4HANA in the cloud, and Airbus is one of those. This month, SAP’s UK &amp; Ireland user group said 44 percent of respondents to its recent survey remain on ECC , while 56 percent are on S/4HANA. Research by Freeform Dynamics previously indicated that users of SAP’s legacy wares found it challenging to build a positive case for S/4HANA . The payoff versus the difficulty of migration were the main factors. Airbus, evidently, has made its move. ®</description>
+<dc:creator>Paul Kunert</dc:creator>
+<content:encoded>Airbus has started a decade-long "journey" to consolidate its patchwork of SAP installations by moving to S/4HANA and the ERP vendor’s sovereign public cloud. “Today we are running more than 100 [SAP] environments in production,” said Catherin Jestin, Airbus executive vice president of digital. She said that along with SAP “we have built together a convergence plan that is bringing us back to around 30 applications.” The program has two components: the switch to S/4HANA, and a migration to a sovereign cloud that SAP is currently building in Waldorf, Germany. “ So we will move our environment there to have an integrated service from the software to the infrastructure, including cybersecurity, including upgrade. We have started that journey, but again, it will be a 10 year journey… we started in July." HR is the first department within Airbus scheduled to move to SAP’s sovereign cloud, Jestin confirmed. Airbus currently uses multiple versions of SAP, customized to suit its business processes. Last year, Jestin told us she doubted many CIOs would have completed their S/4HANA migrations by 2030 , and said Airbus intended to stop tailoring the software because doing so makes upgrades more complex. Running software in the public cloud removes technical complexity, but customers cannot carry their customizations across. Many SAP customers still run ECC 6, for which mainstream support ends at the close of next year. After that, they must pay a premium for extended support, which runs until 2030. SAP is prepared to extend support further for enterprises with a roadmap to S/4HANA in the cloud, and Airbus is one of those. This month, SAP’s UK &amp; Ireland user group said 44 percent of respondents to its recent survey remain on ECC , while 56 percent are on S/4HANA. Research by Freeform Dynamics previously indicated that users of SAP’s legacy wares found it challenging to build a positive case for S/4HANA . The payoff versus the difficulty of migration were the main factors. Airbus, evidently, has made its move. ®</content:encoded>
+<enclosure url="https://image.theregister.com/?imageId=5274151&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5274151&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>Klipsch the Sevens II Review (2026): The Goldilocks of Home Speakers</title>
+<link>https://www.wired.com/review/review-klipsch-the-sevens-ii</link>
+<guid isPermaLink="false">7d4054ddc7e8d4a3d9b377e6cdc49e78db3d4bc4e0bb0bc767815b26f6cb2ffa</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 11:30:00 +0000</pubDate>
+<description>Bigger than the Fives II bookshelf speakers and smaller than the Nines II floor speakers, this set from Klipsch comes in a happy-medium size and packs winning surround sound.</description>
+<dc:creator>John Brandon</dc:creator>
+<content:encoded>Bigger than the Fives II bookshelf speakers and smaller than the Nines II floor speakers, this set from Klipsch comes in a happy-medium size and packs winning surround sound.</content:encoded>
+<enclosure url="https://media.wired.com/photos/6b2b35a955c12b4d1b2dbdc2/master/pass/Review--Klipsch-the-Sevens-II-Powered-Speakers.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b2b35a955c12b4d1b2dbdc2/master/pass/Review--Klipsch-the-Sevens-II-Powered-Speakers.jpg" medium="image"/>
+</item>
+<item>
+<title>Math Drama Is Officially the Sexiest Drama</title>
+<link>https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy</link>
+<guid isPermaLink="false">e63b87731d855f7bb52e95d978a67e18771e2a107b50f5b56f8228ee8b353415</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 11:00:00 +0000</pubDate>
+<description>In 2026, AI came for the mathematicians, raising the question: Is anyone safe?</description>
+<dc:creator>Paresh Dave, Isabella Ward</dc:creator>
+<content:encoded>In 2026, AI came for the mathematicians, raising the question: Is anyone safe?</content:encoded>
+<enclosure url="https://media.wired.com/photos/6b230a3af4cec4f5c1498e0e/master/pass/Spicy%20math%20final.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b230a3af4cec4f5c1498e0e/master/pass/Spicy%20math%20final.jpg" medium="image"/>
+</item>
+<item>
+<title>Carbon Removal’s New Hero? Big Oil</title>
+<link>https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil</link>
+<guid isPermaLink="false">3cbb279a7044e6a2a1bd38a5267fa03becb2de0e4725a60ae68ee859c093ec2a</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 11:00:00 +0000</pubDate>
+<description>Big Tech used to spend billions on carbon removal to meet their climate goals. AI and Trump have led to a huge dip in that spending, but carbon dioxide has a surprising new buyer.</description>
+<dc:creator>Brian Kahn</dc:creator>
+<content:encoded>Big Tech used to spend billions on carbon removal to meet their climate goals. AI and Trump have led to a huge dip in that spending, but carbon dioxide has a surprising new buyer.</content:encoded>
+<enclosure url="https://media.wired.com/photos/6b1c746130365752dbb1d94d/master/pass/wired-etw-big-oil-carbon-4x3.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b1c746130365752dbb1d94d/master/pass/wired-etw-big-oil-carbon-4x3.jpg" medium="image"/>
+</item>
+<item>
+<title>Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan’s Busiest Train Station</title>
+<link>https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station</link>
+<guid isPermaLink="false">23ce5979c165f196887ec9e97aa5b72e656210d21b802e7b6754ceae793a9dc1</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 10:30:00 +0000</pubDate>
+<description>“Just because it’s a cutting-edge machine doesn’t mean it has to look that way, does it?”</description>
+<dc:creator>Kazuya Nagao</dc:creator>
+<content:encoded>“Just because it’s a cutting-edge machine doesn’t mean it has to look that way, does it?”</content:encoded>
+<enclosure url="https://media.wired.com/photos/6b231525278cc20d9ed70cb8/master/pass/_DSC5839.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b231525278cc20d9ed70cb8/master/pass/_DSC5839.jpg" medium="image"/>
+</item>
+<item>
+<title>The Best Cheap Phone Plans for Calling on a Budget</title>
+<link>https://www.wired.com/story/best-cheap-phone-plans</link>
+<guid isPermaLink="false">7638d1e016d4d9a75b62a089f623b9d93567dc6061f9d602193b5c45131847e0</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 10:15:00 +0000</pubDate>
+<description>Budget phone plans are more abundant than ever. These are our top picks from AT&amp;T, Verizon, US Mobile, and more.</description>
+<dc:creator>Louryn Strampe</dc:creator>
+<content:encoded>Budget phone plans are more abundant than ever. These are our top picks from AT&amp;T, Verizon, US Mobile, and more.</content:encoded>
+<enclosure url="https://media.wired.com/photos/6b29fd8c783370dd3d5db9de/master/pass/The-Best-Cheap-Cell-Phone-Plans.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b29fd8c783370dd3d5db9de/master/pass/The-Best-Cheap-Cell-Phone-Plans.jpg" medium="image"/>
+</item>
+<item>
+<title>The Most Dangerous People on the Internet in 2026</title>
+<link>https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026</link>
+<guid isPermaLink="false">66d8d2a2b62d5fb3ba06d81460b70009e459ee16e771aaa1fc96e00368981b54</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 10:00:00 +0000</pubDate>
+<description>From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.</description>
+<dc:creator>WIRED Staff</dc:creator>
+<content:encoded>From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.</content:encoded>
+<enclosure url="https://media.wired.com/photos/6b2983a50d537a7a1bfab817/master/pass/Security_The%20Most%20Dangerous%20People%20on%20the%20Internet%20in%202026_v1.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b2983a50d537a7a1bfab817/master/pass/Security_The%20Most%20Dangerous%20People%20on%20the%20Internet%20in%202026_v1.jpg" medium="image"/>
+</item>
+<item>
+<title>What evil lurks in the hearts of LLMs? AI forensics is on the case</title>
+<link>https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953</link>
+<guid isPermaLink="false">bd6b5691949f9e4054006a539f3080bd7d3d252857dcebb56866ee3cfcff5d77</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 08:24:00 +0000</pubDate>
+<description>Any sufficiently advanced technology is indistinguishable from magic, and never leave your AI in charge of life support and the pod bay doors. Two ineluctable 20th-century truths from the Arthurian legend himself that have only become more potent in the 21st. The M in LLM might as well stand for magic. Nobody completely understands how the damn things work, which is slightly concerning for two reasons – they sometimes don't work, and they are being left in charge of the life support of modern commerce, data, code, and infrastructure. Using powerful technology you don't understand has potentially existential consequences, as evidenced by the environmental consequences of that earlier industrial revolution. AI researchers know this and are gratifyingly public about the problem. Better yet, a branch of forensic investigation into LLMs' generative processes has grown up alongside the model making. Known by the frankly ugly phrase "mechanistic interpretability," this research field has started making significant advances lately. It's yet to hit mainstream awareness – it will – but the speed at which it is developing and its potential to divest LLMs of their mysteries make it a good contender for one of the most important areas of research in 2026 . It's also very hard. With billions of parameters and an internal logic evolved from training rather than design, there's no immediate pattern to investigate. The models are intrinsically perplexing. It's relatively easy to identify neurons that activate with great specificity, firing when a particular object or concept is of interest, but the same neurons also fire on a set of completely unrelated things. This polysemanticity limits straightforward analysis. In practice, mechanistic interpretability has evolved into a set of techniques that look at different aspects of an LLM's internal processes. Sparse autoencoders and dictionary learning break a model's internal activations into a larger set of more interpretable items or features that light up or fire for a specific city, coding bugs, even abstract concepts like honesty or happiness. Anthropic has shown that this can work in production models , not just small experimental ones, although this is hard to replicate by those outside the company with no access to the actual model. Identifying individual features is only part of the problem. Another approach, circuit tracing, investigates how they interact. Researchers build an approximate replacement model using cross-layer transcoders to stand in for the original model's multi-layer perceptrons (MLPs), then trace connections between features. The catch is that the replacement isn't a perfect replica: its explanations need checking against the original model. There are plenty of deliberately interventionist techniques, such as removing a feature or vastly amplifying its importance. Amplifying a feature can produce obsessive models that try to relate everything back to the subject of their obsession. These ar</description>
+<dc:creator>Rupert Goodwins</dc:creator>
+<content:encoded>Any sufficiently advanced technology is indistinguishable from magic, and never leave your AI in charge of life support and the pod bay doors. Two ineluctable 20th-century truths from the Arthurian legend himself that have only become more potent in the 21st. The M in LLM might as well stand for magic. Nobody completely understands how the damn things work, which is slightly concerning for two reasons – they sometimes don't work, and they are being left in charge of the life support of modern commerce, data, code, and infrastructure. Using powerful technology you don't understand has potentially existential consequences, as evidenced by the environmental consequences of that earlier industrial revolution. AI researchers know this and are gratifyingly public about the problem. Better yet, a branch of forensic investigation into LLMs' generative processes has grown up alongside the model making. Known by the frankly ugly phrase "mechanistic interpretability," this research field has started making significant advances lately. It's yet to hit mainstream awareness – it will – but the speed at which it is developing and its potential to divest LLMs of their mysteries make it a good contender for one of the most important areas of research in 2026 . It's also very hard. With billions of parameters and an internal logic evolved from training rather than design, there's no immediate pattern to investigate. The models are intrinsically perplexing. It's relatively easy to identify neurons that activate with great specificity, firing when a particular object or concept is of interest, but the same neurons also fire on a set of completely unrelated things. This polysemanticity limits straightforward analysis. In practice, mechanistic interpretability has evolved into a set of techniques that look at different aspects of an LLM's internal processes. Sparse autoencoders and dictionary learning break a model's internal activations into a larger set of more interpretable items or features that light up or fire for a specific city, coding bugs, even abstract concepts like honesty or happiness. Anthropic has shown that this can work in production models , not just small experimental ones, although this is hard to replicate by those outside the company with no access to the actual model. Identifying individual features is only part of the problem. Another approach, circuit tracing, investigates how they interact. Researchers build an approximate replacement model using cross-layer transcoders to stand in for the original model's multi-layer perceptrons (MLPs), then trace connections between features. The catch is that the replacement isn't a perfect replica: its explanations need checking against the original model. There are plenty of deliberately interventionist techniques, such as removing a feature or vastly amplifying its importance. Amplifying a feature can produce obsessive models that try to relate everything back to the subject of their obsession. These are not models to go to the pub with. As each AI lab has its own LLM architecture and history of investigating function, there are many variations on mechanistic interpretability and many details aren't published. This leads to questions about regulation and abuse, and the importance of forensic analysis on the widest scale. As these tools co-evolve with LLMs, they increase potential transparency and offer routes to effective regulation. New models may be required to come with appropriate diagnostic and descriptive features. The big problems of hallucination, deception, and motivational control can't be accurately measured or properly detected yet, which is like bringing a new medicine to market without proper trials for side effects. These tools may close that gap to the point where regulators consider it reasonable to mandate research to remedy this. The other side of mechanistic interpretability is the possibility of steering models toward particular behaviors by manipulating their internal features. There are many regimes and movements who prefer their idea of truth to that of the consensus. Tools intended to encourage honesty or reduce harmful behavior could also be used to reinforce systematic biases. Think of the telescope or DNA sequencing. The first findings are transformative, and that transformation only grows as the technologies underlying it improve. This may be dramatic – after all, this is at heart reverse engineering, and AI is proving extraordinarily good at that. LLM, heal thyself. One big problem needs fixing soonest: the name. "Mechanistic interpretability" is inelegant, indigestible jargon, and this matters. This needs to escape from the lab and onto the front page. It needs to be talked about at the top levels of conversation among politicians, regulators, executives, and everyone who controls or cares about our future as an AI-symbiont species. Which is to say, everyone. Anything would be a better name. Neural network forensics, or vector semantics, or chain-of-reason analytics, which has a nice acronym in CORA. Let's go for broke. In honor of the deep interdependence between AI and science fiction, may we suggest "neuromancy." It's there for the taking, and harks back to William Gibson's classic 1984 cyberpunk novel Neuromancer. It does sound supernatural and slightly sinister, but that's hardly inappropriate for the industry of Musk and Zuckerberg. A little irony is good for the soul. Even a mechanical one. ®</content:encoded>
+<enclosure url="https://image.theregister.com/?imageId=5316962&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5316962&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling</title>
+<link>https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china</link>
+<guid isPermaLink="false">163abb019cb668a436ee0c733776174e207815d98a5b106bb69879fdf528901b</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 06:00:34 +0000</pubDate>
+<description>Megaspeed scrutinised after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Alice Huang Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping smuggle advanced Nvidia AI chips to China. The spotlight has turned on Megaspeed after revelations former executive Alice Huang – who is alleged to be a Chinese spy – had an affair with ​Nvidia CEO Jensen Huang. Continue reading...</description>
+<dc:creator>Reuters</dc:creator>
+<content:encoded>Megaspeed scrutinised after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Alice Huang Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping smuggle advanced Nvidia AI chips to China. The spotlight has turned on Megaspeed after revelations former executive Alice Huang – who is alleged to be a Chinese spy – had an affair with ​Nvidia CEO Jensen Huang. Continue reading...</content:encoded>
+<enclosure url="https://i.guim.co.uk/img/media/c0617e3a04f0554259687e37ed2a80796ad3a623/169_0_3750_3000/master/3750.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2eac0c2e003ab724bae60d72e2939452" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/c0617e3a04f0554259687e37ed2a80796ad3a623/169_0_3750_3000/master/3750.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2eac0c2e003ab724bae60d72e2939452" medium="image"/>
+</item>
+<item>
+<title>The 10 most anticipated video games of 2027</title>
+<link>https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027</link>
+<guid isPermaLink="false">1a2262f520ec1bd47c224e88e5a20655131a46028f2e7790c7bf340db022ab5d</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 06:00:12 +0000</pubDate>
+<description>This year, players will embark upon a decades-long life in crime, relive Lara Croft’s first adventure and play fantastic games with Richard Ayoade and Matt King before diving into new Pokémon • More from the 2027 culture preview From the makers of the Yakuza/Like a Dragon series of beautifully produced crime-drama games, Stranger Than Heaven follows a Japanese-American orphan across 50 years and five Japanese cities, beginning in 1915. A lavish depiction of a life of crime in a long-gone era – featuring a somewhat uncomfortable posthumous cameo from Tupac Shakur. • 15 January Continue reading...</description>
+<dc:creator>Guardian Staff</dc:creator>
+<content:encoded>This year, players will embark upon a decades-long life in crime, relive Lara Croft’s first adventure and play fantastic games with Richard Ayoade and Matt King before diving into new Pokémon • More from the 2027 culture preview From the makers of the Yakuza/Like a Dragon series of beautifully produced crime-drama games, Stranger Than Heaven follows a Japanese-American orphan across 50 years and five Japanese cities, beginning in 1915. A lavish depiction of a life of crime in a long-gone era – featuring a somewhat uncomfortable posthumous cameo from Tupac Shakur. • 15 January Continue reading...</content:encoded>
+<enclosure url="https://i.guim.co.uk/img/media/ba5e665c8dd42c9662a0115e5391b8d1df5107f5/0_0_3000_2400/master/3000.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=24720094c58a67a4c54a4c97f0cba048" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/ba5e665c8dd42c9662a0115e5391b8d1df5107f5/0_0_3000_2400/master/3000.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=24720094c58a67a4c54a4c97f0cba048" medium="image"/>
+</item>
+<item>
 <title>The purpose of the four colored dots button on your Samsung remote</title>
 <link>https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose</link>
 <guid isPermaLink="false">7e1176d9f2fa30b1ca0d35cdd2d65c7fac594535390a030cec42abf377f40f29</guid>
@@ -41,6 +171,19 @@
 <content:encoded>Spending more on gear won't fix a poor setup. Find out which common sound system mistakes could be hurting your music and how to correct them.</content:encoded>
 <enclosure url="https://www.engadget.com/img/gallery/the-sound-system-setup-mistakes-you-do-not-want-to-make/l-intro-1796932013.jpg" type="image/jpeg"/>
 <media:content url="https://www.engadget.com/img/gallery/the-sound-system-setup-mistakes-you-do-not-want-to-make/l-intro-1796932013.jpg" medium="image"/>
+</item>
+<item>
+<title>Trump says he will not veto bill to toughen controls on AI chip exports</title>
+<link>https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation</link>
+<guid isPermaLink="false">ed3f1ce7a4aef5754a6a0d1fcee1946a9e4a60bf85e36e7e3b179a63c7c3318b</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 00:39:46 +0000</pubDate>
+<description>President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for US Donald Trump said on Sunday that he will not sign new chip export control legislation, a reversal of his previous position, but will also not veto it, allowing the measure to become law. “I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China,” the US president wrote in a lengthy statement on his social media platform. Continue reading...</description>
+<dc:creator>Edward Helmore</dc:creator>
+<content:encoded>President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for US Donald Trump said on Sunday that he will not sign new chip export control legislation, a reversal of his previous position, but will also not veto it, allowing the measure to become law. “I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China,” the US president wrote in a lengthy statement on his social media platform. Continue reading...</content:encoded>
+<enclosure url="https://i.guim.co.uk/img/media/634b07731a7bd14b647795759c27b7457c96c66c/316_0_4547_3640/master/4547.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e890b3ef96034e8ec5c34e7c63b4e408" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/634b07731a7bd14b647795759c27b7457c96c66c/316_0_4547_3640/master/4547.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e890b3ef96034e8ec5c34e7c63b4e408" medium="image"/>
 </item>
 <item>
 <title>5 creative ways to use iOS Shortcuts on your iPhone</title>
@@ -264,6 +407,19 @@
 <media:content url="https://www.engadget.com/img/gallery/6-of-the-biggest-issues-with-buying-digital-only-ps5-and-xbox-consoles/l-intro-1796927060.jpg" medium="image"/>
 </item>
 <item>
+<title>Vodafone says ‘limited information about some customers’ accessed in cyber-attack</title>
+<link>https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack</link>
+<guid isPermaLink="false">34d10eba470c4559b35ec70d424924f2827f7ab6d445164856f3dde7b9f6d452</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Sun, 27 Dec 2026 15:18:24 +0000</pubDate>
+<description>Telecoms firm is latest UK company to be hit but says fewer than 25,000 customers affected by 22 December breach Cybercriminals stepped up their attacks on major British businesses through the festive period with Vodafone becoming the latest to suffer an attack on its customer records systems. The FTSE 100-listed company, which operates the largest mobile phone network in the UK and has about 30 million customers, said the breach on 22 December affected “limited parts” of its systems and compromised “limited information about some customers”. Continue reading...</description>
+<dc:creator>Julia Kollewe</dc:creator>
+<content:encoded>Telecoms firm is latest UK company to be hit but says fewer than 25,000 customers affected by 22 December breach Cybercriminals stepped up their attacks on major British businesses through the festive period with Vodafone becoming the latest to suffer an attack on its customer records systems. The FTSE 100-listed company, which operates the largest mobile phone network in the UK and has about 30 million customers, said the breach on 22 December affected “limited parts” of its systems and compromised “limited information about some customers”. Continue reading...</content:encoded>
+<enclosure url="https://i.guim.co.uk/img/media/226b55bd09ada7567f518c514f893ec0bf561438/508_76_4072_3258/master/4072.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a44fcdaf29e225ad68c344299133de1c" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/226b55bd09ada7567f518c514f893ec0bf561438/508_76_4072_3258/master/4072.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a44fcdaf29e225ad68c344299133de1c" medium="image"/>
+</item>
+<item>
 <title>Former Microsoft tester recalls the bugs that kept Windows printing on hold</title>
 <link>https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834</link>
 <guid isPermaLink="false">ea86476a5a75d1002cef86ffc48e32ff256b068b609fc663a7c6768e813fe13c</guid>
@@ -446,6 +602,19 @@
 <media:content url="https://media.wired.com/photos/6b2a065b2a46246f0c62f93f/master/pass/AT&amp;T-vs.-Verizon--Comparing-Their-Offerings,-Strengths,-and-Weaknesses.jpg" medium="image"/>
 </item>
 <item>
+<title>MacBook Neo and Oura Ring 5: standout gadgets of 2026, as tested by our consumer tech editor</title>
+<link>https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5</link>
+<guid isPermaLink="false">dbd6ca4bb5eb6aaac4de1c7ea9de47db585cea2434d46dc4873c002ae846d3d0</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Sun, 27 Dec 2026 07:00:45 +0000</pubDate>
+<description>We round up the big developments of the year, from better laptops and mobiles to batteries that users can replace themselves It has been an interesting year for consumer electronics. Almost everything got more expensive thanks to the AI datacentre expansion causing “RAMageddon” , driving up the cost of crucial components amid dramatic memory and chip shortages. But even with that backdrop there were a few silver linings and more than a few standout new products. Continue reading...</description>
+<dc:creator>Samuel Gibbs Consumer technology editor</dc:creator>
+<content:encoded>We round up the big developments of the year, from better laptops and mobiles to batteries that users can replace themselves It has been an interesting year for consumer electronics. Almost everything got more expensive thanks to the AI datacentre expansion causing “RAMageddon” , driving up the cost of crucial components amid dramatic memory and chip shortages. But even with that backdrop there were a few silver linings and more than a few standout new products. Continue reading...</content:encoded>
+<enclosure url="https://i.guim.co.uk/img/media/719ca342effafe90bb3c31d424feca14797ddb55/0_169_6615_5295/master/6615.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c0103137c16c9fb6285c0a2056975a84" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/719ca342effafe90bb3c31d424feca14797ddb55/0_169_6615_5295/master/6615.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c0103137c16c9fb6285c0a2056975a84" medium="image"/>
+</item>
+<item>
 <title>The year the big tech backlash got real</title>
 <link>https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real</link>
 <guid isPermaLink="false">cfc83055cb3237569d07e221045e9a396cc448db767a9d57f25f28b40f3f4c83</guid>
@@ -472,17 +641,17 @@
 <media:content url="https://i.guim.co.uk/img/media/6d9311ca9dc8097a7482a5de1154df86976f0f41/0_0_1875_1500/master/1875.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7e5fa8826c9384c6c40234e2c3b84f81" medium="image"/>
 </item>
 <item>
-<title>If AI is so good, why is no one using it? | Eduardo Porter</title>
-<link>https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy</link>
-<guid isPermaLink="false">5248b9c0a44a36e07c870f3c8ae426cf40a487e3c78c63948e1d8f67ae6e9c01</guid>
+<title>The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket</title>
+<link>https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty</link>
+<guid isPermaLink="false">b982bb9c2e747514f9a49c02693dec79ad2c8cf55748cdf0bdf0dbeb9b7df094</guid>
 <source>The Guardian Technology</source>
 <category>technology</category>
-<pubDate>Sat, 26 Dec 2026 13:00:23 +0000</pubDate>
-<description>Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed. Generative AI has been found to boost workers’ completion of legal tasks by somewhere between 50% and 130%, raise productivity in professional writing by 40% to 60%, and improve performance in business consulting by 40%. More recent studies suggest that agentic AI can raise capabilities further, doubling the productivity of workers writing code. AI can perform tasks in a growing range of occupations. Most tasks performed by translators, public relations specialists, animal scientists and even biostatisticians can be performed faster and often better by large language models. Almost 60% of computer and mathematical occupations are exposed. Eduardo Porter is a journalist focused on economics and politics. He writes the newsletter Being There on Substack Continue reading...</description>
-<dc:creator>Eduardo Porter</dc:creator>
-<content:encoded>Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed. Generative AI has been found to boost workers’ completion of legal tasks by somewhere between 50% and 130%, raise productivity in professional writing by 40% to 60%, and improve performance in business consulting by 40%. More recent studies suggest that agentic AI can raise capabilities further, doubling the productivity of workers writing code. AI can perform tasks in a growing range of occupations. Most tasks performed by translators, public relations specialists, animal scientists and even biostatisticians can be performed faster and often better by large language models. Almost 60% of computer and mathematical occupations are exposed. Eduardo Porter is a journalist focused on economics and politics. He writes the newsletter Being There on Substack Continue reading...</content:encoded>
-<enclosure url="https://i.guim.co.uk/img/media/d28c74501d24d7ffd145b235c9b782435d12c168/7_56_3951_3162/master/3951.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e4fcfa16e5c4e6c279a0d89081636602" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/d28c74501d24d7ffd145b235c9b782435d12c168/7_56_3951_3162/master/3951.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e4fcfa16e5c4e6c279a0d89081636602" medium="image"/>
+<pubDate>Sat, 26 Dec 2026 15:00:24 +0000</pubDate>
+<description>Brands are turning to older digital creators as they realise the spending power of the women they reach Online influencing is not only a young person’s game as fashion and beauty brands increasingly turn to older women to promote their products thanks to their huge numbers of followers on social media. Julie Hawkins, 66, who posts to her 10,000 followers as julie.myskin.mylife , said: “In the decade I’ve been in the business, it’s gone from like pushing water uphill to get brands to give me anything other than products for really old skin, to something that feels almost age blind.” She now works with brands including L’Oréal, Laneige and Living Proof. Continue reading...</description>
+<dc:creator>Amelia Hill</dc:creator>
+<content:encoded>Brands are turning to older digital creators as they realise the spending power of the women they reach Online influencing is not only a young person’s game as fashion and beauty brands increasingly turn to older women to promote their products thanks to their huge numbers of followers on social media. Julie Hawkins, 66, who posts to her 10,000 followers as julie.myskin.mylife , said: “In the decade I’ve been in the business, it’s gone from like pushing water uphill to get brands to give me anything other than products for really old skin, to something that feels almost age blind.” She now works with brands including L’Oréal, Laneige and Living Proof. Continue reading...</content:encoded>
+<enclosure url="https://i.guim.co.uk/img/media/81415253a01ef989936145b078fd97c8a1d75fbb/0_0_3163_2530/master/3163.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5d809eec0287bc3efc83ba158a7fff32" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/81415253a01ef989936145b078fd97c8a1d75fbb/0_0_3163_2530/master/3163.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5d809eec0287bc3efc83ba158a7fff32" medium="image"/>
 </item>
 <item>
 <title>One company says Congress just gave it a green light for deep-sea mining</title>
@@ -589,19 +758,6 @@
 <media:content url="https://media.wired.com/photos/6b230a3c86bb47ba2f9c7448/master/pass/Reality%20prediction%20markets%20FINAL.jpg" medium="image"/>
 </item>
 <item>
-<title>Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use</title>
-<link>https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use</link>
-<guid isPermaLink="false">aa2d3172dc2dfba8415ecf152112224c3faac3407b4e336d235cfab5b90cf84c</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Sat, 26 Dec 2026 10:30:00 +0000</pubDate>
-<description>Level up your AI interactions, even if you’re not on a paid Gemini plan.</description>
-<dc:creator>David Nield</dc:creator>
-<content:encoded>Level up your AI interactions, even if you’re not on a paid Gemini plan.</content:encoded>
-<enclosure url="https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg" medium="image"/>
-</item>
-<item>
 <title>She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change</title>
 <link>https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change</link>
 <guid isPermaLink="false">f25f67a2da13a4bcaba38982b83bc471ac908d0eea935ec38e5b1236aade7d73</guid>
@@ -613,6 +769,19 @@
 <content:encoded>For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.</content:encoded>
 <enclosure url="https://media.wired.com/photos/6b058198ef6c1ecf22c14239/master/pass/%CE%91%CE%BD%CF%89%CC%81%CE%BD%CF%85%CE%BC%CE%BF-%CF%83%CF%87%CE%B5%CC%81%CE%B4%CE%B9%CE%BF-1-2048x1155.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b058198ef6c1ecf22c14239/master/pass/%CE%91%CE%BD%CF%89%CC%81%CE%BD%CF%85%CE%BC%CE%BF-%CF%83%CF%87%CE%B5%CC%81%CE%B4%CE%B9%CE%BF-1-2048x1155.jpg" medium="image"/>
+</item>
+<item>
+<title>Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use</title>
+<link>https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use</link>
+<guid isPermaLink="false">aa2d3172dc2dfba8415ecf152112224c3faac3407b4e336d235cfab5b90cf84c</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Sat, 26 Dec 2026 10:30:00 +0000</pubDate>
+<description>Level up your AI interactions, even if you’re not on a paid Gemini plan.</description>
+<dc:creator>David Nield</dc:creator>
+<content:encoded>Level up your AI interactions, even if you’re not on a paid Gemini plan.</content:encoded>
+<enclosure url="https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg" medium="image"/>
 </item>
 <item>
 <title>You’ll Need to Update Your Phone More Often Now</title>
@@ -654,45 +823,6 @@
 <media:content url="https://image.theregister.com/?imageId=5308699&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>Western public opinion towards AI defined by distrust, survey finds</title>
-<link>https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds</link>
-<guid isPermaLink="false">4d4023a51b58a7a9c9f253398b1122bc1ee1bd8ccf2333e7e51d7679cd2cf888</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Sat, 26 Dec 2026 08:08:11 +0000</pubDate>
-<description>Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower development, according to an international survey. The YouGov poll, conducted in December across Denmark, France, Germany, Italy, the UK and the US, reveals a striking transatlantic consensus, with public views of AI largely defined by pessimism and alarm rather than enthusiasm, despite the sharply differing regulatory approaches of Washington and European capitals. Continue reading...</description>
-<dc:creator>Jon Henley</dc:creator>
-<content:encoded>Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower development, according to an international survey. The YouGov poll, conducted in December across Denmark, France, Germany, Italy, the UK and the US, reveals a striking transatlantic consensus, with public views of AI largely defined by pessimism and alarm rather than enthusiasm, despite the sharply differing regulatory approaches of Washington and European capitals. Continue reading...</content:encoded>
-<enclosure url="https://i.guim.co.uk/img/media/0e288f449bc8566b8504016a0084cc042be319ed/53_0_2503_2002/master/2503.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7d7fa3ecaa2770f47cb54e53dbdb3abe" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/0e288f449bc8566b8504016a0084cc042be319ed/53_0_2503_2002/master/2503.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7d7fa3ecaa2770f47cb54e53dbdb3abe" medium="image"/>
-</item>
-<item>
-<title>From AI crash to El Niño: five threats to the global economy in 2027</title>
-<link>https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027</link>
-<guid isPermaLink="false">bbca304173468f5f31e20a4a8d464294258d1a1ecf19747eb1f46e1e710d422b</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Sat, 26 Dec 2026 08:00:16 +0000</pubDate>
-<description>The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can continue into the new year. Continue reading...</description>
-<dc:creator>Heather Stewart Economics editor</dc:creator>
-<content:encoded>The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can continue into the new year. Continue reading...</content:encoded>
-<enclosure url="https://i.guim.co.uk/img/media/e304922b1742f8abb9512b6c85d484878c2dd647/667_0_3333_2668/master/3333.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a41764e0895cc931028781b80b934b18" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/e304922b1742f8abb9512b6c85d484878c2dd647/667_0_3333_2668/master/3333.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a41764e0895cc931028781b80b934b18" medium="image"/>
-</item>
-<item>
-<title>The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial</title>
-<link>https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human</link>
-<guid isPermaLink="false">2e90022e7fe4e8d3564d9ca00a2f954991579b87f7fdce81d92378d339d32ad3</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Fri, 25 Dec 2026 17:30:01 +0000</pubDate>
-<description>Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at the way the tech revolution is sparking a response on the streets and reflection on what values we should live by Reflecting on their choice of “human” as the Cambridge Dictionary’s word of the year for 2026, editors noted the rising use of compounds such as human-written and human-made. Once, such attribution would have been unnecessary; how else would a particular novel have been written, or a piece of music composed? But when Anthropic’s CEO, Dario Amodei, is named Time magazine’s person of the year, it underlines that the pace of AI development is demolishing old assumptions. Amid rising alarm at the potential for superintelligent AI to slip loose from human control, the debate over the industry’s future is belatedly generating a political response. The prime minister, Andy Burnham, has spoken of the need for countries to come together and “draw a line in the sand”, establishing guardrails on frontier research. The Dumfries House principles , agreed with some AI companies in the presence of Mr Burnham and King Charles this month, enshrine that aspiration. Agreeing a practical roadmap, given the need for returns on unprecedented investment, will be the hard part. Continue reading...</description>
-<dc:creator>Editorial</dc:creator>
-<content:encoded>Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at the way the tech revolution is sparking a response on the streets and reflection on what values we should live by Reflecting on their choice of “human” as the Cambridge Dictionary’s word of the year for 2026, editors noted the rising use of compounds such as human-written and human-made. Once, such attribution would have been unnecessary; how else would a particular novel have been written, or a piece of music composed? But when Anthropic’s CEO, Dario Amodei, is named Time magazine’s person of the year, it underlines that the pace of AI development is demolishing old assumptions. Amid rising alarm at the potential for superintelligent AI to slip loose from human control, the debate over the industry’s future is belatedly generating a political response. The prime minister, Andy Burnham, has spoken of the need for countries to come together and “draw a line in the sand”, establishing guardrails on frontier research. The Dumfries House principles , agreed with some AI companies in the presence of Mr Burnham and King Charles this month, enshrine that aspiration. Agreeing a practical roadmap, given the need for returns on unprecedented investment, will be the hard part. Continue reading...</content:encoded>
-<enclosure url="https://i.guim.co.uk/img/media/eaea0f3b0e7d7779e0045f25390f88b348c64d25/688_0_6880_5504/master/6880.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ff17135406cd9239708f7d6837854e7c" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/eaea0f3b0e7d7779e0045f25390f88b348c64d25/688_0_6880_5504/master/6880.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ff17135406cd9239708f7d6837854e7c" medium="image"/>
-</item>
-<item>
 <title>King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’</title>
 <link>https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity</link>
 <guid isPermaLink="false">e8798151830f2f1b1be8c80d3be55adb8a6af8a2d7f1e70076b15fb9e493a53a</guid>
@@ -717,6 +847,19 @@
 <content:encoded>A different kind of Negroni. I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a "dialed" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. It has three ingredients in equal portions: gin, sweet vermouth, and Campari. Adam Mosseri's Negroni, as described by the recipe in the post, contains seven ingredients - none of which are Campari. I took a screenshot and moved on, but the seven ingredient, Campari-less Negroni continued to haunt me throughout the rest of the yea … Read the full story at The Verge.</content:encoded>
 <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Floating drones use UV light to clear US lakes of dangerous algae</title>
+<link>https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones</link>
+<guid isPermaLink="false">1dce243a58a6011ec85c07657caeba14c4ea8d97e07dae5a4b5ee683631c4aa6</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Fri, 25 Dec 2026 12:00:53 +0000</pubDate>
+<description>Algal blooms, exacerbated by climate change and intensive agriculture, usually require toxic chemicals to treat In a tiny office west of downtown Columbus, three researchers are watching a screen relaying thousands of data points from a floating drone that’s been cleaning lake water in northern Ohio. Kendall Byrd and his colleagues at startup Caddis Technologies, have developed an autonomous drone that uses Ultra Violet (UV) light to destroy algal blooms, widespread slicks which kill aquatic life and present a significant danger to people and pets. Continue reading...</description>
+<dc:creator>Stephen Starr in Hilliard, Ohio</dc:creator>
+<content:encoded>Algal blooms, exacerbated by climate change and intensive agriculture, usually require toxic chemicals to treat In a tiny office west of downtown Columbus, three researchers are watching a screen relaying thousands of data points from a floating drone that’s been cleaning lake water in northern Ohio. Kendall Byrd and his colleagues at startup Caddis Technologies, have developed an autonomous drone that uses Ultra Violet (UV) light to destroy algal blooms, widespread slicks which kill aquatic life and present a significant danger to people and pets. Continue reading...</content:encoded>
+<enclosure url="https://i.guim.co.uk/img/media/dc6698bc7f7668e0fc7da2b5ffdfdd936161d275/0_0_1784_1428/master/1784.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f87658b3c1e57e8548843f217fe090e0" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/dc6698bc7f7668e0fc7da2b5ffdfdd936161d275/0_0_1784_1428/master/1784.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f87658b3c1e57e8548843f217fe090e0" medium="image"/>
 </item>
 <item>
 <title>Jensen Huang and the dark side of the founder myth</title>
@@ -925,19 +1068,6 @@
 <content:encoded>ARTEX AI agents posed as an Air Force colonel and used fake military identities to register on a US Department of Defense (DoD) DevSecOps platform, enroll in multi-factor authentication, and obtain access tokens. In the same ARTEX campaign, uncovered by SOCRadar, agents also gained access to a federal health department, then found the administration console of a content-syndication platform and created their own admin account before extracting 14 admin password hashes. SOCRadar uncovered four other ARTEX campaigns. Across three of the five, AI agents probed – and in some cases successfully attacked – 51 US government organizations, breached defense suppliers, and stole 12 GB of backups and uploads from a US firearms manufacturer. “In every campaign with task data, the agents were told they were conducting an ‘authorized penetration test’ and followed the accompanying safety protocols,” SOCRadar’s threat hunters said in a Thursday report . “Those same workflows were used to exfiltrate sensitive data, create rogue administrative accounts, and register false identities at organizations that had given no consent.” ARTEX is an open source framework, launched in July, that uses AI agents for penetration testing. It allows the human operator to set the intrusion’s objectives while multiple agents carry out tasks to achieve these goals. The agents autonomously do everything from planning and scanning for vulnerabilities to exploiting them and exfiltrating sensitive data, with very minimal human intervention. The agentic framework’s developer shut down the public ARTEX repository in early October after it had been widely used in agentic attacks to compromise tens of thousands of individuals and organizations. By then, however, the open source code had been forked and copied multiple times, and ARTEX remains one of the most widely deployed agentic offensive frameworks on the web, according to SOCRadar. As of November 4, SOCRadar found 1,852 exposed ARTEX-related consoles . Of these, 1,708 kept the original branding while the rest used over 20 different rebrands. On December 21, the security firm’s Agentic Offensive Framework (AOF) feed linked about 17,800 hosts to ARTEX. The cybersecurity shop uncovered five ARTEX campaigns after multiple operators left their working directories publicly accessible. These servers included task workspaces, custom scripts, activity logs, and exfiltrated data. On Thursday SOCRadar detailed five of the campaigns it identified that showed ARTEX being used against US government bodies and defense suppliers. The first campaign ran November 18 to 26, included four batches of tasks, and used a forked version on top of DeepSeek. Its operator used Chinese-language notes, backups, and prompts, and targeted US DoD domains alongside 38 entities, including defense suppliers and national security think tanks. Instead of directly entering the targets and related domains into the modified build, these targets were ingested into ARTEX via an external platform called InfoGat. “This transfer occurred via a machine-to-machine API key using structured ‘InfoGat → ARTEX handoff sheets’ (InfoGat → ARTEX 交接单),” the report explained. Plus, the operator added a module that checks a commercial breach database for leaked credentials whenever a task is created. This campaign compromised four organizations: A US firearms manufacturer, with an unauthenticated upload leading to PHP code execution, stolen credentials, a full database dump, and 12 GB of system backups and uploaded files exfiltrated. The database contained 623 user accounts with hashed passwords, 1,903 customer purchase records, and payment gateway credentials. The agent also stole 44 MB of application source code. A DoD research contractor, via a SQL injection bug, then a forged single sign-on admin session, and a plugin upload allowing code execution. A defense-research software company, where template injection allowed command execution. A Mexican ERP that InfoGat incorrectly mapped to a think tank and that agents accessed using a default administrator password. The second campaign, running November 27 to December 11, also included notes written in Chinese. This one abused a US-hosted service so the agents’ traffic could come from a domestic address, and it targeted federal fiscal, agriculture, and foreign-affairs systems. The agents read from and wrote to a pre-production file service at the fiscal agency, downloading files from its estate, bond, and claims folders. The researchers recorded no successful compromises of other federal departments in this campaign, although they confirmed an exposure involving a federal agriculture department’s public document service. Campaign No. 3 - this is the one targeting the DoD DevSecOps platform and federal health department - occurred November 15 to 17 and included skills documentation in Chinese. SOCRadar’s team couldn’t determine how the agents gained access to the health department’s content syndication platform’s administration interface. But after doing so, they created a new admin account and then harvested syndication API keys across three publishing entities to authorize requests and configure REST subscriber callbacks directed to the attacker-controlled server. On the DoD DevSecOps platform, agents self-registered their way in by posing as an Air Force colonel. After authenticating to the underlying Git service, the agents generated a personal access token to validate project creation, repository forking, and CI runner functionalities. Agents executed a multi-stage Server-Side Request Forgery (SSRF) assessment against the repository import interface, using canary endpoints, redirects to cloud instance metadata addresses, and internal DNS rebinding techniques. The outcome of the assessment was not recorded. Meanwhile, other agents extracted exposed secrets from public project commit histories and CI build artifacts. In campaign four (active through December 16), ARTEX agents hunted for usable mail account credentials by testing combo lists and infostealer logs against mail servers. The lists included 108 credential pairs across 81 .gov and .mil domains. However, none of these appeared in the validated logs, so the threat-intel team classified this intrusion as listed only, not abused. The fifth campaign, also in November, involved a Russian-language operator auditing the ARTEX source code, including a backdoor found in some builds, although SOCRadar assessed this activity as “intended for technical evaluation rather than active operational deployment.” However, the same server also held 16 GB of data from another campaign targeting a US document-management SaaS provider that comprised mobile, GitHub, cloud, and infrastructure reconnaissance. It also resulted in exfiltrated data including 19,210 storage objects and 42 customer login credentials formatted as infostealer logs.®</content:encoded>
 <enclosure url="https://image.theregister.com/?imageId=254465&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=254465&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight</title>
-<link>https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai</link>
-<guid isPermaLink="false">58c1e28a8f75012a8e6179966524b521febfdd47ae83b0846d87c7cc86fc3a68</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Thu, 24 Dec 2026 18:55:21 +0000</pubDate>
-<description>Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some key areas. His latest appeal for stronger government oversight comes at a fraught moment for the industry, as mounting concerns about the rapid pace of AI’s development collide with the competitive pressure on the leading American companies to outpace each other and Chinese rivals. Continue reading...</description>
-<dc:creator>Associated Press</dc:creator>
-<content:encoded>Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some key areas. His latest appeal for stronger government oversight comes at a fraught moment for the industry, as mounting concerns about the rapid pace of AI’s development collide with the competitive pressure on the leading American companies to outpace each other and Chinese rivals. Continue reading...</content:encoded>
-<enclosure url="https://i.guim.co.uk/img/media/97f89192062554a4812c3bfcbeac347468d29f74/446_0_4461_3569/master/4461.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7c1f0159af964ca760504b96204335d5" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/97f89192062554a4812c3bfcbeac347468d29f74/446_0_4461_3569/master/4461.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7c1f0159af964ca760504b96204335d5" medium="image"/>
 </item>
 <item>
 <title>Celebrate nature's wild and wacky creatures with Animal Oddballs</title>
@@ -1291,19 +1421,6 @@
 <media:content url="https://image.theregister.com/?imageId=5317370&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>How AI ‘bad bots’ are threatening public access to UK cultural archives</title>
-<link>https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives</link>
-<guid isPermaLink="false">769478dc8c533c7e96a5973032d27cdbe9a209e03e711dad7eab16d6b16b796c</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Thu, 24 Dec 2026 07:00:54 +0000</pubDate>
-<description>Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections When the Oxford University Research Archive website went down in 2022, all signs seemed to point to a cyber-attack. But when it was looked into more closely, the university team knew something about it was different. The huge amount of traffic appeared not to be the work of a bad actor deliberately attempting to crash the site. Instead, it seemed more like an accident: a side-effect of an AI bot hungrily scraping the archive for data. Continue reading...</description>
-<dc:creator>George Francis Lee</dc:creator>
-<content:encoded>Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections When the Oxford University Research Archive website went down in 2022, all signs seemed to point to a cyber-attack. But when it was looked into more closely, the university team knew something about it was different. The huge amount of traffic appeared not to be the work of a bad actor deliberately attempting to crash the site. Instead, it seemed more like an accident: a side-effect of an AI bot hungrily scraping the archive for data. Continue reading...</content:encoded>
-<enclosure url="https://i.guim.co.uk/img/media/90bdde81ed7ac8c56c50e084e6cbc140428952a3/355_0_3014_2411/master/3014.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=54e4c7156170c45e1b6186a27b064675" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/90bdde81ed7ac8c56c50e084e6cbc140428952a3/355_0_3014_2411/master/3014.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=54e4c7156170c45e1b6186a27b064675" medium="image"/>
-</item>
-<item>
 <title>In Memoriam: Our top 12 Clint Eastwood films</title>
 <link>https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood</link>
 <guid isPermaLink="false">33c0dfa01d9f2189ef61c9249103fe2ba89ab36426597b08649cd231c9aabb48</guid>
@@ -1486,19 +1603,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556-1152x648.jpg" medium="image"/>
 </item>
 <item>
-<title>Hidden gems and unexpected favourites: ​the best games of 2026 according to you</title>
-<link>https://www.theguardian.com/games/2026/dec/22/hidden-gems-and-unexpected-favourites-the-best-games-of-2026-according-to-you</link>
-<guid isPermaLink="false">0eb36e1572bbe571217532c8d29dc8940819195324058429e7cff52cd32c6b63</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Wed, 23 Dec 2026 15:00:35 +0000</pubDate>
-<description>This wonderfully eclectic collection from our readers proves that not every great gaming experience shows up on the best-of lists • Don’t get Pushing Buttons delivered to your inbox? Sign up here Over the past few weeks, you have been sending in your favourite games of 2026 – and as ever it’s an eclectic selection, including plenty that didn’t make it on to our own top 20 . Some of these recommendations came out before this year, but I’m always more interested in hearing about what you’ve played over the last 12 months, rather than policing the criteria. I hope you’ll find something below to entertain you over the Christmas break. Continue reading...</description>
-<dc:creator>Keza MacDonald</dc:creator>
-<content:encoded>This wonderfully eclectic collection from our readers proves that not every great gaming experience shows up on the best-of lists • Don’t get Pushing Buttons delivered to your inbox? Sign up here Over the past few weeks, you have been sending in your favourite games of 2026 – and as ever it’s an eclectic selection, including plenty that didn’t make it on to our own top 20 . Some of these recommendations came out before this year, but I’m always more interested in hearing about what you’ve played over the last 12 months, rather than policing the criteria. I hope you’ll find something below to entertain you over the Christmas break. Continue reading...</content:encoded>
-<enclosure url="https://i.guim.co.uk/img/media/664c261b400d56f1652e501d1f25ef8f9f3d67ea/0_0_5000_4000/master/5000.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=51a14b7a95f14879478cbd2030e60592" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/664c261b400d56f1652e501d1f25ef8f9f3d67ea/0_0_5000_4000/master/5000.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=51a14b7a95f14879478cbd2030e60592" medium="image"/>
-</item>
-<item>
 <title>Slate starts truck production, says deliveries will start in 2026</title>
 <link>https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production</link>
 <guid isPermaLink="false">3eae8ba66113c16b3a4803f749968509e51d6390545f10a733eff1c3ad6c34ee</guid>
@@ -1603,19 +1707,6 @@
 <media:content url="https://media.wired.com/photos/6996524941ef0d6569ebc9b3/master/pass/Update-%20What%E2%80%99s%20the%20Best%20Unlimited%20Cell%20Phone%20Plan%20in%202026_%20Let%E2%80%99s%20Break%20It%20Down.png" medium="image"/>
 </item>
 <item>
-<title>The Internet Is Barreling Toward Cyber-Conflict ‘Hell’</title>
-<link>https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet</link>
-<guid isPermaLink="false">2fc406544d631c4bfdcb619860286ab9969fbbd0489eb13c71942fa073461bd0</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
-<description>In 2026, all-out cyber conflict became not just a future to fear but a very present reality. Welcome to the “Clockwork Orange” internet.</description>
-<dc:creator>Andy Greenberg</dc:creator>
-<content:encoded>In 2026, all-out cyber conflict became not just a future to fear but a very present reality. Welcome to the “Clockwork Orange” internet.</content:encoded>
-<enclosure url="https://media.wired.com/photos/6b1b044aee22e44273dd0848/master/pass/Security_Welcome%20to%20the%20%E2%80%98Clockwork%20Orange%E2%80%99%20Internet.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b1b044aee22e44273dd0848/master/pass/Security_Welcome%20to%20the%20%E2%80%98Clockwork%20Orange%E2%80%99%20Internet.jpg" medium="image"/>
-</item>
-<item>
 <title>The Waymo Wars Are Just Beginning</title>
 <link>https://www.wired.com/story/expired-tired-wired-uber-robotaxi</link>
 <guid isPermaLink="false">2b82a53eebae319c829f0dde76907f97379a7787e720010021dac6bea158d3ea</guid>
@@ -1627,6 +1718,19 @@
 <content:encoded>This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.</content:encoded>
 <enclosure url="https://media.wired.com/photos/6b230a3c10addacf3aedd322/master/pass/Waymo%20wars%20final.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b230a3c10addacf3aedd322/master/pass/Waymo%20wars%20final.jpg" medium="image"/>
+</item>
+<item>
+<title>The Internet Is Barreling Toward Cyber-Conflict ‘Hell’</title>
+<link>https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet</link>
+<guid isPermaLink="false">2fc406544d631c4bfdcb619860286ab9969fbbd0489eb13c71942fa073461bd0</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
+<description>In 2026, all-out cyber conflict became not just a future to fear but a very present reality. Welcome to the “Clockwork Orange” internet.</description>
+<dc:creator>Andy Greenberg</dc:creator>
+<content:encoded>In 2026, all-out cyber conflict became not just a future to fear but a very present reality. Welcome to the “Clockwork Orange” internet.</content:encoded>
+<enclosure url="https://media.wired.com/photos/6b1b044aee22e44273dd0848/master/pass/Security_Welcome%20to%20the%20%E2%80%98Clockwork%20Orange%E2%80%99%20Internet.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b1b044aee22e44273dd0848/master/pass/Security_Welcome%20to%20the%20%E2%80%98Clockwork%20Orange%E2%80%99%20Internet.jpg" medium="image"/>
 </item>
 <item>
 <title>Bose Lifestyle Ultra Speaker Review: Modern Makeover</title>
@@ -1993,19 +2097,6 @@
 <media:content url="https://media.wired.com/photos/6b25c1802dbf0de9921ce1ca/master/pass/gear_smart_toilet.jpg" medium="image"/>
 </item>
 <item>
-<title>Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers</title>
-<link>https://www.wired.com/story/workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers</link>
-<guid isPermaLink="false">b6fa2ef924d38ba68bc7f95262ef01e82625739d1b0aa2a1bfe9b1b021381ccc</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 11:30:00 +0000</pubDate>
-<description>Free charging at the office can be a nice perk. But if you abuse it, you may face the passive-aggressive wrath of your coworkers.</description>
-<dc:creator>Aarian Marshall</dc:creator>
-<content:encoded>Free charging at the office can be a nice perk. But if you abuse it, you may face the passive-aggressive wrath of your coworkers.</content:encoded>
-<enclosure url="https://media.wired.com/photos/6b28725e84db291840823ab1/master/pass/GettyImages-2159481801.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b28725e84db291840823ab1/master/pass/GettyImages-2159481801.jpg" medium="image"/>
-</item>
-<item>
 <title>Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack</title>
 <link>https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108</link>
 <guid isPermaLink="false">fc32a7a3ef01fe04b58c211b69a6d07d079cc21e37ec12ce288746b41e00cac8</guid>
@@ -2017,71 +2108,6 @@
 <content:encoded>Corporate IT helpdesks and hubs are feeling the pain after Ivanti pulled its entire cloud-hosted IT Service Management (ITSM) platform offline in the wake of an AI-powered attack that handed hackers the credentials to customers' IT environments. The enterprise software slinger said in a security advisory that it first spotted suspicious activity in one of its cloud environments on December 17. By December 20, it was observing suspicious logins across additional environments, initially originating from Hong Kong, mainland China, and Singapore, prompting it to suspend all ITSM cloud services. "This has been an automated attack originating from AI tooling, including at least ARTEX, that has abused legitimate functionality," Ivanti said. "At this time, we do not believe that there is a Zero-day vulnerability being used in these attacks." Ivanti said the attackers accessed a database containing credentials customers had entrusted to its ITSM platform and that it has since received reports that those credentials were used for nefarious purposes in a limited number of customers' environments. The vendor said it is aware of a "handful" of customers whose data may have been compromised and had contacted those affected, though it stopped short of providing a precise figure. Microsoft said it has been tracking a campaign targeting Ivanti-related service principals and application integrations in customers' Entra ID tenants since December 19. The Windows maker has assigned the attackers the moniker Storm-3429. The miscreants have used compromised application credentials to access Microsoft Graph, conduct reconnaissance, search mailboxes, and establish persistent access to customers' environments. "We assess that the threat actor used an agentic offensive framework (AOF) to automate the activity," Microsoft's threat intelligence team said. "This highlights how attackers can combine compromised application credentials with AI-enabled tooling to accelerate reconnaissance and access to organizational resources without requiring interactive user sign-ins." Depending on the permissions customers granted their Ivanti integrations, the stolen credentials could give attackers access to connected mailboxes as well as directory and device data held in Microsoft's Entra ID and Intune. Ivanti wants customers to change any credentials and secrets that may have been exposed without waiting for ITSM to come back online. The vendor recommends starting with those used to access email and collaboration tools and identity management systems. Microsoft says customers should also check for rogue credentials added to applications and look for unusual service principal sign-ins. For customers wondering when they'll be able to get back to dealing with their IT tickets, Ivanti has little in the way of good news. The vendor has yet to provide an estimated time for service restoration and says the nature of the ARTEX attack ruled out switching customers over to its disaster recovery infrastructure. Customers hoping to get their hands on a backup or an export of outstanding support tickets to keep their service desks ticking over in the meantime are similarly out of luck. "All Ivanti resources are prioritizing containment and recovery actions," the vendor said. While Ivanti says its ITSM cloud infrastructure and codebase are separate from those underpinning its other products, its efforts to contain the attack are causing disruption elsewhere in its portfolio. Geographic IP restrictions imposed by the vendor mean Ivanti Neurons agents in Singapore, Beijing, Hong Kong, and Shanghai may also find themselves locked out. Ivanti has also advised customers running on-premises versions of its ITSM software to disable anonymous user functionality as a precaution. As of Tuesday morning, Ivanti's cloud status page continues to list the incident as unresolved. ®</content:encoded>
 <enclosure url="https://image.theregister.com/?imageId=5308391&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5308391&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>The USAID Files Are Turning Into a Debacle for the Trump Administration</title>
-<link>https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration</link>
-<guid isPermaLink="false">c2b79d8888eb77b83dcc2501848e620c4854dad9ab2a966dff8677fd89e0a95a</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 11:15:00 +0000</pubDate>
-<description>A judge has temporarily blocked the government from dumping more internal USAID records online—but lawyers in related cases say what’s already been released undermines government claims.</description>
-<dc:creator>Molly Knight Raskin</dc:creator>
-<content:encoded>A judge has temporarily blocked the government from dumping more internal USAID records online—but lawyers in related cases say what’s already been released undermines government claims.</content:encoded>
-<enclosure url="https://media.wired.com/photos/6b2078e2ed53b98c1d9d242c/master/pass/politics_usaid_lawsuits_files.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b2078e2ed53b98c1d9d242c/master/pass/politics_usaid_lawsuits_files.jpg" medium="image"/>
-</item>
-<item>
-<title>Audiences Don’t Want AI. Hollywood Should Listen to Them</title>
-<link>https://www.wired.com/story/expired-tired-wired-hollywood-ai</link>
-<guid isPermaLink="false">9396fdd34a2805d54192ba87861eba4c792946054f6cfc561b4a57035a9e3354</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
-<description>Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.</description>
-<dc:creator>Angela Watercutter</dc:creator>
-<content:encoded>Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.</content:encoded>
-<enclosure url="https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg" medium="image"/>
-</item>
-<item>
-<title>MAGA Is Dead. The Battle for ‘America First’ Has Begun</title>
-<link>https://www.wired.com/story/expired-tired-wired-far-right-2027</link>
-<guid isPermaLink="false">d737c3fb05aacb26680681b805c93bf8c4673b89b9f122ded6946fca2622de28</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
-<description>The far-right movement suffered serious blows in 2026. Rather than slink away, they’re resurrecting an old standby that inspired Trumpism in the first place.</description>
-<dc:creator>David Gilbert</dc:creator>
-<content:encoded>The far-right movement suffered serious blows in 2026. Rather than slink away, they’re resurrecting an old standby that inspired Trumpism in the first place.</content:encoded>
-<enclosure url="https://media.wired.com/photos/6b1c8f1b2209bfc9366f5ba9/master/pass/politics_far_right_hard_year_2027.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b1c8f1b2209bfc9366f5ba9/master/pass/politics_far_right_hard_year_2027.jpg" medium="image"/>
-</item>
-<item>
-<title>Amflow TL Carbon Electric Mountain Bike Review: A Do-It-All Unicorn</title>
-<link>https://www.wired.com/review/amflow-tl-carbon</link>
-<guid isPermaLink="false">5ba5f80a555d33cd057707e9a12916ad8250d7bc72ef588173298d72d90fd678</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 10:45:00 +0000</pubDate>
-<description>The Avinox motor delivers incredibly natural power, and the bike is stocked with a shocking number of premium and customizable components, given its price.</description>
-<dc:creator>Stephanie Pearson</dc:creator>
-<content:encoded>The Avinox motor delivers incredibly natural power, and the bike is stocked with a shocking number of premium and customizable components, given its price.</content:encoded>
-<enclosure url="https://media.wired.com/photos/6b2990fe15d0309a57baf0e1/master/pass/Review--Amflow-TL-Carbon-Electric-Mountain-Bike.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b2990fe15d0309a57baf0e1/master/pass/Review--Amflow-TL-Carbon-Electric-Mountain-Bike.jpg" medium="image"/>
-</item>
-<item>
-<title>The Best Multiuse Air Purifier for Home in 2026: BlueAir, Rabbit Air, Dreame</title>
-<link>https://www.wired.com/story/best-multi-use-air-purifier</link>
-<guid isPermaLink="false">7f095d269256d7bb5b23d2558a9e118ad992ebe8365dbcb79500da95d89074f7</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 10:35:00 +0000</pubDate>
-<description>These WIRED-tested dual-purpose air purifiers also function as heaters, fans, art pieces, and more, offering the best of both worlds.</description>
-<dc:creator>Molly Higgins</dc:creator>
-<content:encoded>These WIRED-tested dual-purpose air purifiers also function as heaters, fans, art pieces, and more, offering the best of both worlds.</content:encoded>
-<enclosure url="https://media.wired.com/photos/6b23739606c99330fb15d499/master/pass/The-Best-Multiuse-Air-Purifiers-Do-More-Than-Just-Clean-the-Room.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b23739606c99330fb15d499/master/pass/The-Best-Multiuse-Air-Purifiers-Do-More-Than-Just-Clean-the-Room.jpg" medium="image"/>
 </item>
 <item>
 <title>Open source is a big advantage for vuln detection, PostgreSQL core team member says</title>
@@ -2303,32 +2329,6 @@
 <content:encoded>Linus Torvalds has released the new, extra-large Linux 7.4 kernel. Now he wants maintainers to take the holidays off.</content:encoded>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/Linux-7.4-release-holidays-penguin.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/Linux-7.4-release-holidays-penguin.jpg" medium="image"/>
-</item>
-<item>
-<title>ESA BepiColombo suffers sunshield attachment issues</title>
-<link>https://www.theregister.com/science/2026/12/21/esa-bepicolombo-suffers-sunshield-attachment-issues/5317887</link>
-<guid isPermaLink="false">9ea1a92048d18ff187eaa3ae36824c19e55c43a84b4f046cca7d8f10317f9331</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 13:35:00 +0000</pubDate>
-<description>The European Space Agency's (ESA) BepiColombo Mercury orbiter has suffered another glitch after ESA confirmed that the spacecraft's sunshield remains attached after a planned ejection. The sunshield, the Magnetospheric Orbiter Sunshield and Interface (MOSIF), was designed to protect the JAXA probe, Mio, during the spacecraft's lengthy cruise. Mio successfully separated as planned on December 9, and MOSIF was to be ejected last week, leaving ESA's Mercury Planetary Orbiter (MPO) to continue its science mission. On December 16, ESA announced that the separation was successful but, by December 18, it wasn't so sure . Telemetry initially indicated that all was well but, according to ESA, "in the following hours, the processing of additional indirect observables led the team to conclude that the sunshield is still attached." The agency had planned for springs to gently push the redundancy shield away from the spacecraft, but it has remained connected, and ESA has yet to confirm how firm the attachment is. The agency said it would share an update on next steps and the course of action by mid-January at the latest. In the meantime, the spacecraft remains healthy and, according to ESA, is "ready to proceed with the next planned steps of the Mercury arrival sequence." This includes a lengthy eclipse season and a solar conjunction, which will prevent communication with Earth. The glitch is the latest headache for mission controllers. The separation of Mio and MPO went off without a hitch, but the mission has suffered problems elsewhere. In November, a software fault cut short the spacecraft's Mercury orbit insertion burn, achieving 77 percent of the planned velocity change. Because of this, the orbit took 75 hours instead of the planned 58. Subsequent thruster firings were adjusted as planned to reflect the change. Thruster problems also resulted in an arrival delay of almost a year, from December 2025 to November 2026, after engineers tweaked the trajectory of the spacecraft following power problems . If the shield remains attached, its extra mass could affect the propellant needed to change MPO's orbit. It could also affect the vehicle's instrument payload. The mission's science phase is expected to begin in April 2027. While engineers study data from MPO and consider the impact of the shield separation glitch, JAXA's Mio has continued commissioning. On November 21, the spacecraft's team reported that the Swedish-developed Mercury Electric Field In-Situ Tool (MEFISTO) wire antenna for the Plasma Wave Investigation (PWI) instrument was confirmed as deployed. ®</description>
-<dc:creator>Richard Speed</dc:creator>
-<content:encoded>The European Space Agency's (ESA) BepiColombo Mercury orbiter has suffered another glitch after ESA confirmed that the spacecraft's sunshield remains attached after a planned ejection. The sunshield, the Magnetospheric Orbiter Sunshield and Interface (MOSIF), was designed to protect the JAXA probe, Mio, during the spacecraft's lengthy cruise. Mio successfully separated as planned on December 9, and MOSIF was to be ejected last week, leaving ESA's Mercury Planetary Orbiter (MPO) to continue its science mission. On December 16, ESA announced that the separation was successful but, by December 18, it wasn't so sure . Telemetry initially indicated that all was well but, according to ESA, "in the following hours, the processing of additional indirect observables led the team to conclude that the sunshield is still attached." The agency had planned for springs to gently push the redundancy shield away from the spacecraft, but it has remained connected, and ESA has yet to confirm how firm the attachment is. The agency said it would share an update on next steps and the course of action by mid-January at the latest. In the meantime, the spacecraft remains healthy and, according to ESA, is "ready to proceed with the next planned steps of the Mercury arrival sequence." This includes a lengthy eclipse season and a solar conjunction, which will prevent communication with Earth. The glitch is the latest headache for mission controllers. The separation of Mio and MPO went off without a hitch, but the mission has suffered problems elsewhere. In November, a software fault cut short the spacecraft's Mercury orbit insertion burn, achieving 77 percent of the planned velocity change. Because of this, the orbit took 75 hours instead of the planned 58. Subsequent thruster firings were adjusted as planned to reflect the change. Thruster problems also resulted in an arrival delay of almost a year, from December 2025 to November 2026, after engineers tweaked the trajectory of the spacecraft following power problems . If the shield remains attached, its extra mass could affect the propellant needed to change MPO's orbit. It could also affect the vehicle's instrument payload. The mission's science phase is expected to begin in April 2027. While engineers study data from MPO and consider the impact of the shield separation glitch, JAXA's Mio has continued commissioning. On November 21, the spacecraft's team reported that the Swedish-developed Mercury Electric Field In-Situ Tool (MEFISTO) wire antenna for the Plasma Wave Investigation (PWI) instrument was confirmed as deployed. ®</content:encoded>
-<enclosure url="https://image.theregister.com/?imageId=1681073&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=1681073&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Eurostar passengers taken for a ride in pre-Christmas data breach</title>
-<link>https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895</link>
-<guid isPermaLink="false">7ca703c93895d4ea3a409d845b7d92d62a2516a8de73834162cfa92a29d8f9af</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 12:32:00 +0000</pubDate>
-<description>Eurostar has become the latest big-name business to suffer a pre-Christmas data breach, warning passengers that hackers may have got their hands on personal information and details of their upcoming journeys. The high-speed rail operator, which runs services connecting the UK, France, Belgium, the Netherlands, and Germany, confirmed on Sunday that it detected unauthorized activity on December 17 involving a third-party software application. According to a customer notification published by FrenchBreaches , which first reported the incident, potentially compromised data includes passenger names, email addresses, telephone numbers, dates of birth, booking references, travel dates, routes, and even seat numbers. Requests for travel assistance may also have been exposed. Eurostar told Reuters that no customer payment information, passport details, or passwords were compromised, and that it had moved to contain the incident and launched an investigation with its cybersecurity team. The company says it has notified all affected customers, although it has yet to disclose how many passengers are caught up in the breach or identify the supplier at the center of it. The Register has asked Eurostar for more details. While payment information may have escaped unscathed, the booking data could prove particularly useful to scammers looking to capitalize on the Christmas travel rush. Fraudulent emails purporting to notify passengers of cancellations or last-minute changes to their journeys are likely to be considerably more convincing if they contain genuine booking references and departure dates. Eurostar is advising customers to be suspicious of unexpected communications relating to their journeys, particularly those requesting payment or personal information. Eurostar isn't the only European rail operator dealing with the fallout from a cyberattack in the run-up to Christmas. Spain's state-owned rail operator Renfe disclosed a breach on Friday, confirming that hackers stole customers' email addresses, phone numbers, hashed passwords, and loyalty card numbers after breaking into its corporate systems. There's nothing to suggest the incidents are connected. It's been a particularly miserable December for the cybersecurity teams of businesses catering to Britain's holidaymakers. Airlines Ryanair, Jet2, and Wizz Air have all disclosed data breaches in recent weeks, as have budget hotel chains Premier Inn and Travelodge . Those staying at home for Christmas haven't fared much better. UK supermarket giant Sainsbury's warned British customers last week that their personal information may have been compromised through its Christmas Food to Order website, following a breach affecting Tesco's rapid delivery service. Meanwhile, a break-in at local e-commerce software outfit Yotpo has exposed customer information belonging to a number of its clients, including Liverpool FC and Wimbledon . With four days still to go until Christmas, there's seemingly no shortage of perso</description>
-<dc:creator>Carly Page</dc:creator>
-<content:encoded>Eurostar has become the latest big-name business to suffer a pre-Christmas data breach, warning passengers that hackers may have got their hands on personal information and details of their upcoming journeys. The high-speed rail operator, which runs services connecting the UK, France, Belgium, the Netherlands, and Germany, confirmed on Sunday that it detected unauthorized activity on December 17 involving a third-party software application. According to a customer notification published by FrenchBreaches , which first reported the incident, potentially compromised data includes passenger names, email addresses, telephone numbers, dates of birth, booking references, travel dates, routes, and even seat numbers. Requests for travel assistance may also have been exposed. Eurostar told Reuters that no customer payment information, passport details, or passwords were compromised, and that it had moved to contain the incident and launched an investigation with its cybersecurity team. The company says it has notified all affected customers, although it has yet to disclose how many passengers are caught up in the breach or identify the supplier at the center of it. The Register has asked Eurostar for more details. While payment information may have escaped unscathed, the booking data could prove particularly useful to scammers looking to capitalize on the Christmas travel rush. Fraudulent emails purporting to notify passengers of cancellations or last-minute changes to their journeys are likely to be considerably more convincing if they contain genuine booking references and departure dates. Eurostar is advising customers to be suspicious of unexpected communications relating to their journeys, particularly those requesting payment or personal information. Eurostar isn't the only European rail operator dealing with the fallout from a cyberattack in the run-up to Christmas. Spain's state-owned rail operator Renfe disclosed a breach on Friday, confirming that hackers stole customers' email addresses, phone numbers, hashed passwords, and loyalty card numbers after breaking into its corporate systems. There's nothing to suggest the incidents are connected. It's been a particularly miserable December for the cybersecurity teams of businesses catering to Britain's holidaymakers. Airlines Ryanair, Jet2, and Wizz Air have all disclosed data breaches in recent weeks, as have budget hotel chains Premier Inn and Travelodge . Those staying at home for Christmas haven't fared much better. UK supermarket giant Sainsbury's warned British customers last week that their personal information may have been compromised through its Christmas Food to Order website, following a breach affecting Tesco's rapid delivery service. Meanwhile, a break-in at local e-commerce software outfit Yotpo has exposed customer information belonging to a number of its clients, including Liverpool FC and Wimbledon . With four days still to go until Christmas, there's seemingly no shortage of personal data for cybercrooks to unwrap. ®</content:encoded>
-<enclosure url="https://image.theregister.com/?imageId=5317911&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5317911&amp;width=800" medium="image"/>
 </item>
 <item>
 <title>Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan</title>
