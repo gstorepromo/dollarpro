@@ -4,12 +4,77 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
-<title>California braces for torrential rain, life-threatening flooding and mountain snow</title>
+<title>Iran media broadcasts video that depicts Trump's assassination</title>
+<link>https://news.sky.com/story/iran-media-broadcasts-video-that-depicts-trumps-assassination-13628818</link>
+<guid isPermaLink="false">0cb70ca34689cb5289440d3aa4f64796f94f25ca68a9b06c19d947e0854e32f3</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Thu, 31 Dec 2026 04:41:00 +0000</pubDate>
+<description>Iranian state media has broadcast a video that depicts Donald Trump being assassinated.</description>
+<dc:creator></dc:creator>
+<content:encoded>Iranian state media has broadcast a video that depicts Donald Trump being assassinated.</content:encoded>
+<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-president-donald-trump_7431809.jpg?20261213043851" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-president-donald-trump_7431809.jpg?20261213043851" medium="image"/>
+</item>
+<item>
+<title>Weather warnings in force as Storm Eric heads to the UK</title>
+<link>https://news.sky.com/story/uk-weather-yellow-warnings-in-force-as-storm-eric-heads-to-the-uk-13628816</link>
+<guid isPermaLink="false">fb114255c1260cf6d6b27802f20b24b9102b91ca2c3729a810a9e6a14c1ebf7a</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Thu, 31 Dec 2026 03:43:00 +0000</pubDate>
+<description>A cold health alert is in force for England, with Storm Eric set to bring snow and winds of more than 80mph to parts of the UK on New Year's Day.</description>
+<dc:creator></dc:creator>
+<content:encoded>A cold health alert is in force for England, with Storm Eric set to bring snow and winds of more than 80mph to parts of the UK on New Year's Day.</content:encoded>
+<enclosure url="https://e3.365dm.com/26/11/1920x1080/skynews-weather-uk-winter-durham_7408433.jpg?20261117093816" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/11/1920x1080/skynews-weather-uk-winter-durham_7408433.jpg?20261117093816" medium="image"/>
+</item>
+<item>
+<title>Microsoft boss reveals his 15 AI predictions for next year</title>
+<link>https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808</link>
+<guid isPermaLink="false">672b20186346e4e344935566338135f9ea8e9450b7ad611312510ff95a02fd1c</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Thu, 31 Dec 2026 03:14:00 +0000</pubDate>
+<description>Artificial intelligence will cause a "major loss of control incident" next year, Microsoft's AI chief has warned - and has described the rapid development in the technology as "the greatest challenge our species has ever faced".</description>
+<dc:creator></dc:creator>
+<content:encoded>Artificial intelligence will cause a "major loss of control incident" next year, Microsoft's AI chief has warned - and has described the rapid development in the technology as "the greatest challenge our species has ever faced".</content:encoded>
+<enclosure url="https://e3.365dm.com/24/01/1920x1080/skynews-hacker-cyberattack_6439404.jpg?20240131153309" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/24/01/1920x1080/skynews-hacker-cyberattack_6439404.jpg?20240131153309" medium="image"/>
+</item>
+<item>
+<title>New Year ceasefire between Russia and Ukraine takes effect</title>
+<link>https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815</link>
+<guid isPermaLink="false">61112ea5716124385e47c6c7c1e977e07a0cb0dfb38b3d022f21449e5a855c56</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Thu, 31 Dec 2026 02:02:00 +0000</pubDate>
+<description>A planned New Year ceasefire between Russia and Ukraine has come into effect - after the two countries exchanged prisoners of war this week.</description>
+<dc:creator></dc:creator>
+<content:encoded>A planned New Year ceasefire between Russia and Ukraine has come into effect - after the two countries exchanged prisoners of war this week.</content:encoded>
+<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-russia_7444896.jpg?20261231033743" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-russia_7444896.jpg?20261231033743" medium="image"/>
+</item>
+<item>
+<title>White House sends war powers notification on Cuba to Congress</title>
+<link>https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663</link>
+<guid isPermaLink="false">8125e6cb335aadb6104b0c56784ee3bd5e105c0b8676061f1c5e0e23971a8a6a</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Thu, 31 Dec 2026 01:18:20 +0000</pubDate>
+<description>The White House sent formal written notification to congressional leaders about Monday's strikes in Cuba, sent in keeping with the War Powers Resolution of 1973.</description>
+<dc:creator></dc:creator>
+<content:encoded>The White House sent formal written notification to congressional leaders about Monday's strikes in Cuba, sent in keeping with the War Powers Resolution of 1973.</content:encoded>
+<enclosure url="https://s.abcnews.com/images/International/cuba-28-gty-gmh-261228_1798473917459_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/International/cuba-28-gty-gmh-261228_1798473917459_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Rose Parade postponed as California faces storms bringing life-threatening flooding</title>
 <link>https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888</link>
 <guid isPermaLink="false">2abae57edada12317b17c4584d9c628ea65ec85bd96b257d7fa41a841bb0bbc7</guid>
 <source>ABC News Top Stories</source>
 <category>world</category>
-<pubDate>Wed, 30 Dec 2026 23:24:50 +0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 00:22:00 +0000</pubDate>
 <description>Yosemite park said it would close Wednesday morning and reopen on Friday.</description>
 <dc:creator></dc:creator>
 <content:encoded>Yosemite park said it would close Wednesday morning and reopen on Friday.</content:encoded>
@@ -43,6 +108,19 @@
 <media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-new-year-honours_7444846.jpg?20261230230923" medium="image"/>
 </item>
 <item>
+<title>South Africans voice solidarity after US strikes on Cuba</title>
+<link>https://www.france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba</link>
+<guid isPermaLink="false">2fd003e66b7a941af0ec2a9273ae7e514e662528aa2a54f23f75c4bae3bb2b90</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Wed, 30 Dec 2026 21:57:56 +0000</pubDate>
+<description>First, South Africans have turned out again in support of Cuba to voice their anger over the Trump administration's airstrikes on the Caribbean country. A top figure from the ANC says that speaking up may further strain Pretoria's relationship with Washington, but the people of Cuba come first. Then, Wednesday marks the eve of the deadline for the Mahamid nomads being forced out of Niger. Many have headed to Nigeria, where opposition to allowing the Arab community to stay has been growing. And, in Madagascar, children with autism or attention deficit disorder are rarely diagnosed, and little support is available for them or their families. There is little public awareness about neurodiversity, and those affected face profound stigma.</description>
+<dc:creator>Georja CALVIN-SMITH</dc:creator>
+<content:encoded>First, South Africans have turned out again in support of Cuba to voice their anger over the Trump administration's airstrikes on the Caribbean country. A top figure from the ANC says that speaking up may further strain Pretoria's relationship with Washington, but the people of Cuba come first. Then, Wednesday marks the eve of the deadline for the Mahamid nomads being forced out of Niger. Many have headed to Nigeria, where opposition to allowing the Arab community to stay has been growing. And, in Madagascar, children with autism or attention deficit disorder are rarely diagnosed, and little support is available for them or their families. There is little public awareness about neurodiversity, and those affected face profound stigma.</content:encoded>
+<enclosure url="https://s.france24.com/media/display/7e0b0648-0494-11f2-9d7c-b345180e84f4/w:1024/p:16x9/DL00006243-VOD-00023728-01.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/7e0b0648-0494-11f2-9d7c-b345180e84f4/w:1024/p:16x9/DL00006243-VOD-00023728-01.jpg" medium="image"/>
+</item>
+<item>
 <title>Trump says he has 'strong feeling' Putin wants peace as Russia and Ukraine swap POWs</title>
 <link>https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391</link>
 <guid isPermaLink="false">260af9025ae62635d4869e7c29f5456051a6182a381a1cc094b97a64ee3ce36a</guid>
@@ -69,17 +147,17 @@
 <media:content url="https://s.abcnews.com/images/US/YYMMDD_gma_digital_slug.00_00_08_27.Still001_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>Family reunites with heroes who pulled them from rubble of Brooklyn building collapse</title>
-<link>https://abcnews.com/US/brooklyn-building-collapse-alvarez-family-including-children-reunite/story?id=139260082</link>
-<guid isPermaLink="false">e592cb3c0021340d4946191a9454919a0f726e2108cde3236e7a2c2bf274829a</guid>
+<title>WATCH: Jump start your 2027 fitness goals with this Pilates routine</title>
+<link>https://abcnews.com/video/139268164</link>
+<guid isPermaLink="false">57e3c03d802b348dea152fcb6a5df5e77a7ca3263d63fbc669bc96490f265cc5</guid>
 <source>ABC News Top Stories</source>
 <category>world</category>
-<pubDate>Wed, 30 Dec 2026 20:46:13 +0000</pubDate>
-<description>First responders reunited with a Brooklyn family they rescued from the rubble of a deadly building collapse in November that killed eight people.</description>
+<pubDate>Wed, 30 Dec 2026 20:47:10 +0000</pubDate>
+<description>Celebrity Pilates Instructor, Raven Ross, has tips on maintaining your fitness goals for the new year.</description>
 <dc:creator></dc:creator>
-<content:encoded>First responders reunited with a Brooklyn family they rescued from the rubble of a deadly building collapse in November that killed eight people.</content:encoded>
-<enclosure url="https://s.abcnews.com/images/US/YYMMDD_gma_digital_slug.00_00_08_27.Still001_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/YYMMDD_gma_digital_slug.00_00_08_27.Still001_hpMain_16x9_1600.jpg" medium="image"/>
+<content:encoded>Celebrity Pilates Instructor, Raven Ross, has tips on maintaining your fitness goals for the new year.</content:encoded>
+<enclosure url="https://s.abcnews.com/images/Health/261230_abcnl_11a_ravenross_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/Health/261230_abcnl_11a_ravenross_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>California will ring in the New Year with heavy rain and snow</title>
@@ -108,19 +186,6 @@
 <media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-maida-vale-london-fire_7444588.jpg?20261230200237" medium="image"/>
 </item>
 <item>
-<title>White House sends war powers notification on Cuba to Congress</title>
-<link>https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663</link>
-<guid isPermaLink="false">8125e6cb335aadb6104b0c56784ee3bd5e105c0b8676061f1c5e0e23971a8a6a</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Wed, 30 Dec 2026 19:18:28 +0000</pubDate>
-<description>The White House sent formal written notification to congressional leaders about Monday's strikes in Cuba, sent in keeping with the War Powers Resolution of 1973.</description>
-<dc:creator></dc:creator>
-<content:encoded>The White House sent formal written notification to congressional leaders about Monday's strikes in Cuba, sent in keeping with the War Powers Resolution of 1973.</content:encoded>
-<enclosure url="https://s.abcnews.com/images/International/cuba-28-gty-gmh-261228_1798473917459_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/International/cuba-28-gty-gmh-261228_1798473917459_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
 <title>WATCH: Rob Gronkowski shares 'Dick Clark's New Year's Rockin' Eve' preview</title>
 <link>https://abcnews.com/video/139258309</link>
 <guid isPermaLink="false">33905eac614e7597f1dfb127f2f5dcf70928285f943ad7c2d779e0ea40566efd</guid>
@@ -134,6 +199,19 @@
 <media:content url="https://s.abcnews.com/images/GMA/261230_gma_gronk1_830_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
+<title>Russia launches 'massive' attack on Ukraine ahead of New Year ceasefire</title>
+<link>https://abcnews.com/International/russia-bombards-kyiv-missiles-hours-2nd-holiday-ceasefire/story?id=139255932</link>
+<guid isPermaLink="false">7dd00e27af767d666f3d40a8dc036ec3fd9cb4485fcfb255b2a094e7d1c600fd</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Wed, 30 Dec 2026 18:50:13 +0000</pubDate>
+<description>Kyiv was among the targets of what Ukrainian President Volodymyr Zelenskyy called a "massive" overnight Russian combined missile and drone attack.</description>
+<dc:creator></dc:creator>
+<content:encoded>Kyiv was among the targets of what Ukrainian President Volodymyr Zelenskyy called a "massive" overnight Russian combined missile and drone attack.</content:encoded>
+<enclosure url="https://s.abcnews.com/images/International/Kyiv-crater-DB-261230_1798626366332_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/International/Kyiv-crater-DB-261230_1798626366332_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
 <title>German police charge man with murder after fire triggers apartment collapse</title>
 <link>https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse</link>
 <guid isPermaLink="false">97ac41e3db5c78db0dda3d67bd09c00800779ce0eb2989a398364af5148df993</guid>
@@ -145,6 +223,19 @@
 <content:encoded>German authorities are investigating a 56-year-old resident on suspicion of deliberately causing an explosion that flattened a four-storey apartment building in the western city of Leverkusen, killing eight people. Police said the suspect was found injured near the site of the blast and is not fit for questioning.</content:encoded>
 <enclosure url="https://s.france24.com/media/display/d850465a-0475-11f2-ad25-595a5dbdf734/w:1024/p:16x9/AFP-20261228-E3HP498-v1-HighRes-GermanyAccidentBuilding.jpg" type="image/jpeg"/>
 <media:content url="https://s.france24.com/media/display/d850465a-0475-11f2-ad25-595a5dbdf734/w:1024/p:16x9/AFP-20261228-E3HP498-v1-HighRes-GermanyAccidentBuilding.jpg" medium="image"/>
+</item>
+<item>
+<title>Trump’s Cuba strike threatens to stretch an already strained US military even thinner</title>
+<link>https://abcnews.com/Politics/trumps-cuba-strike-threatens-stretch-strained-military-thinner/story?id=139239667</link>
+<guid isPermaLink="false">f8e9005e28141a201c50b8fdbb72fd12a2d9aa8369ffd0fb5e95775af194186b</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Wed, 30 Dec 2026 17:44:39 +0000</pubDate>
+<description>Trump’s bombing of Cuba raised the prospect of another military campaign miles from Florida as the Pentagon struggles to keep pace with the demands of his second term.</description>
+<dc:creator></dc:creator>
+<content:encoded>Trump’s bombing of Cuba raised the prospect of another military campaign miles from Florida as the Pentagon struggles to keep pace with the demands of his second term.</content:encoded>
+<enclosure url="https://s.abcnews.com/images/International/f35-3-ht-gmh-260320_1774016299023_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/International/f35-3-ht-gmh-260320_1774016299023_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>Greetings from Iraq's central marshes, where water is returning after drought</title>
@@ -342,19 +433,6 @@
 <media:content url="https://s.abcnews.com/images/US/261230_gmafl_critters_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>Police to patrol town centres where 'mog off' social media trend planned</title>
-<link>https://news.sky.com/story/suffolk-police-to-patrol-town-centres-where-mog-off-social-media-trend-planned-13628644</link>
-<guid isPermaLink="false">d34b46e4ec4731e14129d120e36fe02f52cdf06c462b80daa21fd5f7ae384658</guid>
-<source>Sky News Home</source>
-<category>world</category>
-<pubDate>Wed, 30 Dec 2026 14:27:00 +0000</pubDate>
-<description>A police force has warned that officers will be on patrol amid a "mog off" social media trend taking place across the country.</description>
-<dc:creator></dc:creator>
-<content:encoded>A police force has warned that officers will be on patrol amid a "mog off" social media trend taking place across the country.</content:encoded>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-tiktok-snapchat-facebook_7444438.jpg?20261230143654" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-tiktok-snapchat-facebook_7444438.jpg?20261230143654" medium="image"/>
-</item>
-<item>
 <title>Premier League to hold clubs summit amid fresh hope of EFL deal</title>
 <link>https://news.sky.com/story/premier-league-to-hold-clubs-summit-amid-fresh-hope-of-efl-deal-13628642</link>
 <guid isPermaLink="false">3860130357079e4e99552c9e20d9048626913116c0ef12fc268acb7b875e9b95</guid>
@@ -446,19 +524,6 @@
 <media:content url="https://s.abcnews.com/images/Politics/ro-khanna-ap-jt-261229_1798581808241_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>Russia and Ukraine exchange prisoners ahead of New Year ceasefires</title>
-<link>https://news.sky.com/story/russia-and-ukraine-exchange-prisoners-ahead-of-new-year-ceasefires-13628635</link>
-<guid isPermaLink="false">e6101498392919a67ac0856c63ea51db0295e14547b0670ef4585381b61ae35d</guid>
-<source>Sky News World</source>
-<category>world</category>
-<pubDate>Wed, 30 Dec 2026 13:33:00 +0000</pubDate>
-<description>Russia and Ukraine have each exchanged 350 prisoners of war ahead of a planned New Year ceasefire, according to the Russian defence ministry.</description>
-<dc:creator></dc:creator>
-<content:encoded>Russia and Ukraine have each exchanged 350 prisoners of war ahead of a planned New Year ceasefire, according to the Russian defence ministry.</content:encoded>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-russia-ukrainian_7444434.jpg?20261230143141" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-russia-ukrainian_7444434.jpg?20261230143141" medium="image"/>
-</item>
-<item>
 <title>Pentagon says China has advanced its military capabilities as Taiwan concerns grow</title>
 <link>https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929</link>
 <guid isPermaLink="false">6b1b60174a0ad4bc6e179a6c71220126524592a4f4282c229d35775153cef34d</guid>
@@ -527,7 +592,7 @@
 <title>Philomena Lee, whose search for son inspired Oscar-nominated film, dies</title>
 <link>https://news.sky.com/story/philomena-lee-whose-search-for-son-inspired-oscar-nominated-film-dies-aged-93-13628620</link>
 <guid isPermaLink="false">00192888e77bb68e0ad55e02d55ff812201c68ae698866a7d92299b12a236ebd</guid>
-<source>Sky News Home</source>
+<source>Sky News World</source>
 <category>world</category>
 <pubDate>Wed, 30 Dec 2026 11:45:00 +0000</pubDate>
 <description>Tributes have been paid to Irish Mother and Baby Homes survivor and campaigner Philomena Lee, who has died at age 93.</description>
@@ -615,23 +680,10 @@
 <media:content url="https://s.france24.com/media/display/a39f122e-0443-11f2-90e0-b345180e84f4/w:1024/p:16x9/EN-20261230-110314-110731-CS.jpg" medium="image"/>
 </item>
 <item>
-<title>US president hails "extremely good" talks, vows "free Cuba"</title>
-<link>https://www.france24.com/en/us-president-hails-extremely-good-talks-vows-free-cuba</link>
-<guid isPermaLink="false">8f5c2d2d3a345bfa3330e82066857bc758215df10a908a4367a0c743265f4f61</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Wed, 30 Dec 2026 11:34:03 +0000</pubDate>
-<description>Donald Trump has defended the US strike on Cuba, saying he ordered the bombing partly to “drive communism out of our hemisphere”. The remarks come after Monday’s attack on a Cuban shipyard sparked widespread international condemnation. The US president nevertheless insisted the site had been producing “very powerful” weapons, some of which he claimed could have been destined for Iran. Trump made the comments at his Mar-a-Lago estate, where he hosted a group of Latin American leaders who voiced broad support for his Cuba policies. France 24’s Wassim Cornet reports from Florida.</description>
-<dc:creator>FRANCE24</dc:creator>
-<content:encoded>Donald Trump has defended the US strike on Cuba, saying he ordered the bombing partly to “drive communism out of our hemisphere”. The remarks come after Monday’s attack on a Cuban shipyard sparked widespread international condemnation. The US president nevertheless insisted the site had been producing “very powerful” weapons, some of which he claimed could have been destined for Iran. Trump made the comments at his Mar-a-Lago estate, where he hosted a group of Latin American leaders who voiced broad support for his Cuba policies. France 24’s Wassim Cornet reports from Florida.</content:encoded>
-<enclosure url="https://s.france24.com/media/display/67c0641a-0443-11f2-8acf-595a5dbdf734/w:1024/p:16x9/EN-20261230-110131-110313-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/67c0641a-0443-11f2-8acf-595a5dbdf734/w:1024/p:16x9/EN-20261230-110131-110313-CS.jpg" medium="image"/>
-</item>
-<item>
 <title>Goalkeeper, baby son, mum and nanny die in fatal speedboat accident</title>
 <link>https://news.sky.com/story/santos-goalkeeper-diogenes-vinicius-da-silva-missing-after-fatal-boating-accident-13628615</link>
 <guid isPermaLink="false">0b535bf9e5232d91aa6ee0b6e57f84f7e0e2bb1aad6da7d6e0fd2ab036e5b906</guid>
-<source>Sky News Home</source>
+<source>Sky News World</source>
 <category>world</category>
 <pubDate>Wed, 30 Dec 2026 11:19:00 +0000</pubDate>
 <description>Santos goalkeeper Diogenes Vinicius da Silva has died in a boating accident that also claimed the lives of his mother, baby son and the boy's nanny, the football club has confirmed.</description>
@@ -756,32 +808,6 @@
 <content:encoded>Evacuation orders were given on Hawaii after a fast-moving brush fire burned more than 1,000 acres.</content:encoded>
 <enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-fire-hawaii_7444175.jpg?20261230031559" type="image/jpeg"/>
 <media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-fire-hawaii_7444175.jpg?20261230031559" medium="image"/>
-</item>
-<item>
-<title>WATCH: Was the US military strike on Cuba constitutional?</title>
-<link>https://abcnews.com/video/139244454</link>
-<guid isPermaLink="false">3e03d3407363b79e75848d26685217ccff61aea6a27e706bcbf000ede0bde4a8</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Wed, 30 Dec 2026 03:17:24 +0000</pubDate>
-<description>Legal contributor James Sample explains what constitutional standing the U.S. had in launching an airstrike on Cuba. He also breaks down how Congress may act going forward.</description>
-<dc:creator></dc:creator>
-<content:encoded>Legal contributor James Sample explains what constitutional standing the U.S. had in launching an airstrike on Cuba. He also breaks down how Congress may act going forward.</content:encoded>
-<enclosure url="https://s.abcnews.com/images/US/261229_abcnl_prime_sample_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/261229_abcnl_prime_sample_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>Code stolen from advanced AI model as Google hacked</title>
-<link>https://news.sky.com/story/code-stolen-from-advanced-ai-model-in-hack-on-google-13628561</link>
-<guid isPermaLink="false">bb94a0a1cd0ba56e67f2abc5bbb9d6802ce01f672dc643c0271f4d48c955c53a</guid>
-<source>Sky News Home</source>
-<category>world</category>
-<pubDate>Wed, 30 Dec 2026 01:34:00 +0000</pubDate>
-<description>A hacker stole copies of code from two of Google's most advanced AI models over Christmas, with the FBI now investigating the theft.</description>
-<dc:creator></dc:creator>
-<content:encoded>A hacker stole copies of code from two of Google's most advanced AI models over Christmas, with the FBI now investigating the theft.</content:encoded>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-ai-gemini-google_7444169.jpg?20261230012052" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-ai-gemini-google_7444169.jpg?20261230012052" medium="image"/>
 </item>
 <item>
 <title>Trump will sign the college sports bill into law at the White House on Monday</title>
@@ -938,44 +964,5 @@
 <content:encoded>Bangladesh's ousted prime minister Sheikh Hasina has failed to return home, where she faces the death penalty, after trying to enter from India.</content:encoded>
 <enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-sheikh-hasina-bangladesh_7442847.jpg?20261228073206" type="image/jpeg"/>
 <media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-sheikh-hasina-bangladesh_7442847.jpg?20261228073206" medium="image"/>
-</item>
-<item>
-<title>WATCH: Astronauts perform emergency spacewalk</title>
-<link>https://abcnews.com/video/139200860</link>
-<guid isPermaLink="false">e1f09fd1860c53dbe99aa9685a908d67d197c3fe9a6a1d6a293afafd2eea802c</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Mon, 28 Dec 2026 05:14:32 +0000</pubDate>
-<description>Two astronauts spent more than six hours outside the International Space Station to replace a critical cooling pump.</description>
-<dc:creator></dc:creator>
-<content:encoded>Two astronauts spent more than six hours outside the International Space Station to replace a critical cooling pump.</content:encoded>
-<enclosure url="https://s.abcnews.com/images/WNT/261227_wn_dymburt_emergency_spacewalk2_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/WNT/261227_wn_dymburt_emergency_spacewalk2_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>Trump refuses to sign AI chip export bill - as he calls Taiwan part of China</title>
-<link>https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980</link>
-<guid isPermaLink="false">9f373fc1287707a4b2533ae79b0f83c066ade3974432e116e141da83e42a2ebe</guid>
-<source>Sky News World</source>
-<category>world</category>
-<pubDate>Mon, 28 Dec 2026 00:24:00 +0000</pubDate>
-<description>Donald Trump has said he won't sign a "ridiculous" law introducing tougher controls on exports of advanced computer chips.</description>
-<dc:creator></dc:creator>
-<content:encoded>Donald Trump has said he won't sign a "ridiculous" law introducing tougher controls on exports of advanced computer chips.</content:encoded>
-<enclosure url="https://e3.365dm.com/26/11/1920x1080/skynews-donald-trump-jensen-huang_7414351.jpg?20261123115038" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/11/1920x1080/skynews-donald-trump-jensen-huang_7414351.jpg?20261123115038" medium="image"/>
-</item>
-<item>
-<title>Israel warns it will strike 'without mercy' after killing Hezbollah commander in Lebanon</title>
-<link>https://news.sky.com/story/israel-warns-it-will-strike-without-mercy-after-killing-hezbollah-commander-in-lebanon-13627948</link>
-<guid isPermaLink="false">318a0b2970b0840e1d913d1661f217e89155ca65691d3d9b73ff89e2602782e8</guid>
-<source>Sky News World</source>
-<category>world</category>
-<pubDate>Sun, 27 Dec 2026 21:11:00 +0000</pubDate>
-<description>Israel has warned it will strike its enemies "with an iron fist and without mercy" after killing Hezbollah's chief of staff in Lebanon.</description>
-<dc:creator></dc:creator>
-<content:encoded>Israel has warned it will strike its enemies "with an iron fist and without mercy" after killing Hezbollah's chief of staff in Lebanon.</content:encoded>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-lebanon-hezbollah_7442713.jpg?20261227214749" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-lebanon-hezbollah_7442713.jpg?20261227214749" medium="image"/>
 </item>
 </channel></rss>
